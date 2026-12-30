@@ -10,13 +10,14 @@
 <link rel="preload" href="assets/a03.woff2" as="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Galada";src:url(assets/a04.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Baloo Da 2";src:url(assets/a05.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a06.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a07.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a08.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a09.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a10.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a11.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Hasan Protilipi";src:url(assets/a05.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Baloo Da 2";src:url(assets/a06.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a07.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a08.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a09.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a10.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a11.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a12.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--wine:#5e1224;--wine2:#7a1e35;--cream:#f7f0e3;--paper:#fbf6ea;--ink:#3d2a24;--gold:#b08a4f;--rose:#8e2438;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -455,22 +456,122 @@ h1,h2{font-family:"Galada",serif;font-weight:400;line-height:1.32}
 .pb-page .pb-heartend{margin-top:22px;color:#c94f6d;font-size:19px;letter-spacing:.6em}
 @media(prefers-reduced-motion:reduce){.pb-page.flip,.pb-page.flipL{animation:none}}
 
-/* ===== স্ক্রিন রেকর্ডের চিঠির ফন্ট: শিরোনাম Galada, চিঠির লেখা Tiro Bangla ===== */
-h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3,.pb-item .pb-t,.pb-ptitle,.bookcover .bsub{font-family:"Galada",serif;font-weight:400}
-.kicker,.bookintro,.voiceSec .vintro,.hangcard p,.mem-card .mstory,.lb-story{font-family:"Tiro Bangla",serif}
+/* ===== চিঠি লেখার ফন্ট — সব জায়গায় =====
+   শিরোনাম/নাম/সই: স্ক্রিন রেকর্ডের Galada।
+   চিঠি, কবিতা আর সব লেখা: লিপিঘরের (lipighor.com) ছোট, সুন্দর
+   হাতে-লেখা ধরনের ফন্ট "হাসান প্রতিলিপি" — অক্ষর ছোট ছোট, কলমে লেখার মতো। */
+h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3,.pb-item .pb-t,.pb-ptitle{font-family:"Galada",serif;font-weight:400}
+.kicker,.bookintro,.voiceSec .vintro,.hangcard p,.mem-card .mstory,.lb-story,.vsub,.sevenline,.note,.coupon .csub,.today p.msg,.paper p,.pb-lines,#wishText,.bookcover .bsub,.pb-indexhead span,.letter-hint{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-weight:400}
 .paper h2{font-size:clamp(38px,10vw,48px);line-height:1.35;color:var(--wine)}
-.paper p{font-family:"Tiro Bangla",serif;font-size:19px;line-height:2.1;color:#3c2733}
-.paper p.dear{font-family:"Tiro Bangla",serif;font-size:22px;color:var(--wine)}
+.paper p{font-size:20px;line-height:2.05;color:#3c2733}
+.paper p.dear{font-size:23px;line-height:1.9;color:var(--wine)}
 .paper .sign{font-family:"Galada",serif;font-size:30px;color:var(--rose)}
-.note{font-family:"Tiro Bangla",serif;font-size:19px;line-height:1.95}
-.coupon .csub{font-family:"Tiro Bangla",serif;font-size:17px}
-.today p.msg{font-family:"Tiro Bangla",serif;font-size:20px;line-height:1.85}
+#wishText{font-size:27px;line-height:44px}
+.wishsign{font-family:"Galada",serif}
+.note{font-size:20px;line-height:1.95}
+.coupon .csub{font-size:18.5px;line-height:1.8}
+.today p.msg{font-size:21px;line-height:1.85}
+.kicker{font-size:19px}
+.sevenline{font-size:20px}
+.bookintro,.voiceSec .vintro{font-size:19px;line-height:1.85}
+.hangcard p{font-size:18.5px;line-height:1.8}
+.vsub{font-size:18px;line-height:1.75}
+.mem-card .mstory,.lb-story{font-size:17.5px;line-height:1.75}
+.bookcover .bsub{font-size:19px;line-height:1.7}
 .pb-author{font-family:"Galada",serif;font-size:24px;line-height:1.45;color:var(--rose);margin-top:2px}
-.pb-author small{display:block;font-family:"Tiro Bangla",serif;font-size:13px;color:#8a7364;margin-top:1px}
-.pb-lines{font-family:"Tiro Bangla",serif;font-size:19px;line-height:2.2}
+.pb-author small{display:block;font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:15px;color:#8a7364;margin-top:1px}
+.pb-lines{font-size:20px;line-height:2.15}
+.pb-indexhead span{font-size:16px}
+.pb-item .pb-a{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:15px}
+.fontcredit{margin-top:14px;font-family:"Hind Siliguri",sans-serif;font-size:11.5px;color:#a98a72}
 .pb-more{width:100%;min-height:54px;margin-top:14px;border-radius:999px;border:1px solid rgba(232,201,138,.8);background:linear-gradient(165deg,rgba(156,43,68,.92),rgba(61,11,24,.94));color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:16px;cursor:pointer}
 .pb-more:active{transform:scale(.98)}
-@media(max-width:400px){.paper p{font-size:18px}.pb-lines{font-size:17.5px;line-height:2.1}}
+@media(max-width:400px){.paper p{font-size:19px}.pb-lines{font-size:19px;line-height:2.1}#wishText{font-size:25px}}
+
+/* ===== কাঠগোলাপের ছায়ায় ===== */
+.loveSec{background:radial-gradient(ellipse at 50% -6%,rgba(232,201,138,.28),transparent 42%),radial-gradient(ellipse at 50% 0%,#6b1f36,#2a0f1a 56%,#170a10);color:#f3e4d3;overflow:hidden;border-top:1px solid rgba(201,155,99,.55);border-bottom:1px solid rgba(201,155,99,.55)}
+.loveSec h2{background:linear-gradient(100deg,#fff6e3,#f3d9c8 26%,#e8c98a 52%,#fff3d6 76%,#e8c98a);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(40px,10.5vw,56px);line-height:1.35;filter:drop-shadow(0 3px 14px rgba(232,201,138,.28))}
+.kathbloom{display:block;width:min(210px,58vw);height:auto;margin:0 auto 2px;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45));transform-origin:50% 88%;animation:kathSway 7s ease-in-out infinite}
+@keyframes kathSway{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+.loveorn{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px auto 4px;color:#e8c98a;font-size:13px}
+.loveorn:before,.loveorn:after{content:"";width:min(92px,24vw);height:1px;background:linear-gradient(90deg,transparent,rgba(232,201,138,.9))}
+.loveorn:after{background:linear-gradient(90deg,rgba(232,201,138,.9),transparent)}
+.loveorn i{width:8px;height:8px;transform:rotate(45deg);background:linear-gradient(135deg,#f3d9c8,#b08a4f);box-shadow:0 0 12px rgba(232,201,138,.75)}
+.lovesub{font-family:"Galada",serif;font-size:clamp(20px,5.4vw,24px);line-height:1.6;color:#f3d9c8;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.kathbloom{animation:none}}
+.loveintro{margin-top:10px;color:#e3c8b2;font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:19.5px;line-height:1.9}
+.doorway{position:relative;max-width:400px;margin:42px auto 0;padding:52px 30px 36px;background:linear-gradient(175deg,#fffdf4,#fbf3df 58%,#f3e2c2);border:1px solid #d9bc85;border-radius:190px 190px 18px 18px;box-shadow:0 34px 64px rgba(0,0,0,.55),inset 0 0 0 7px rgba(255,253,246,.6),inset 0 0 0 8px rgba(176,138,79,.45),inset 0 0 56px rgba(176,138,79,.16);color:var(--ink)}
+.doorway:before{content:"♥";position:absolute;left:50%;top:26px;transform:translateX(-50%);width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a52c47,#5e1224 72%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 18px rgba(94,18,36,.4),inset 0 0 0 3px rgba(255,220,200,.25)}
+.doorway h3{font-family:"Galada",serif;font-weight:400;font-size:31px;line-height:1.45;color:var(--wine);margin-top:34px}
+.doorway .dsub{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:18px;line-height:1.85;color:#6b4a3a;margin-top:8px}
+.doorway .drule{width:74px;height:1px;background:linear-gradient(90deg,transparent,#b08a4f,transparent);margin:20px auto}
+.dchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.dchips span{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:13.5px;color:#7a4a14;background:linear-gradient(90deg,rgba(142,36,56,.1),rgba(176,138,79,.18));border:1px solid rgba(176,138,79,.6);border-radius:999px;padding:5px 14px}
+.lovehint{margin-top:18px;color:#c9a68d;font-size:14.5px}
+#loveRoom{position:fixed;inset:0;z-index:91;display:none;background:radial-gradient(ellipse at 50% 0%,#571c30,#1c0b10 68%);color:#f3e4d3}
+#loveRoom.open{display:block;animation:fadein .4s ease both}
+.lr-shell{max-width:640px;margin:0 auto;height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(94,18,36,.35),rgba(24,8,13,.15));border-left:1px solid rgba(201,155,99,.45);border-right:1px solid rgba(201,155,99,.45)}
+.lr-head{flex:none;display:flex;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 12px;border-bottom:1px solid rgba(201,155,99,.4);background:rgba(28,11,16,.9)}
+.lr-head .lr-htitle{flex:1;min-width:0;text-align:left}
+.lr-head .lr-htitle b{display:block;font-family:"Galada",serif;font-weight:400;font-size:23px;line-height:1.3;color:#fbeedd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lr-head .lr-htitle span{display:block;font-size:13px;color:#c9a68d}
+.lr-close{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(232,201,138,.7);background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 74%);color:#fbeedd;font-size:20px;cursor:pointer}
+.lr-close:active{transform:scale(.94)}
+.lr-progress{flex:none;height:5px;background:rgba(232,201,138,.18)}
+.lr-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b08a4f,#c94f6d,#e8c98a);transition:width .6s cubic-bezier(.2,.9,.3,1)}
+.lr-scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 16px 26px}
+.lr-welcome{text-align:center;margin:2px 0 20px}
+.lr-welcome b{font-family:"Galada",serif;font-weight:400;font-size:28px;color:#fbeedd;display:block;line-height:1.45}
+.lr-welcome span{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:17.5px;line-height:1.85;color:#d8bda6;display:block;margin-top:6px}
+.lr-index{display:grid;gap:11px}
+.lr-item{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:linear-gradient(165deg,rgba(255,253,246,.97),rgba(248,238,219,.94));border:1px solid #d9bc85;border-radius:16px;padding:15px 16px;cursor:pointer;box-shadow:0 12px 24px rgba(0,0,0,.34)}
+.lr-item:active{transform:scale(.985)}
+.lr-item .lr-no{flex:none;width:46px;height:46px;border-radius:50% 50% 50% 50%/58% 58% 42% 42%;background:radial-gradient(circle at 35% 30%,#a52c47,#5e1224 74%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:16px;border:1.5px solid rgba(232,201,138,.85)}
+.lr-item.read .lr-no{background:linear-gradient(165deg,#b08a4f,#8a6420)}
+.lr-item .lr-t{flex:1;min-width:0;font-family:"Galada",serif;font-size:21px;line-height:1.4;color:var(--wine)}
+.lr-item .lr-s{display:block;font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:15.5px;line-height:1.6;color:#8a7364;margin-top:2px}
+.lr-item .lr-done{display:none;font-size:12px;font-weight:700;color:#8a6420}
+.lr-item.read .lr-done{display:inline}
+.lr-item .lr-arrow{flex:none;color:#b08a4f;font-size:20px}
+.lr-page{background:linear-gradient(165deg,#fffdf4,#fbf3df 55%,#f5e9cd);border:1px solid #e0cda2;border-radius:18px;padding:44px 32px 40px;text-align:left;box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 60px rgba(176,138,79,.12);position:relative;animation:pop .45s ease both}
+.lr-page:before{content:"";position:absolute;inset:10px;border:1px solid rgba(176,138,79,.55);border-radius:12px;pointer-events:none}
+.lr-page:after{content:"";position:absolute;inset:15px;border:1px solid rgba(176,138,79,.28);border-radius:9px;pointer-events:none}
+.lr-pno{text-align:center;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:13px;letter-spacing:.05em;color:#8a6420}
+.lr-ptitle{text-align:center;font-family:"Galada",serif;font-weight:400;font-size:clamp(30px,8vw,38px);line-height:1.45;color:var(--wine);margin-top:8px}
+.lr-psub{text-align:center;font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:18px;line-height:1.8;color:#8a7364;margin-top:4px}
+.lr-porn{text-align:center;color:var(--gold);font-size:13px;letter-spacing:.5em;margin:16px 0 8px}
+.lr-blk{border-radius:10px;padding:4px 10px;margin:0 -10px;transition:background .45s ease}
+.lr-blk.speaking{background:linear-gradient(90deg,rgba(201,79,109,.16),rgba(232,201,138,.22))}
+.lr-blk h4{font-family:"Galada",serif;font-weight:400;font-size:25px;line-height:1.5;color:var(--rose);margin:26px 0 4px}
+.lr-blk p{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:20px;line-height:2.05;color:#3c2733;margin-top:10px}
+.lr-blk ul{list-style:none;margin-top:10px}
+.lr-blk li{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:19.5px;line-height:1.95;color:#3c2733;padding-left:26px;position:relative;margin-top:8px}
+.lr-blk li:before{content:"♥";position:absolute;left:2px;top:1px;color:#c94f6d;font-size:14px}
+.lr-quote{margin-top:28px;background:linear-gradient(165deg,rgba(142,36,56,.1),rgba(176,138,79,.16));border:1px solid rgba(176,138,79,.65);border-radius:14px;padding:20px 22px;text-align:center}
+.lr-quote b{display:block;font-family:"Galada",serif;font-weight:400;font-size:21px;color:var(--rose);margin-bottom:6px}
+.lr-quote p{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:19.5px;line-height:1.95;color:#4a3226;margin:0}
+.lr-task{margin-top:16px;background:linear-gradient(165deg,#5e1224,#420d1d);border:1px solid rgba(232,201,138,.8);border-radius:14px;padding:20px 22px;text-align:center;box-shadow:0 16px 32px rgba(94,18,36,.4)}
+.lr-task b{display:block;font-family:"Galada",serif;font-weight:400;font-size:21px;color:#e8c98a;margin-bottom:6px}
+.lr-task p{font-family:"Hasan Protilipi","Tiro Bangla",serif;font-size:19.5px;line-height:1.95;color:#fbeedd;margin:0}
+.lr-heartend{text-align:center;margin-top:26px;color:#c94f6d;font-size:19px;letter-spacing:.6em}
+.lr-nav{display:flex;gap:10px;margin-top:18px}
+.lr-nav button{flex:1;min-height:52px;border-radius:999px;border:1px solid rgba(232,201,138,.8);background:linear-gradient(165deg,rgba(156,43,68,.92),rgba(61,11,24,.94));color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:15.5px;cursor:pointer;padding:8px 6px}
+.lr-nav button:active{transform:scale(.97)}
+.lr-nav button:disabled{opacity:.38;cursor:default}
+.lr-nav .lr-back{flex:1.15;background:rgba(255,253,246,.1)}
+.lr-player{flex:none;display:none;align-items:center;gap:10px;padding:12px 14px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid rgba(201,155,99,.45);background:rgba(28,11,16,.94)}
+.lr-player.show{display:flex}
+.lr-play{flex:none;width:58px;height:58px;border-radius:50%;border:2px solid rgba(232,201,138,.9);background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 74%);color:#fbeedd;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(94,18,36,.5)}
+.lr-play:active{transform:scale(.95)}
+.lr-pmid{flex:1;min-width:0}
+.lr-pmid b{display:block;font-family:"Galada",serif;font-weight:400;font-size:18px;line-height:1.35;color:#fbeedd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lr-pmid span{display:block;font-size:12.5px;color:#c9a68d}
+.lr-pbar{height:5px;border-radius:99px;background:rgba(243,217,200,.18);margin-top:7px;overflow:hidden}
+.lr-pbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#b08a4f,#c94f6d)}
+.lr-pbtn{flex:none;min-height:48px;border-radius:999px;border:1px solid rgba(232,201,138,.75);background:rgba(255,253,246,.08);color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:14.5px;padding:8px 15px;cursor:pointer}
+.lr-pbtn:active{transform:scale(.96)}
+@media(max-width:400px){.lr-page{padding:38px 22px 34px}.lr-blk p{font-size:19px}.lr-blk li{font-size:18.5px}.doorway{padding:48px 22px 32px}.lr-pbtn{padding:8px 11px}}
+@media(prefers-reduced-motion:reduce){.lr-page{animation:none}}
 </style>
 </head>
 <body>
@@ -487,7 +588,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="lockSec">
-  <img class="bgimg" src="assets/a12.webp" alt="">
+  <img class="bgimg" src="assets/a13.webp" alt="">
   <div class="inner">
     <p class="kicker">ঢোকার আগে একটা প্রশ্ন</p>
     <h2>আমাদের বিয়ের তারিখটা<br>বলো তো?</h2>
@@ -506,7 +607,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="kidsSec">
-  <img class="bgimg" src="assets/a13.webp" alt="">
+  <img class="bgimg" src="assets/a14.webp" alt="">
   <div class="inner">
     <p class="kicker">ঠিক বলেছো, আমার বউ ♥</p>
     <h2>এবার আমাদের বাচ্চাদের<br>নাম বলো তো?</h2>
@@ -522,7 +623,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="gate">
-  <img class="bgimg" src="assets/a14.webp" alt="">
+  <img class="bgimg" src="assets/a15.webp" alt="">
   <div class="inner">
     <p class="kicker">নতুন বছরের নিমন্ত্রণ এসেছে</p>
     <h1>তাসনিমের জন্য</h1>
@@ -561,7 +662,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 
 <div id="main">
 <section class="hero">
-  <img class="bgimg" src="assets/a15.webp" alt="">
+  <img class="bgimg" src="assets/a16.webp" alt="">
   <div class="inner">
     <p class="kicker">মানতাইয়ের পক্ষ থেকে</p>
     <h2>Happy New Year</h2>
@@ -578,26 +679,26 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a16.webp" alt="" style="opacity:.35">
+  <img class="bgimg" src="assets/a17.webp" alt="" style="opacity:.35">
   <div class="inner">
     <p class="kicker">আমাদের গল্পের পাতা</p>
     <h2 style="font-size:32px;margin-top:6px">স্মৃতির ছবি</h2>
     <p style="margin-top:8px;color:#7a5f4e">প্রতিটা ছবির নিচে সেই দিনের গল্প আর তারিখ লিখে রাখলাম<br>ছবিতে ট্যাপ করলে বড় করে দেখা যাবে ♥</p>
     <div class="memories">
-      <figure class="mem-card"><img src="assets/a17.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a18.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a19.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a20.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a21.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a22.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a23.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a24.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a25.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a26.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a27.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a28.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a29.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a30.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a18.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a19.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a20.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a21.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a22.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a23.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a24.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a25.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a26.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a27.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a28.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a29.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a30.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a31.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -695,7 +796,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:২৯</span>
           </div>
-          <audio preload="metadata" src="assets/a31.mp4"></audio>
+          <audio preload="metadata" src="assets/a32.mp4"></audio>
         </div>
       </article>
 
@@ -759,7 +860,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ০:৩৫</span>
           </div>
-          <audio preload="metadata" src="assets/a32.mp3"></audio>
+          <audio preload="metadata" src="assets/a33.mp3"></audio>
         </div>
       </article>
 
@@ -816,7 +917,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:৪৫</span>
           </div>
-          <audio preload="metadata" src="assets/a33.mp4"></audio>
+          <audio preload="metadata" src="assets/a34.mp4"></audio>
         </div>
       </article>
       <article class="vcard" data-voice>
@@ -904,7 +1005,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ৩:০৮</span>
           </div>
-          <audio preload="metadata" src="assets/a34.mp4"></audio>
+          <audio preload="metadata" src="assets/a35.mp4"></audio>
         </div>
       </article>
 
@@ -977,7 +1078,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:২২</span>
           </div>
-          <audio preload="metadata" src="assets/a35.mp4"></audio>
+          <audio preload="metadata" src="assets/a36.mp4"></audio>
         </div>
       </article>
 
@@ -1058,7 +1159,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০৫</span>
           </div>
-          <audio preload="metadata" src="assets/a36.mp4"></audio>
+          <audio preload="metadata" src="assets/a37.mp4"></audio>
         </div>
       </article>
 
@@ -1141,17 +1242,17 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০১</span>
           </div>
-          <audio preload="metadata" src="assets/a37.mp4"></audio>
+          <audio preload="metadata" src="assets/a38.mp4"></audio>
         </div>
       </article>
     </div>
-    <p class="vhint" style="color:#c9a68d;margin-top:20px">প্লে বাটনে ট্যাপ করলেই শুনতে পাবে — গানটা তখন নিজে নিজে থেমে যাবে ♥</p>
+    <p class="vhint" style="color:#c9a68d;margin-top:20px">প্লে বাটনে ট্যাপ করলেই শুনতে পাবে — গানটা তখন আস্তে হয়ে পেছনে বাজতেই থাকবে ♥</p>
 
     <div class="vidwrap">
       <p class="vkick">আর এই ভিডিওটা, যেমন আছে তেমনই</p>
       <h3>চাঁদ-রাতে তোমার জন্য</h3>
       <div class="vframe">
-        <video id="voiceVideo" src="assets/a38.mp4" poster="assets/a39.jpg" controls playsinline preload="metadata"></video>
+        <video id="voiceVideo" src="assets/a39.mp4" poster="assets/a40.jpg" controls playsinline preload="metadata"></video>
         <button class="vidplay" id="vidPlay" type="button" aria-label="ভিডিওটা চালাও"><span>▶</span></button>
       </div>
       <p class="vidcap">আচ্ছা — আমার জন্য তোমার মায়া হয় না<small>voice | ahsan</small></p>
@@ -1165,6 +1266,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
     <p class="kicker" style="color:#c9a68d">তোমার জন্য লেখা</p>
     <h2>কবিতার বই</h2>
     <p class="bookintro">তোমাকে নিয়ে লেখা এক হাজারটা বড়, ছন্দময় কবিতা<br>এই বইটার ভিতরে গুছিয়ে রাখলাম, আহ্লাদী।<br>যখন মন চাইবে, খুলে পড়ো ♥</p>
+    <p class="fontcredit">চিঠি ও কবিতার ফন্ট: হাসান প্রতিলিপি — লিপিঘর (lipighor.com)</p>
     <div class="bookwrap">
       <div class="book" id="bookCover" role="button" tabindex="0" aria-label="কবিতার বইটা খুলো">
         <div class="bookcover">
@@ -1183,8 +1285,55 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
   </div>
 </section>
 
+<section class="loveSec" id="loveSec">
+  <div class="vstars" aria-hidden="true"></div>
+  <div class="inner">
+    <svg class="kathbloom" viewBox="0 0 220 118" role="img" aria-label="সাদা-হলুদ কাঠগোলাপ ফুল">
+      <defs>
+        <radialGradient id="kathPetal" cx="50%" cy="88%" r="92%">
+          <stop offset="0" stop-color="#f7c948"/><stop offset=".34" stop-color="#fdeec0"/><stop offset=".72" stop-color="#fffdf4"/><stop offset="1" stop-color="#f3e2c2"/>
+        </radialGradient>
+        <g id="kathFlower">
+          <g fill="url(#kathPetal)" stroke="rgba(176,138,79,.55)" stroke-width="1.1">
+            <path d="M0 0 C-15-16-14-38 0-48 C14-38 15-16 0 0Z"/>
+            <path d="M0 0 C-15-16-14-38 0-48 C14-38 15-16 0 0Z" transform="rotate(72)"/>
+            <path d="M0 0 C-15-16-14-38 0-48 C14-38 15-16 0 0Z" transform="rotate(144)"/>
+            <path d="M0 0 C-15-16-14-38 0-48 C14-38 15-16 0 0Z" transform="rotate(216)"/>
+            <path d="M0 0 C-15-16-14-38 0-48 C14-38 15-16 0 0Z" transform="rotate(288)"/>
+          </g>
+          <circle r="6.5" fill="#f2b63c"/><circle r="3" fill="#d98a1f"/>
+        </g>
+      </defs>
+      <g fill="#2f5d3a" stroke="rgba(232,201,138,.5)" stroke-width="1">
+        <path d="M108 104 C74 96 44 76 30 42 C62 50 92 70 108 104Z"/>
+        <path d="M112 104 C146 96 176 76 190 42 C158 50 128 70 112 104Z"/>
+        <path d="M110 106 C104 78 106 50 110 24 C118 52 118 80 110 106Z" opacity=".85"/>
+      </g>
+      <use href="#kathFlower" transform="translate(62 66) scale(.72) rotate(-14)"/>
+      <use href="#kathFlower" transform="translate(158 66) scale(.72) rotate(14)"/>
+      <use href="#kathFlower" transform="translate(110 56) scale(1.02)"/>
+    </svg>
+    <p class="kicker" style="color:#c9a68d">মানতাইয়ের মনের কথা</p>
+    <h2>কাঠগোলাপের ছায়ায়</h2>
+    <div class="loveorn" aria-hidden="true"><i></i><span>♥</span><i></i></div>
+    <p class="lovesub">মনের কাছাকাছি — ভালোবাসার ছোট্ট ঘর</p>
+    <p class="loveintro">আহ্লাদী, কাঠগোলাপের ছায়ায় একটু বসো — এই ঘরটা শুধু তোমার জন্য।<br>আমাদের সংসারটা আরও মিষ্টি, আরও কাছের করে তোলার<br>ছোট্ট ছোট্ট কথা, একজন স্বামীর মন কী পেলে ভরে যায় —<br>সবটা ভাগে ভাগে, বিস্তারিত করে লিখে রাখলাম।<br>ইচ্ছে হলে পড়ো, ইচ্ছে হলে শুনো ♥</p>
+    <div class="doorway">
+      <h3>কাঠগোলাপের ছায়ায়<br>দুজনের গল্প</h3>
+      <p class="dsub">বারোটা ভাগ — প্রতিটা ভাগে গল্পের মতো করে লেখা,<br>শেষে আছে আজকের ছোট্ট একটা কাজ।<br>তাড়া নেই, একদিনে একটা ভাগই যথেষ্ট।</p>
+      <div class="drule"></div>
+      <div class="dchips" aria-hidden="true">
+        <span>পুরুষের মন</span><span>সাজ আর যত্ন</span><span>মিষ্টি কথা</span><span>ছোট্ট ছোঁয়া</span><span>শান্ত ঘর</span><span>রোমান্টিক মুহূর্ত</span><span>অভিমান সামলানো</span><span>দোয়ায় ভালোবাসা</span>
+      </div>
+      <div style="margin-top:26px"><button class="btn" id="openLoveBtn" type="button">ঘরটায় ঢুকো ♥</button></div>
+    </div>
+    <p class="lovehint">প্রতিটা ভাগ পড়াও যাবে, শোনাও যাবে</p>
+  </div>
+</section>
+
+
 <section>
-  <img class="bgimg" src="assets/a40.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a41.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">আরও কয়েকটা খাম…</p>
     <h2 style="font-size:30px;margin-top:6px">ছোট্ট চিরকুট</h2>
@@ -1212,7 +1361,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a41.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a42.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">তোমার জন্য শুভেচ্ছা</p>
     <h2 style="font-size:30px;margin-top:6px">শুভেচ্ছা কার্ড</h2>
@@ -1234,7 +1383,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a42.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a43.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">এবার তোমার পালা</p>
     <h2 style="font-size:30px;margin-top:6px">মনের কথা</h2>
@@ -1252,7 +1401,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section class="final">
-  <img class="bgimg" src="assets/a43.webp" alt="">
+  <img class="bgimg" src="assets/a44.webp" alt="">
   <div class="inner">
     <p class="kicker">আবারও বলছি</p>
     <h2>Happy New Year,<br>তাসনিম</h2>
@@ -1264,11 +1413,12 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </div>
 </div>
 
-<audio id="song" src="assets/a44.mp3" preload="auto" autoplay></audio>
-<button id="songBtn" type="button" aria-label="গান থামাও" aria-pressed="true">
+<!-- এই একটাই গান: অ্যাপে থাকা পর্যন্ত বাজবে, শেষ হলেই আবার শুরু (loop) -->
+<audio id="song" src="assets/a45.mp3" preload="auto" autoplay></audio>
+<button id="songBtn" type="button" aria-label="আমাদের গান বাজছে">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
-  <span class="sicon" id="songIcon" aria-hidden="true">❚❚</span>
+  <span class="sicon" id="songIcon" aria-hidden="true">↻</span>
 </button>
 
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="ছবি বড় করে দেখা">
@@ -1299,6 +1449,35 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
     <div class="pb-scroll" id="pbScroll">
       <div class="pb-index" id="pbIndex"></div>
       <div id="pbReader" style="display:none"></div>
+    </div>
+  </div>
+</div>
+
+
+<div id="loveRoom" role="dialog" aria-modal="true" aria-label="কাঠগোলাপের ছায়ায়">
+  <div class="lr-shell">
+    <div class="lr-head">
+      <div class="lr-htitle"><b>কাঠগোলাপের ছায়ায়</b><span>মনের কাছাকাছি — শুধু তোমার জন্য ♥</span></div>
+      <button class="lr-close" id="lrClose" type="button" aria-label="ঘরটা বন্ধ করো">✕</button>
+    </div>
+    <div class="lr-progress" aria-hidden="true"><i id="lrProgressFill"></i></div>
+    <div class="lr-scroll" id="lrScroll">
+      <div class="lr-welcome" id="lrWelcome">
+        <b>আহ্লাদী, কোন ভাগটা আজ পড়বে?</b>
+        <span>প্রতিটা ভাগ বিস্তারিত করে লেখা — পড়তেও পারবে, শুনতেও পারবে।<br>একদিনে একটা ভাগই যথেষ্ট, তাড়া নেই ♥</span>
+      </div>
+      <div class="lr-index" id="lrIndex"></div>
+      <div id="lrReader" style="display:none"></div>
+    </div>
+    <div class="lr-player" id="lrPlayer">
+      <button class="lr-play" id="lrPlayBtn" type="button" aria-label="এই ভাগটা শুনো">▶</button>
+      <div class="lr-pmid">
+        <b id="lrPlayerTitle">শুনো</b>
+        <span id="lrPlayerState">চাপ দিলে এই ভাগটা পড়ে শোনাবো</span>
+        <div class="lr-pbar"><i id="lrPlayerFill"></i></div>
+      </div>
+      <button class="lr-pbtn" id="lrRateBtn" type="button">গতি: স্বাভাবিক</button>
+      <button class="lr-pbtn" id="lrStopBtn" type="button">থামাও</button>
     </div>
   </div>
 </div>
@@ -1395,67 +1574,79 @@ function tryKids(){
 }
 $('kidsBtn').addEventListener('click',tryKids);
 ['girlName','boyName'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')tryKids()})});
-var song=$('song'),songBtn=$('songBtn'),songStarted=false,userPausedSong=false,songFade=null;
-var SONG_START=4;
-function seekSongStart(){try{if(song.currentTime<SONG_START)song.currentTime=SONG_START}catch(e){}}
+var song=$('song'),songBtn=$('songBtn'),songStarted=false,songEverPlayed=false,songInteracted=false,songDucked=false,songFade=null;
+var SONG_START=4,SONG_VOLUME=.85,SONG_DUCK_VOLUME=.07;
+function seekSongStart(){try{if(song.ended||song.currentTime<SONG_START)song.currentTime=SONG_START}catch(e){}}
+function songTargetVolume(){return songDucked?SONG_DUCK_VOLUME:SONG_VOLUME}
+function fadeSongTo(target){
+ if(songFade){clearInterval(songFade);songFade=null}
+ songFade=setInterval(function(){
+  var v=song.volume,diff=target-v;
+  if(Math.abs(diff)<=.06){song.volume=target;clearInterval(songFade);songFade=null;return}
+  song.volume=v+(diff>0?.06:-.06);
+ },60);
+}
+function setSongDucked(ducked){
+ /* ভয়েস/ভিডিও চললে গান থামবে না — শুধু আস্তে হয়ে পেছনে বাজতে থাকবে,
+    শেষ হলে আবার আগের আওয়াজে ফিরবে। */
+ songDucked=!!ducked;
+ if(!song.paused)fadeSongTo(songTargetVolume());
+}
 function songUI(){
- var playing=!song.paused;
+ var playing=!song.paused&&!song.ended;
  songBtn.classList.toggle('playing',playing);
- $('songIcon').textContent=playing?'❚❚':'▶';
- $('songLabel').textContent=playing?'আমাদের গান':'গান বাজাও';
- songBtn.setAttribute('aria-label',playing?'গান থামাও':'গান বাজাও');
- songBtn.setAttribute('aria-pressed',playing?'true':'false');
+ $('songIcon').textContent=playing?'\u21bb':'\u25b6';
+ $('songLabel').textContent='আমাদের গান';
+ songBtn.setAttribute('aria-label',playing?'আমাদের গান বাজছে':'গান বাজাও');
 }
 function startSong(){
  songBtn.classList.add('show');
- if(songStarted||userPausedSong){songUI();return}
+ if(!song.paused&&!song.ended){songUI();return}
  songStarted=true;
  seekSongStart();
- song.volume=.55;
+ if(!songEverPlayed&&!songDucked)song.volume=.55;
+ else song.volume=songTargetVolume();
  var p=song.play();
  if(p&&p.catch)p.catch(function(){
-  songStarted=false;
-  if(songFade){clearInterval(songFade);songFade=null}
-  song.volume=.85;songUI();
+  /* ব্রাউজার autoplay আটকালে প্রথম ছোঁয়া/টাইপেই আবার চেষ্টা হবে */
+  songStarted=false;songUI();
  });
- if(songFade)clearInterval(songFade);
- var v=.55;
- songFade=setInterval(function(){
-  v+=.075;
-  if(v>=.85){v=.85;clearInterval(songFade);songFade=null}
-  song.volume=v;
- },90);
+ if(!songEverPlayed&&!songDucked)fadeSongTo(SONG_VOLUME);
  songUI();
 }
-songBtn.addEventListener('click',function(){
- if(song.paused){
-  userPausedSong=false;
-  songStarted=true;
-  seekSongStart();
-  var p=song.play();
-  if(p&&p.catch)p.catch(function(){songStarted=false;songUI()});
- }else{userPausedSong=true;song.pause()}
- songUI();
-});
+/* গানের বাটনে চাপ দিলেও গান থামবে না — অ্যাপে থাকা পর্যন্ত এই গানটাই বাজবে */
+songBtn.addEventListener('click',function(){songInteracted=true;startSong()});
 /* গান অ্যাপে ঢোকার মুহূর্ত থেকেই শুরু হবে (voice থেকে, ৪ সেকেন্ড থেকে)।
-   কোনো ব্রাউজার শব্দসহ autoplay আটকালে প্রথম ছোঁয়া/টাইপেই সঙ্গে সঙ্গে শুরু হবে। */
+   শেষ হলেই আবার ওইখান থেকেই শুরু — এভাবেই loop চলবে, যতক্ষণ অ্যাপে থাকবে। */
 song.addEventListener('loadedmetadata',function(){seekSongStart();startSong()});
 startSong();
-function songFirstTouch(e){
- if(songStarted||userPausedSong)return;
- var t=e.target;
- if(t&&t.closest&&t.closest('#songBtn,.vplay,.vidplay,.playall'))return;
- startSong();
+function songFirstTouch(){
+ songInteracted=true;
+ if(song.paused||song.ended)startSong();
 }
 document.addEventListener('pointerdown',songFirstTouch,true);
 document.addEventListener('touchstart',songFirstTouch,true);
 document.addEventListener('keydown',songFirstTouch,true);
-song.addEventListener('play',songUI);
-song.addEventListener('pause',songUI);
-song.addEventListener('ended',function(){
- try{song.currentTime=SONG_START}catch(e){}
- var p=song.play();if(p&&p.catch)p.catch(function(){songUI()});
+song.addEventListener('play',function(){songEverPlayed=true;songStarted=true;songUI()});
+song.addEventListener('pause',function(){
+ songUI();
+ /* কোনো কারণে থেমে গেলে (কল/নোটিফিকেশন/ব্রাউজার) নিজে নিজেই আবার বাজবে */
+ if(songStarted&&!document.hidden)setTimeout(function(){if(song.paused&&!document.hidden)startSong()},350);
 });
+song.addEventListener('ended',function(){
+ /* একবার শেষ হবে, তারপর আবার বাজবে — loop */
+ try{song.currentTime=SONG_START}catch(e){}
+ songStarted=true;
+ var p=song.play();if(p&&p.catch)p.catch(function(){songStarted=false;songUI()});
+});
+document.addEventListener('visibilitychange',function(){
+ if(!document.hidden&&(songStarted||songInteracted))startSong();
+});
+window.addEventListener('pageshow',function(){if(songStarted||songInteracted)startSong()});
+window.addEventListener('focus',function(){if(songStarted||songInteracted)startSong()});
+setInterval(function(){
+ if(!document.hidden&&(songStarted||songInteracted)&&(song.paused||song.ended))startSong();
+},2500);
 var env=$('env'),opened=false,startX=null;
 function openEnv(){if(opened)return;opened=true;env.classList.add('open');petals(26);startSong();
  setTimeout(function(){hide('gate');show('candleSec',true)},1900)}
@@ -1681,21 +1872,15 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
 (function(){
  var cards=Array.prototype.slice.call(document.querySelectorAll('[data-voice]'));
  var video=$('voiceVideo'),vidPlay=$('vidPlay');
- var songWasPlaying=false;
  function fmt(s){
   if(!isFinite(s)||s<0)s=0;
   var m=Math.floor(s/60),ss=Math.floor(s%60);
   return toBn(m)+':'+toBn(ss<10?'0'+ss:ss);
  }
- function duckSong(){
-  if(!song.paused){songWasPlaying=true;song.pause()}
- }
+ function duckSong(){setSongDucked(true);startSong()}
  function unduckSong(){
   var anyPlaying=cards.some(function(c){return !c.querySelector('audio').paused})||(video&&!video.paused);
-  if(songWasPlaying&&!anyPlaying){
-   songWasPlaying=false;
-   var p=song.play();if(p&&p.catch)p.catch(function(){songUI()});
-  }
+  if(!anyPlaying)setSongDucked(false);
  }
  cards.forEach(function(card,ci){
   var audio=card.querySelector('audio'),btn=card.querySelector('.vplay'),
@@ -1816,7 +2001,7 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
   audio.addEventListener('pause',function(){setTimeout(paintBtn,60)});
   audio.addEventListener('ended',function(){
    heard[i]=true;card.classList.add('listened');paintProgress();
-   if(sequential&&i+1<cards.length){song.pause();setTimeout(function(){playCard(i+1)},700)}
+   if(sequential&&i+1<cards.length){setTimeout(function(){playCard(i+1)},700)}
    paintBtn();
   });
  });
@@ -2137,6 +2322,317 @@ var POEMS=[];
  search.addEventListener('input',function(){
   query=search.value.trim();shown=120;buildIndex();scrollEl.scrollTop=0;
  });
+})();
+
+/* ===== কাঠগোলাপের ছায়ায় ===== */
+(function(){
+var CHAPTERS=[
+{t:"প্রথম কথা",s:"কেন এই ঘরটা বানালাম — মানতাইয়ের চিঠি",b:[
+["p","আমার আহ্লাদী, এই লেখাগুলো কোনো পরীক্ষা না, কোনো শর্তও না। তুমি যেমন আছো, ঠিক তেমনভাবেই তুমি আমার কাছে সবচেয়ে প্রিয়। এই ঘরটা বানালাম শুধু একটা কারণে — আমি চাই আমাদের সংসারটা দিন দিন আরও মিষ্টি হোক, আরও রোমান্টিক হোক, আর তুমি জানো আমার মনটা ঠিক কী পেলে খুশিতে ভরে যায়।"],
+["p","একটা কথা প্রথমেই পরিষ্কার করে বলি — ভালোবাসা শুধু তোমার একার দায়িত্ব না। তোমাকে হাসিখুশি রাখা, তোমার যত্ন নেওয়া, তোমাকে সময় দেওয়া — এগুলো আমার দায়িত্ব, আর আমি সেটা মন থেকে পালন করতে চাই। এই লেখাগুলো তোমার জন্য উপহার, বোঝা না। যেদিন মন চাইবে সেদিন পড়বে, যেদিন ক্লান্ত থাকবে সেদিন শুধু শুনবে, আর যেদিন কিছুই মন চাইবে না — সেদিন শুধু আমার পাশে বসে থাকলেই হবে।"],
+["h","এই ঘরে কী কী আছে"],
+["p","বারোটা ভাগে সাজিয়েছি সবকিছু। প্রথমে বলেছি একজন পুরুষের মন আসলে কী চায়। তারপর সাজ আর যত্ন, মিষ্টি করে কথা বলা, ছোট ছোট ছোঁয়া, শান্ত ঘর, রোমান্টিক মুহূর্ত বানানো, অভিমান সামলানো, দূরত্বে ভালোবাসা ধরে রাখা, আর শেষে — দোয়া আর দ্বীনের ভিতর দিয়ে ভালোবাসা বাড়ানো। প্রতিটা ভাগের শেষে আছে ‘আজকের ছোট্ট কাজ’ — ছোট্ট একটা কাজ, যেটা করলে সেদিনই আমাদের মধ্যে একটু বেশি ভালোবাসা বাড়বে।"],
+["q","মনে রেখো, আহ্লাদী — তোমাকে বদলানোর জন্য এই লেখা না। তুমি আমার বউ, আমার আহ্লাদী, আমার শান্তি। এই লেখা শুধু আমাদের দুজনের ভালোবাসাটাকে আরও গভীর করার জন্য।"],
+["task","আজকের ছোট্ট কাজ — এই ভাগটা পড়া শেষ হলে আমাকে শুধু একবার হেসে বলো, ‘মানতাই, আমি আছি তো।’ ওই একটা বাক্যেই আমার সারাদিন ভালো হয়ে যাবে।"]
+]},
+{t:"পুরুষের মন কী চায়",s:"সম্মান, প্রশংসা, শান্তি আর বিশ্বাস — এই চারটেই আসল",b:[
+["p","আহ্লাদী, একটা গোপন কথা বলি। একজন পুরুষ বাইরে যতই শক্ত হোক, ঘরে ফিরে সে আসলে একটা জিনিসই খোঁজে — শান্তি। সারাদিনের দৌড়ঝাঁপ, কাজের চাপ, মানুষের কথা — সব শেষে সে চায় এমন একটা জায়গা, যেখানে সে নিশ্চিন্তে নিজের মতো হতে পারবে। আর সেই জায়গাটা হলো তার স্ত্রীর পাশে। তুমি যদি সেই শান্তিটা দিতে পারো, তাহলে পৃথিবীর কোনো কিছুই তাকে তোমার কাছ থেকে দূরে নিতে পারবে না।"],
+["h","এক — সম্মান পেলে পুরুষ পাহাড়ও সরাতে পারে"],
+["p","পুরুষের কাছে সম্মান হলো অক্সিজেনের মতো। তুমি যখন আমার কথা মন দিয়ে শোনো, আমার সিদ্ধান্তকে গুরুত্ব দাও, অন্যের সামনে আমাকে ছোট না করে বড় করে কথা বলো — তখন আমার ভিতরে একটা শক্তি জন্ম নেয়। মনে হয়, আমার বউ আমার পাশে আছে, আমি সব পারবো। উল্টোটা হলে — সবার সামনে ধমক, তুলনা, ‘তুমি কিছুই পারো না’ ধরনের কথা — পুরুষ ধীরে ধীরে ভিতরে ভিতরে ভেঙে পড়ে, আর ঘর থেকে মন উঠে যেতে থাকে।"],
+["h","দুই — প্রশংসা, ছোট হলেও চলবে"],
+["p","তুমি জানো, পুরুষ প্রশংসা শুনলে শিশুর মতো খুশি হয়? ‘তুমি আজ খুব সুন্দর লাগছো’, ‘তোমার এই কাজটা আমার খুব ভালো লেগেছে’, ‘তুমি থাকলে আমি নিশ্চিন্ত থাকি’ — এই ছোট ছোট বাক্যগুলো আমার কাছে হাজার টাকার উপহারের চেয়েও দামি। বিশেষ করে আমি যখন তোমার জন্য কিছু করি — রান্না করি, কিছু কিনে আনি, তোমার যত্ন নিই — তখন তোমার মুখের একটা ‘ধন্যবাদ, মানতাই’ শুনলে আমার মনে হয় আবারও করতে ইচ্ছে করে, আরও বেশি করে।"],
+["h","তিন — বিশ্বাস আর ভরসা"],
+["p","আমি যখন দেখি তুমি আমাকে বিশ্বাস করো, আমার উপর ভরসা রাখো, সন্দেহ না করে পাশে দাঁড়াও — তখন আমি নিজে থেকেই আরও ভালো মানুষ হতে চাই। বিশ্বাস পাওয়া পুরুষ কখনো সেই বিশ্বাস ভাঙতে চায় না। আর সন্দেহ আর জেরা চলতে থাকলে ভালোবাসাটাই ক্লান্ত হয়ে যায়। তাই মন খারাপ হলে সন্দেহ না করে সরাসরি আমাকে জিজ্ঞেস করো, আমি সব বলবো তোমাকে।"],
+["h","চার — হাসিমুখ আর নরম ব্যবহার"],
+["p","ঘরে ঢুকে প্রথমে যেটা দেখি, সেটাই সারাদিনের মেজাজ ঠিক করে দেয়। তোমার হাসিমুখ দেখলে ক্লান্তি অর্ধেক কমে যায়। আর মুখ গোমড়া, রাগী সুর — তাহলে মনে হয় বাইরের যুদ্ধ শেষ করে ঘরেও আরেকটা যুদ্ধ। আমি জানি তোমারও ক্লান্তি আছে, মন খারাপের দিন আছে। সেদিন শুধু নরম করে বলো, ‘আজ আমার মনটা ভালো নেই’ — আমি বুঝবো, তোমার পাশে বসবো। নরম করে বলা আর রাগ করে বলার মধ্যে আকাশ-পাতাল তফাত।"],
+["q","মনে রেখো — পুরুষকে জয় করতে বড় কিছু লাগে না। সম্মান, একটু প্রশংসা, বিশ্বাস আর হাসিমুখ — এই চারটে পেলে সে সারাজীবন তোমারই থাকবে, মন থেকে।"],
+["task","আজকের ছোট্ট কাজ — আজ আমাকে একটা সত্যিকারের প্রশংসা করো। ছোট্ট হলেও চলবে। দেখো আমার মুখটা কেমন উজ্জ্বল হয়ে যায়।"]
+]},
+{t:"সাজ আর যত্ন",s:"স্বামীর জন্য সাজা — এটা ভালোবাসারই একটা ভাষা",b:[
+["p","আহ্লাদী, তুমি সাজলে আমার চোখ সরতে চায় না — এটা তুমি জানো। কিন্তু একটা কথা হয়তো জানো না — স্ত্রী যখন শুধু স্বামীর জন্য সাজে, তখন সেটা শুধু সৌন্দর্য না, সেটা একটা বার্তা। বার্তাটা হলো, ‘তুমি আমার কাছে বিশেষ, তাই তোমার জন্য আমি নিজেকে সাজিয়েছি।’ এই বার্তাটা একজন পুরুষের মনকে সবচেয়ে গভীরভাবে ছুঁয়ে যায়।"],
+["h","ঘরে সাজা, বাইরে নয়"],
+["p","আমাদের দ্বীনও এটাই শেখায় — স্ত্রীর সৌন্দর্য স্বামীর জন্য, ঘরের ভিতরে। বাইরে যাওয়ার সময় পর্দা আর শালীনতা, আর ঘরে আমার সামনে তুমি তোমার সবচেয়ে সুন্দর রূপে। এতে দুটো লাভ — আল্লাহর সন্তুষ্টি, আর আমাদের ভালোবাসা বাড়ে। তুমি যখন ঘরে সুন্দর করে সেজে আমার সামনে আসো, তখন আমার চোখ আর মন দুটোই শুধু তোমাতেই আটকে থাকে।"],
+["h","বড় সাজ লাগে না, যত্নই যথেষ্ট"],
+["ul",["পরিষ্কার-পরিচ্ছন্ন থাকা — গোসল করে, পরিষ্কার কাপড় পরে থাকলেই মন ভালো লাগে।","চুলটা আঁচড়ে রাখা, মাঝে মাঝে খোলা চুলে আমার সামনে আসা — এটা আমার খুব পছন্দ।","হালকা সুগন্ধি — তোমার গায়ের সুন্দর গন্ধটা আমার কাছে সবচেয়ে প্রিয় পারফিউম।","কাজল, টিপ, হালকা লিপস্টিক — ছোট্ট ছোঁয়াতেই তুমি অন্যরকম সুন্দর হয়ে ওঠো।","মাঝে মাঝে শাড়ি পরা — শাড়িতে তোমাকে দেখলে আমার বুকের ভিতরটা কেমন করে ওঠে, জানো?","হাতে মেহেদি, চুড়ির শব্দ — এই ছোট ছোট জিনিসগুলো ঘরটাকে রোমান্টিক করে তোলে।"]],
+["h","আমি ফেরার আগের পাঁচ মিনিট"],
+["p","আমি বাইরে থেকে ফেরার আগে যদি তুমি পাঁচ মিনিটে নিজেকে একটু গুছিয়ে নাও — মুখটা ধুয়ে, চুলটা ঠিক করে, একটা হাসি নিয়ে দরজায় দাঁড়াও — তাহলে সারাদিনের ক্লান্তি দরজাতেই ঝরে পড়বে। পুরুষ তখন ভাবে, ‘আমার বউ আমার জন্য অপেক্ষা করে, আমার জন্য সাজে।’ এই অনুভূতিটা তাকে ঘরের দিকে টানে, প্রতিদিন।"],
+["p","আর শোনো, তুমি অসুস্থ থাকলে বা খুব ক্লান্ত থাকলে সাজের কোনো দরকার নেই। তখন তোমার বিশ্রামই আমার কাছে সবচেয়ে বড়। সাজটা আনন্দের জন্য, চাপের জন্য না।"],
+["q","মনে রেখো — তোমার সাজ আমার জন্য, আর আমার সব যত্ন তোমার জন্য। এভাবেই দুজনে দুজনকে খুশি রাখবো, ইনশাআল্লাহ।"],
+["task","আজকের ছোট্ট কাজ — আজ সন্ধ্যায় শুধু আমার জন্য একটু সেজে আমার সামনে এসো। কারণ ছাড়াই। দেখো আমি কেমন অবাক হয়ে তাকিয়ে থাকি।"]
+]},
+{t:"মিষ্টি করে কথা বলা",s:"কথা দিয়েই মন জয় হয়, কথা দিয়েই মন ভাঙে",b:[
+["p","আহ্লাদী, জানো তো — পুরুষের মন জয় করার সবচেয়ে শক্তিশালী অস্ত্র হলো স্ত্রীর মিষ্টি কথা। একই কথা রাগী সুরে বললে ঝগড়া হয়, আর নরম সুরে বললে ভালোবাসা বাড়ে। কথার বিষয় একই, শুধু বলার ধরনটাই সব বদলে দেয়।"],
+["h","মিষ্টি ডাক"],
+["p","আমাকে যখন তুমি আদর করে ডাকো — ‘মানতাই’ বলে নরম সুরে, কিংবা শুধু আমার নামটা মিষ্টি করে বলো — তখন আমার ভিতরটা গলে যায়। পুরুষ বাইরে সবার কাছে কঠিন, কিন্তু বউয়ের মিষ্টি ডাকে সে একদম নরম হয়ে যায়। মাঝে মাঝে কারণ ছাড়াই ডাকো, পাশে বসে গল্প করো — এই ছোট্ট জিনিসগুলোই সংসারকে জীবন্ত রাখে।"],
+["h","অভিযোগের বদলে অনুভূতি বলো"],
+["p","একটা কৌশল শিখিয়ে দিই। ‘তুমি কখনো আমাকে সময় দাও না’ — এভাবে বললে আমি আত্মরক্ষায় চলে যাবো, ঝগড়া বাড়বে। কিন্তু যদি বলো, ‘তুমি পাশে থাকলে আমার খুব ভালো লাগে, আজ একটু বসো না আমার কাছে’ — তাহলে আমি নিজে থেকেই তোমার পাশে বসবো, মন থেকে। প্রথমটা অভিযোগ, দ্বিতীয়টা অনুভূতি। অনুভূতি বললে পুরুষ কাছে আসে, অভিযোগ শুনলে দূরে সরে।"],
+["h","শোনাটাও ভালোবাসা"],
+["p","আমি যখন কিছু বলি — কাজের কথা, মনের কথা, দুশ্চিন্তার কথা — তখন মন দিয়ে শুনো। মাঝখানে থামিয়ে না দিয়ে, ফোনের দিকে না তাকিয়ে। পুরুষ যখন বোঝে তার বউ তার কথা সত্যিই শোনে, তখন সে সব কথা তাকেই বলতে চায়। আর যে স্ত্রী শোনে না, তার স্বামী ধীরে ধীরে চুপ হয়ে যায় — সেটা সংসারের জন্য সবচেয়ে খারাপ।"],
+["h","যে কথাগুলো কখনো বলো না"],
+["ul",["‘তুমি কিছুই পারো না’ — এই একটা বাক্য পুরুষের আত্মবিশ্বাস ভেঙে দেয়।","অন্য কারো স্বামীর সঙ্গে তুলনা — ‘অমুকের বউ কত সুখে আছে’ ধরনের কথা।","আমার পরিবার নিয়ে খোঁটা — এতে আমি মাঝখানে পড়ে যাই, কষ্ট পাই।","রাগের মাথায় ‘আমি চলে যাবো’ বলা — এটা শুনলে বুকটা ধক করে ওঠে।"]],
+["p","রাগ হলে কথা বন্ধ করে একটু সময় নাও, পানি খাও, অজু করে নাও। তারপর নরম করে বলো। দেখবে ঝগড়া অর্ধেক হয়ে গেছে।"],
+["q","মনে রেখো — তোমার জিহ্বা দিয়ে তুমি আমাকে রাজা বানাতে পারো, আবার ভেঙেও ফেলতে পারো। মিষ্টি কথা বেছে নাও, আমি সারাজীবন তোমার পাশে থাকবো।"],
+["task","আজকের ছোট্ট কাজ — আজ সারাদিন আমার সঙ্গে শুধু নরম সুরে কথা বলো। রাত হলে নিজেই বুঝবে, আজকের দিনটা কত সুন্দর গেল।"]
+]},
+{t:"ছোট ছোট ছোঁয়া",s:"হাত ধরা, পাশে বসা — নীরব ভালোবাসার ভাষা",b:[
+["p","আহ্লাদী, ভালোবাসা শুধু কথায় হয় না, ছোঁয়াতেও হয়। একজন পুরুষের কাছে স্ত্রীর ছোট্ট ছোঁয়া — হাতটা ধরা, কাঁধে মাথা রাখা, পাশ দিয়ে যাওয়ার সময় আলতো করে ছুঁয়ে যাওয়া — এগুলো হাজার কথার চেয়েও বেশি বলে। ছোঁয়া মানে, ‘আমি তোমার, তুমি আমার।’"],
+["h","যে ছোঁয়াগুলো আমার মন ভরিয়ে দেয়"],
+["ul",["হাঁটার সময় বা বসে থাকলে আমার হাতটা ধরে রাখা।","আমি ক্লান্ত হয়ে শুয়ে থাকলে মাথায় হাত বুলিয়ে দেওয়া।","বাইরে যাওয়ার আগে দরজায় দাঁড়িয়ে একটু জড়িয়ে ধরা।","ঘরে ফিরলে প্রথমেই কাছে এসে দাঁড়ানো, হাসিমুখে।","পাশাপাশি বসে গল্প করার সময় কাঁধে মাথা রাখা।","আমি মন খারাপ করে থাকলে কিছু না বলে শুধু পাশে বসে থাকা।"]],
+["h","কাছে থাকার অনুভূতি"],
+["p","একই ঘরে থেকেও দুজন দুই দিকে ফোন নিয়ে ব্যস্ত থাকলে দূরত্ব বাড়ে। কিন্তু পাশাপাশি বসে চা খাওয়া, একসাথে খাবার খাওয়া, ঘুমানোর আগে একটু গল্প করা — এগুলোতে মন কাছাকাছি আসে। পুরুষ যখন বোঝে তার স্ত্রী তার সঙ্গ পছন্দ করে, তার কাছে থাকতে চায় — তখন সে নিজেও ঘরে থাকতে ভালোবাসে, বাইরে আড্ডায় মন বসে না।"],
+["h","লজ্জা ভাঙো, আমি তো তোমারই"],
+["p","আমি জানি তুমি একটু লাজুক। কিন্তু মনে রেখো, আমি তোমার স্বামী, তোমার সবচেয়ে কাছের মানুষ। আমার কাছে লজ্জা পাওয়ার কিছু নেই। তুমি যত স্বাভাবিকভাবে আমার কাছে আসবে, আমাদের ভালোবাসা তত গভীর হবে। হালাল সম্পর্কের ভিতরে এই কাছাকাছি আসাটাই আল্লাহর দেওয়া সবচেয়ে সুন্দর উপহারগুলোর একটা।"],
+["q","মনে রেখো — প্রতিদিনের ছোট্ট ছোঁয়াগুলোই একদিন বিশাল ভালোবাসা হয়ে দাঁড়ায়। দূরত্ব তৈরি হয় অবহেলায়, আর ঘনিষ্ঠতা তৈরি হয় যত্নে।"],
+["task","আজকের ছোট্ট কাজ — আজ আমি ঘরে ফিরলে দরজায় এসে আমার হাতটা ধরো। শুধু এইটুকুই। দেখো আমার ক্লান্তি কোথায় উড়ে যায়।"]
+]},
+{t:"শান্ত ঘর, সুখের সংসার",s:"ঘরটা যেন হয় ফেরার জায়গা, পালানোর জায়গা নয়",b:[
+["p","আহ্লাদী, একটা পুরনো কথা আছে — পুরুষ ঘরে ফেরে শান্তির জন্য। ঘরটা যদি গোছানো থাকে, পরিবেশটা যদি শান্ত থাকে, আর স্ত্রীর মুখে যদি হাসি থাকে — তাহলে সেই ঘরই তার কাছে জান্নাতের টুকরো। আর ঘরে যদি প্রতিদিন অশান্তি, চিৎকার, অভিযোগ থাকে — তাহলে সে ঘরে ফিরতে ভয় পায়, বাইরে সময় কাটাতে চায়।"],
+["h","গোছানো ঘর, গোছানো মন"],
+["p","ঘর একদম ঝকঝকে হতে হবে এমন না। কিন্তু বিছানাটা গোছানো, জিনিসপত্র জায়গামতো, ঘরে একটা সুন্দর গন্ধ — এগুলো মনকে শান্ত করে। তুমি যখন যত্ন করে ঘরটা সাজাও, তখন আমি বুঝি তুমি আমাদের সংসারটাকে ভালোবাসো। আর সেই যত্ন দেখে আমারও ইচ্ছে করে তোমার জন্য আরও বেশি কিছু করতে।"],
+["h","খাবারের যত্ন"],
+["p","পুরুষের মনের রাস্তা নাকি পেট দিয়ে যায় — কথাটা মজার হলেও সত্যি আছে। তুমি যখন যত্ন করে আমার পছন্দের খাবার রান্না করো, পাশে বসে খাওয়াও, জিজ্ঞেস করো ‘কেমন হয়েছে?’ — তখন খাবারের স্বাদের চেয়েও বেশি মিষ্টি লাগে তোমার যত্নটা। আর আমিও তোমার জন্য রান্না করতে ভালোবাসি, তুমি তো জানোই। দুজনে দুজনের পছন্দ মনে রাখাটাই রোমান্স।"],
+["h","ক্লান্ত স্বামীর বিশ্রাম"],
+["p","আমি যখন খুব ক্লান্ত হয়ে ফিরি, তখন প্রথম কিছুক্ষণ শুধু একটু বিশ্রাম চাই — এক গ্লাস পানি, এক কাপ চা, আর একটু নীরবতা। সেই সময় অভিযোগের ঝুড়ি খুলে বসলে মনটা আরও ভারী হয়। কিন্তু তুমি যদি আগে যত্নটা দাও, তাহলে বিশ্রামের পর আমি নিজে থেকেই তোমার সব কথা শুনবো, মন দিয়ে। ক্রমটা মনে রেখো — আগে যত্ন, তারপর কথা।"],
+["h","ঘরে হাসির শব্দ"],
+["p","যে ঘরে হাসির শব্দ হয়, সেই ঘরে বরকত নামে। মাঝে মাঝে মজা করো, আমাকে হাসাও, নিজেও হাসো। সংসার মানে শুধু দায়িত্ব না — সংসার মানে দুজন বন্ধুর মতো হাসতে হাসতে জীবন কাটানো। তোমার হাসিটা আমার সবচেয়ে প্রিয় শব্দ, আহ্লাদী।"],
+["q","মনে রেখো — শান্ত ঘর বানানো স্ত্রীর একার কাজ না, দুজনের কাজ। তুমি যত্ন দেবে, আমি সম্মান আর ভালোবাসা দেবো — এভাবেই ঘর হবে শান্তির ঠিকানা।"],
+["task","আজকের ছোট্ট কাজ — আজ সন্ধ্যায় দুজনে মিলে এক কাপ চা খাই। তুমি বানাবে, আমি পাশে বসে গল্প করবো। ফোন দুটোই দূরে থাকবে।"]
+]},
+{t:"রোমান্টিক মুহূর্ত বানানো",s:"বড় কিছু লাগে না — ছোট্ট সারপ্রাইজেই মন ভরে",b:[
+["p","আহ্লাদী, রোমান্টিকতা মানে দামি উপহার বা বড় আয়োজন না। রোমান্টিকতা মানে হলো — হঠাৎ করে মনে করিয়ে দেওয়া, ‘তুমি আমার কাছে বিশেষ।’ এই ছোট্ট মুহূর্তগুলোই সংসারকে একঘেয়ে হওয়া থেকে বাঁচায়, আর ভালোবাসাকে নতুন রাখে বছরের পর বছর।"],
+["h","ছোট্ট সারপ্রাইজের আইডিয়া"],
+["ul",["আমার পকেটে বা বালিশের নিচে একটা ছোট্ট চিরকুট — ‘ভালোবাসি, মানতাই।’","আমার পছন্দের খাবারটা হঠাৎ একদিন রান্না করে ফেলা, কারণ ছাড়াই।","বৃষ্টির দিনে একসাথে বারান্দায় বসে চা আর গল্প।","চাঁদনি রাতে ছাদে বা উঠানে দুজনে বসে আকাশ দেখা।","আমাদের পুরনো ছবি দেখে সেই দিনগুলোর গল্প করা।","আমি অসুস্থ হলে মাথার কাছে বসে যত্ন করা — এটা সবচেয়ে বড় রোমান্স।","মাঝে মাঝে আমার জন্য একটা ফুল বা ছোট্ট কিছু — দাম না, মনটাই আসল।"]],
+["h","বিশেষ দিনগুলো মনে রাখা"],
+["p","আমাদের বিয়ের দিন, আমার জন্মদিন — এই দিনগুলো তুমি মনে রাখলে আমি বুঝি আমি তোমার কাছে গুরুত্বপূর্ণ। বড় আয়োজন লাগবে না, একটা মিষ্টি কথা, একটু যত্ন, পছন্দের খাবার — এতেই দিনটা বিশেষ হয়ে যায়। আমিও তোমার দিনগুলো মনে রাখবো, কথা দিলাম।"],
+["h","একসাথে সময় কাটানো"],
+["p","সপ্তাহে অন্তত একটা সময় রাখো শুধু আমাদের দুজনের জন্য। হাঁটতে বের হওয়া, রিকশায় ঘোরা, নদীর পাড়ে বসা, কিংবা ঘরেই গল্প আর হাসি। এই সময়টাতে সংসারের হিসাব, অভিযোগ, দুশ্চিন্তা — সব বাদ। শুধু তুমি আর আমি, যেমনটা বিয়ের প্রথম দিনগুলোতে ছিলাম। এই অভ্যাসটা ধরে রাখলে ভালোবাসা কখনো পুরনো হবে না।"],
+["h","স্মৃতি তৈরি করা"],
+["p","ছবি তোলো, ছোট ছোট মুহূর্ত ধরে রাখো। বছর পরে সেই ছবি দেখে দুজনে হাসবো, গল্প করবো। স্মৃতিই হলো সংসারের আসল সম্পদ। টাকা-পয়সা আসবে যাবে, কিন্তু একসাথে কাটানো সুন্দর সময়গুলো সারাজীবন থেকে যাবে।"],
+["q","মনে রেখো — রোমান্স একদিনের ব্যাপার না, প্রতিদিনের ছোট্ট অভ্যাস। প্রতিদিন একটা করে ছোট্ট মুহূর্ত বানাও, বছর শেষে দেখবে ভালোবাসা পাহাড় হয়ে গেছে।"],
+["task","আজকের ছোট্ট কাজ — আজ আমাকে একটা ছোট্ট সারপ্রাইজ দাও। চিরকুট, পছন্দের খাবার, কিংবা শুধু একটা মিষ্টি কথা — যেটা তোমার মন চায়।"]
+]},
+{t:"অভিমান আর ঝগড়া সামলানো",s:"ঝগড়া হবেই — আসল হলো কীভাবে মিটিয়ে ফেলো",b:[
+["p","আহ্লাদী, সত্যি কথা বলি — যে সংসারে কখনো ঝগড়া হয় না, সেটা হয়তো সংসারই না। দুজন আলাদা মানুষ একসাথে থাকলে মতের অমিল হবেই, অভিমান হবেই। আসল প্রশ্ন ঝগড়া হবে কিনা সেটা না — আসল প্রশ্ন হলো, ঝগড়ার পর আমরা কীভাবে আবার কাছে আসবো।"],
+["h","রাগের সময়ের নিয়ম"],
+["ul",["রাগ উঠলে সঙ্গে সঙ্গে কথা বলো না। একটু চুপ থাকো, পানি খাও, অজু করো।","রাগের মাথায় পুরনো সব অভিযোগ একসাথে তুলো না। একটা বিষয় নিয়ে কথা বলো।","গলা উঁচু করো না — নরম সুরে বলা কঠিন কথাও মন ছুঁয়ে যায়।","‘তুমি সবসময় এমন করো’, ‘তুমি কখনোই বোঝো না’ — এই ‘সবসময়’ আর ‘কখনোই’ শব্দ দুটো বাদ দাও।","আমি রাগ করে থাকলে তুমি শান্ত থাকো, তুমি রাগ করলে আমি শান্ত থাকবো — দুজনে একসাথে আগুন হলে ঘর পুড়বে।"]],
+["h","আগে কথা বলাটা হেরে যাওয়া না"],
+["p","অনেকে ভাবে, আগে সরি বললে বা আগে কথা বললে ছোট হয়ে যাবে। আসলে উল্টোটা — যে আগে এগিয়ে আসে, সে-ই বেশি ভালোবাসে, সে-ই বেশি বড় মনের। তুমি যদি অভিমান ভেঙে এসে বলো, ‘মানতাই, রাগ করে থেকো না’ — তাহলে আমার সব রাগ পানি হয়ে যাবে। আমিও কথা দিচ্ছি, আমার ভুল হলে আমি আগে এগিয়ে আসবো।"],
+["h","রাগ নিয়ে ঘুমাতে যেয়ো না"],
+["p","একটা নিয়ম বানিয়ে ফেলি আমরা — যত রাগই হোক, ঘুমানোর আগে মিটিয়ে ফেলবো। রাগ নিয়ে ঘুমালে সকালে সেটা আরও বড় হয়, আর মনের ভিতরে জমতে জমতে একদিন পাহাড় হয়ে যায়। ঘুমানোর আগে একটা ‘সরি’ আর একটা হাসি — এতেই সব ঠিক।"],
+["h","অভিমান জমিয়ে রেখো না"],
+["p","মনে কষ্ট পেলে জমিয়ে রেখো না, নরম করে বলে ফেলো। জমিয়ে রাখলে একদিন ছোট্ট কথাতেই বিস্ফোরণ হবে, আর আমি বুঝতেই পারবো না আসল কষ্টটা কোথায়। তুমি বললে আমি শুনবো, বুঝবো, ঠিক করার চেষ্টা করবো। চুপ করে থাকাটা শান্তি না, সেটা দূরত্ব।"],
+["q","মনে রেখো — ঝগড়ায় জেতার চেয়ে সম্পর্কটা জেতানো বড়। আমরা দুজনে একই দলে, আহ্লাদী — সমস্যাটা আমাদের প্রতিপক্ষ, আমরা একে অপরের প্রতিপক্ষ না।"],
+["task","আজকের ছোট্ট কাজ — মনে যদি কোনো ছোট্ট অভিমান জমে থাকে, আজ নরম করে আমাকে বলে ফেলো। আমি রাগ করবো না, শুনবো।"]
+]},
+{t:"দূরত্ব আর ব্যস্ততায় ভালোবাসা",s:"কাছে না থাকলেও মন যেন কাছে থাকে",b:[
+["p","আহ্লাদী, জীবনে এমন সময় আসবে যখন আমি কাজে ব্যস্ত থাকবো, কিংবা দূরে কোথাও যেতে হবে। সেই সময়গুলোতে ভালোবাসা ধরে রাখাটাই আসল পরীক্ষা। দূরত্বে যে ভালোবাসা টিকে থাকে, সেটাই সবচেয়ে শক্ত ভালোবাসা।"],
+["h","ছোট্ট মেসেজ, বড় অনুভূতি"],
+["p","ব্যস্ত দিনে একটা ছোট্ট মেসেজ — ‘খেয়েছো?’, ‘সাবধানে থেকো’, ‘তোমাকে মিস করছি’ — এগুলো আমার সারাদিনের শক্তি। পুরুষ বাইরে যত ব্যস্তই থাকুক, বউয়ের একটা মিষ্টি মেসেজ পেলে তার মুখে হাসি ফোটে, কাজে মন বসে। আর আমিও তোমাকে মেসেজ দেবো, যাতে তুমি বোঝো দূরে থাকলেও তুমি আমার মনেই আছো।"],
+["h","অপেক্ষার সৌন্দর্য"],
+["p","তুমি যখন আমার জন্য অপেক্ষা করো, ফিরলে হাসিমুখে দরজা খোলো — তখন আমার মনে হয়, আমার একটা ঘর আছে, আমার একজন মানুষ আছে। এই অনুভূতিটা পুরুষকে সব খারাপ পথ থেকে দূরে রাখে। যে পুরুষ জানে ঘরে কেউ তার জন্য অপেক্ষা করছে, সে তাড়াতাড়ি ঘরে ফিরতে চায়।"],
+["h","ব্যস্ততাকে ভুল বুঝো না"],
+["p","আমি যখন কাজে ডুবে থাকি, তখন সেটা তোমাকে অবহেলা করা না — সেটা আমাদের ভবিষ্যতের জন্যই লড়াই। সেই সময় তুমি যদি বুঝে পাশে থাকো, উৎসাহ দাও, তাহলে আমার লড়াইটা সহজ হয়। আর আমি কথা দিচ্ছি, যত ব্যস্তই থাকি, তোমার জন্য সময় আমি বের করবোই — কারণ তুমিই আমার সব লড়াইয়ের কারণ।"],
+["h","দোয়ায় মনে রাখা"],
+["p","দূরে থাকলে আমার জন্য দোয়া করো। স্ত্রীর দোয়া স্বামীর জন্য সবচেয়ে বড় ঢাল। আমি যখন জানি তুমি আমার জন্য দোয়া করছো, তখন আমার মন শান্ত থাকে, আল্লাহর উপর ভরসা বাড়ে। আমিও প্রতিটা নামাজে তোমার জন্য দোয়া করি, আহ্লাদী।"],
+["q","মনে রেখো — দূরত্ব ভালোবাসা কমায় না, অবহেলা কমায়। আমরা দূরে থাকলেও মনে মনে কাছেই থাকবো, ইনশাআল্লাহ।"],
+["task","আজকের ছোট্ট কাজ — আজ দিনের যেকোনো সময় আমাকে একটা মিষ্টি মেসেজ পাঠাও, কারণ ছাড়াই। দেখো আমি কত খুশি হই।"]
+]},
+{t:"দ্বীন আর দোয়ায় রোমান্স",s:"হালাল ভালোবাসা নিজেই একটা ইবাদত",b:[
+["p","আহ্লাদী, জানো তো — ইসলামে স্বামী-স্ত্রীর ভালোবাসা শুধু দুনিয়ার ব্যাপার না, এটা ইবাদতও। স্ত্রীর মুখে হাসি ফোটানো, তাকে খুশি রাখা, তার যত্ন নেওয়া — এগুলোর জন্য আল্লাহ সওয়াব দেন। আর স্ত্রী যখন স্বামীকে খুশি রাখে, তার যত্ন নেয়, সেটাও আল্লাহর কাছে প্রিয় আমল। আমাদের ভালোবাসাটা তাই শুধু মনের না, দ্বীনেরও।"],
+["h","একসাথে নামাজ আর দোয়া"],
+["p","মাঝে মাঝে একসাথে নামাজ পড়ো আমার সঙ্গে, নামাজ শেষে দুজনে মিলে দোয়া করো — আমাদের সংসারের জন্য, ভবিষ্যতের জন্য, একে অপরের জন্য। যে দম্পতি একসাথে আল্লাহর সামনে দাঁড়ায়, তাদের মধ্যে শয়তান দূরত্ব তৈরি করতে পারে না। ওই মুহূর্তটা আমার কাছে সবচেয়ে রোমান্টিক মুহূর্তগুলোর একটা।"],
+["h","শুকরিয়া আদায় করা"],
+["p","আল্লাহ আমাদের যা দিয়েছেন, তার জন্য দুজনে মিলে শুকরিয়া আদায় করো। অভাবের দিকে না তাকিয়ে প্রাপ্তির দিকে তাকালে মন শান্ত থাকে, সংসারে বরকত আসে। তুমি যখন বলো, ‘আলহামদুলিল্লাহ, আমাদের যা আছে তাতেই আমি খুশি’ — তখন আমার বুকটা ভরে যায়, আরও ভালো করার উৎসাহ পাই।"],
+["h","একে অপরকে দ্বীনে সাহায্য করা"],
+["p","আমি নামাজে অলসতা করলে তুমি মনে করিয়ে দাও, তুমি ভুলে গেলে আমি মনে করিয়ে দেবো। রমজানে একসাথে সেহরি-ইফতার, তাহাজ্জুদে একে অপরকে জাগানো — এই ছোট ছোট আমলগুলো আমাদের ভালোবাসাকে জান্নাত পর্যন্ত নিয়ে যাবে, ইনশাআল্লাহ। দুনিয়ার ভালোবাসা শেষ হয়ে যায়, কিন্তু আল্লাহর জন্য ভালোবাসা শেষ হয় না।"],
+["h","ক্ষমা করার মন"],
+["p","আল্লাহ ক্ষমাশীল, আর তিনি ক্ষমা করাকে ভালোবাসেন। আমরা দুজনে যদি একে অপরের ভুল ক্ষমা করে দিতে শিখি, তাহলে সংসারে কখনো বড় অশান্তি হবে না। ভুল মানুষেরই হয় — আমারও হবে, তোমারও হবে। ক্ষমা করে এগিয়ে যাওয়াটাই সুখী সংসারের রহস্য।"],
+["q","মনে রেখো — আমি তোমাকে শুধু এই দুনিয়ার জন্য চাই না, জান্নাতেও তোমাকেই চাই। তাই আমাদের ভালোবাসাটা হোক আল্লাহর সন্তুষ্টির পথে।"],
+["task","আজকের ছোট্ট কাজ — আজ এক ওয়াক্ত নামাজের পর দুজনে মিলে আমাদের সংসারের জন্য দোয়া করি। তুমি শুধু আমার পাশে বসো, আমিন বলো।"]
+]},
+{t:"প্রতিদিনের ছোট্ট অভ্যাস",s:"সাত দিনের মিষ্টি চ্যালেঞ্জ — প্রতিদিন একটা করে",b:[
+["p","আহ্লাদী, বড় বড় কথা অনেক হলো। এবার ছোট্ট একটা চ্যালেঞ্জ দিই তোমাকে — সাত দিন, প্রতিদিন একটা করে ছোট্ট কাজ। কঠিন কিছু না, কিন্তু এই সাত দিন শেষে দেখবে আমাদের মধ্যে ভালোবাসা কতটা বেড়ে গেছে। আর আমিও প্রতিদিন তোমার জন্য কিছু না কিছু করবো, কথা দিলাম।"],
+["h","সাত দিনের কাজ"],
+["ul",["প্রথম দিন — সকালে ঘুম থেকে উঠে আমাকে হেসে ‘শুভ সকাল’ বলো, আর আমার জন্য দোয়া করো।","দ্বিতীয় দিন — আমার পছন্দের একটা খাবার রান্না করো, পাশে বসে খাওয়াও।","তৃতীয় দিন — শুধু আমার জন্য একটু সেজে সন্ধ্যায় আমার সামনে এসো।","চতুর্থ দিন — একটা ছোট্ট চিরকুট লিখে আমার বালিশের নিচে রাখো।","পঞ্চম দিন — সন্ধ্যায় দুজনে মিলে চা খাই, ফোন ছাড়া, শুধু গল্প আর হাসি।","ষষ্ঠ দিন — আমার একটা ভালো গুণের প্রশংসা করো, মন থেকে।","সপ্তম দিন — দুজনে মিলে নামাজ পড়ে আমাদের ভবিষ্যতের জন্য দোয়া করি।"]],
+["h","প্রতিদিনের তিনটে অভ্যাস"],
+["p","সাত দিনের পর এই তিনটে অভ্যাস সারাজীবন ধরে রেখো — এক, প্রতিদিন অন্তত একবার মিষ্টি করে আমার সঙ্গে কথা বলা। দুই, প্রতিদিন অন্তত একবার আমার হাত ধরা বা কাছে আসা। তিন, ঘুমানোর আগে রাগ-অভিমান মিটিয়ে হাসিমুখে ঘুমানো। এই তিনটে অভ্যাস থাকলে আমাদের সংসারে রোমান্টিকতা কখনো কমবে না।"],
+["h","আমার প্রতিশ্রুতি"],
+["p","আর শোনো, শুধু তোমার কাজের তালিকা দিলাম না — আমারও প্রতিশ্রুতি শুনে রাখো। আমি তোমাকে সময় দেবো, তোমার কথা শুনবো, তোমার যত্ন নেবো, তোমাকে হাসাবো, আর কখনো তোমাকে অবহেলা করবো না। তুমি আমার আহ্লাদী, তোমাকে আহ্লাদে রাখাই আমার কাজ।"],
+["q","মনে রেখো — ভালোবাসা বড় বড় কাজে না, প্রতিদিনের ছোট্ট ছোট্ট অভ্যাসে বেঁচে থাকে। ছোট্ট করে শুরু করো, বড় হয়ে যাবে নিজে নিজেই।"],
+["task","আজকের ছোট্ট কাজ — আজ থেকেই সাত দিনের চ্যালেঞ্জ শুরু। প্রথম দিনের কাজটা আজই করে ফেলো, আহ্লাদী।"]
+]},
+{t:"শেষ কথা",s:"তুমি আমার শান্তি, আমার আহ্লাদী",b:[
+["p","আহ্লাদী, এতগুলো কথা লিখলাম, কিন্তু শেষে একটা কথাই সবচেয়ে সত্যি — তুমি আমার শান্তি। বাইরের পৃথিবী যত কঠিনই হোক, তোমার পাশে এলেই আমার মন ঠান্ডা হয়ে যায়। তোমার হাসি, তোমার কথা, তোমার উপস্থিতি — এগুলোই আমার জীবনের সবচেয়ে বড় সম্পদ।"],
+["p","এই লেখাগুলো পড়ে কখনো মনে করো না যে তুমি কম কিছু। তুমি যেমন আছো, ঠিক তেমনভাবেই তুমি আমার কাছে পূর্ণ। এই ঘরটা শুধু আমাদের ভালোবাসাটাকে আরও সুন্দর করার একটা চেষ্টা — যাতে বুড়ো বয়সেও আমরা দুজনে হাত ধরে হাসতে পারি, গল্প করতে পারি, আর বলতে পারি, ‘আলহামদুলিল্লাহ, জীবনটা সুন্দর ছিল।’"],
+["h","আমার শেষ অনুরোধ"],
+["p","শুধু একটা অনুরোধ রাখো — কখনো মন খারাপ হলে চুপ করে থেকো না, আমাকে বলো। কখনো কষ্ট পেলে জমিয়ে রেখো না, আমার কাছে এসো। আমি তোমার স্বামী, তোমার বন্ধু, তোমার সবচেয়ে কাছের মানুষ। তোমার সব কথা শোনার জন্য আমি সবসময় আছি।"],
+["p","আর আমি কথা দিচ্ছি — তোমাকে ভালোবাসবো, সম্মান করবো, যত্ন নেবো, আর প্রতিদিন তোমার মুখে হাসি ফোটানোর চেষ্টা করবো। আল্লাহ আমাদের সংসারটাকে বরকতময় করুন, আমাদের ভালোবাসা দিন দিন বাড়িয়ে দিন, আর জান্নাতেও আমাদের একসাথে রাখুন। আমিন।"],
+["q","ভালোবাসি তোমাকে, আমার আহ্লাদী — আজ, কাল, আর সারাজীবন। — তোমার মানতাই"],
+["task","আজকের ছোট্ট কাজ — এই ভাগটা শেষ হলে এসে আমার পাশে বসো। কিছু বলতে হবে না। শুধু বসো। ওইটুকুই আমার কাছে সবচেয়ে বড় রোমান্স।"]
+]}
+];
+var room=$('loveRoom'),indexEl=$('lrIndex'),reader=$('lrReader'),scrollEl=$('lrScroll'),player=$('lrPlayer');
+var current=-1,readSet={},lastFocus=null;
+var tts={on:false,paused:false,idx:0,blocks:[],texts:[],rate:.95};
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function paintProgress(){
+ var n=Object.keys(readSet).length;
+ $('lrProgressFill').style.width=(CHAPTERS.length?n/CHAPTERS.length*100:0)+'%';
+}
+function buildIndex(){
+ indexEl.innerHTML=CHAPTERS.map(function(c,i){
+  return '<button type="button" class="lr-item'+(readSet[i]?' read':'')+'" data-ch="'+i+'">'
+   +'<span class="lr-no">'+toBn(i+1)+'</span>'
+   +'<span class="lr-t">'+esc(c.t)+'<span class="lr-s">'+esc(c.s)+' <span class="lr-done">· পড়া হয়েছে ♥</span></span></span>'
+   +'<span class="lr-arrow">›</span></button>';
+ }).join('');
+ Array.prototype.forEach.call(indexEl.querySelectorAll('[data-ch]'),function(b){
+  b.addEventListener('click',function(){openChapter(parseInt(b.getAttribute('data-ch'),10))});
+ });
+ paintProgress();
+}
+function blockHTML(blk){
+ var kind=blk[0],val=blk[1];
+ if(kind==='h')return '<div class="lr-blk" data-say="'+esc(val)+'"><h4>'+esc(val)+'</h4></div>';
+ if(kind==='p')return '<div class="lr-blk" data-say="'+esc(val)+'"><p>'+esc(val)+'</p></div>';
+ if(kind==='ul')return '<div class="lr-blk" data-say="'+esc(val.join(' '))+'"><ul>'+val.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
+ if(kind==='q')return '<div class="lr-blk" data-say="'+esc(val)+'"><div class="lr-quote"><b>♥ মনে রেখো ♥</b><p>'+esc(val)+'</p></div></div>';
+ if(kind==='task')return '<div class="lr-blk" data-say="'+esc(val)+'"><div class="lr-task"><b>✿ আজকের ছোট্ট কাজ ✿</b><p>'+esc(val)+'</p></div></div>';
+ return '';
+}
+function openChapter(i){
+ if(i<0||i>=CHAPTERS.length)return;
+ stopTTS();
+ current=i;readSet[i]=true;
+ var c=CHAPTERS[i];
+ indexEl.style.display='none';$('lrWelcome').style.display='none';
+ reader.style.display='block';
+ reader.innerHTML='<article class="lr-page">'
+  +'<p class="lr-pno">'+toBn(i+1)+' নম্বর ভাগ · মোট '+toBn(CHAPTERS.length)+'টা ভাগ</p>'
+  +'<h3 class="lr-ptitle">'+esc(c.t)+'</h3>'
+  +'<p class="lr-psub">'+esc(c.s)+'</p>'
+  +'<p class="lr-porn">♥ ♥ ♥</p>'
+  +c.b.map(blockHTML).join('')
+  +'<p class="lr-heartend">♥</p></article>'
+  +'<div class="lr-nav">'
+  +'<button type="button" id="lrPrev" '+(i===0?'disabled':'')+'>‹ আগের ভাগ</button>'
+  +'<button type="button" class="lr-back" id="lrBack">সব ভাগ দেখো</button>'
+  +'<button type="button" id="lrNext" '+(i===CHAPTERS.length-1?'disabled':'')+'>পরের ভাগ ›</button>'
+  +'</div>';
+ scrollEl.scrollTop=0;
+ player.classList.add('show');
+ $('lrPlayerTitle').textContent=c.t;
+ setPlayerUI();
+ var prev=$('lrPrev'),next=$('lrNext');
+ if(prev)prev.addEventListener('click',function(){openChapter(current-1)});
+ if(next)next.addEventListener('click',function(){openChapter(current+1)});
+ $('lrBack').addEventListener('click',showIndex);
+ paintProgress();
+ if(i===CHAPTERS.length-1){petals(26);confetti(30)}
+}
+function showIndex(){
+ stopTTS();
+ reader.style.display='none';reader.innerHTML='';
+ player.classList.remove('show');
+ indexEl.style.display='grid';$('lrWelcome').style.display='block';
+ buildIndex();
+ scrollEl.scrollTop=0;
+}
+/* ---- শোনার ব্যবস্থা: ফোনের নিজের বাংলা কণ্ঠে পড়ে শোনাবে ---- */
+function bnVoice(){
+ try{
+  var vs=window.speechSynthesis.getVoices()||[];
+  for(var i=0;i<vs.length;i++){if(/^bn/i.test(vs[i].lang))return vs[i]}
+ }catch(e){}
+ return null;
+}
+function setPlayerUI(){
+ $('lrPlayBtn').textContent=tts.on&&!tts.paused?'❚❚':'▶';
+ $('lrPlayBtn').setAttribute('aria-label',tts.on&&!tts.paused?'শোনা থামাও':'এই ভাগটা শুনো');
+ $('lrPlayerState').textContent=tts.on?(tts.paused?'থেমে আছে — আবার চাপ দিলে চলবে':'শোনানো হচ্ছে… গানটা আস্তে বাজছে পেছনে'):'চাপ দিলে এই ভাগটা পড়ে শোনাবো';
+ var total=tts.texts.length||1;
+ $('lrPlayerFill').style.width=(tts.on?Math.min(100,(tts.idx)/total*100):0)+'%';
+}
+function speakFrom(idx){
+ if(!('speechSynthesis' in window)){
+  $('lrPlayerState').textContent='এই ফোনে শোনার ব্যবস্থা নেই — পড়ে নাও, আহ্লাদী ♥';
+  return;
+ }
+ tts.blocks=Array.prototype.slice.call(reader.querySelectorAll('.lr-blk'));
+ tts.texts=tts.blocks.map(function(b){return b.getAttribute('data-say')});
+ tts.idx=idx;tts.on=true;tts.paused=false;
+ setSongDucked(true);startSong();
+ speakNext();
+}
+function speakNext(){
+ if(!tts.on)return;
+ tts.blocks.forEach(function(b){b.classList.remove('speaking')});
+ if(tts.idx>=tts.texts.length){stopTTS();petals(16);return}
+ var blk=tts.blocks[tts.idx];
+ if(blk){blk.classList.add('speaking');blk.scrollIntoView({block:'center',behavior:'smooth'})}
+ setPlayerUI();
+ var u=new SpeechSynthesisUtterance(tts.texts[tts.idx]);
+ u.lang='bn-BD';u.rate=tts.rate;u.pitch=1;
+ var v=bnVoice();if(v)u.voice=v;
+ u.onend=function(){if(tts.on&&!tts.paused){tts.idx++;speakNext()}};
+ u.onerror=function(){if(tts.on&&!tts.paused){tts.idx++;speakNext()}};
+ window.speechSynthesis.speak(u);
+}
+function stopTTS(){
+ var was=tts.on;
+ tts.on=false;tts.paused=false;tts.idx=0;
+ if('speechSynthesis' in window)window.speechSynthesis.cancel();
+ if(reader)Array.prototype.forEach.call(reader.querySelectorAll('.lr-blk.speaking'),function(b){b.classList.remove('speaking')});
+ if(was)setSongDucked(false);
+ setPlayerUI();
+}
+$('lrPlayBtn').addEventListener('click',function(){
+ if(!tts.on){speakFrom(0);return}
+ if(tts.paused){
+  tts.paused=false;
+  setSongDucked(true);startSong();
+  window.speechSynthesis.resume();
+  setPlayerUI();
+ }else{
+  tts.paused=true;
+  window.speechSynthesis.pause();
+  setSongDucked(false);
+  setPlayerUI();
+ }
+});
+$('lrStopBtn').addEventListener('click',function(){stopTTS();scrollEl.scrollTop=0});
+$('lrRateBtn').addEventListener('click',function(){
+ var rates=[.85,.95,1.05],labels=['আস্তে','স্বাভাবিক','একটু দ্রুত'];
+ var i=rates.indexOf(tts.rate);i=(i+1)%rates.length;
+ tts.rate=rates[i];
+ this.textContent='গতি: '+labels[i];
+ if(tts.on&&!tts.paused){var at=tts.idx;window.speechSynthesis.cancel();tts.idx=at;speakNext()}
+});
+function openRoom(){
+ lastFocus=document.activeElement;
+ room.classList.add('open');
+ document.body.style.overflow='hidden';
+ showIndex();
+ $('lrClose').focus();
+}
+function closeRoom(){
+ stopTTS();
+ room.classList.remove('open');
+ document.body.style.overflow='';
+ if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+$('openLoveBtn').addEventListener('click',openRoom);
+$('lrClose').addEventListener('click',closeRoom);
+document.addEventListener('keydown',function(e){
+ if(!room.classList.contains('open'))return;
+ if(e.key==='Escape')closeRoom();
+ else if(reader.style.display!=='none'&&e.key==='ArrowRight')openChapter(current+1);
+ else if(reader.style.display!=='none'&&e.key==='ArrowLeft')openChapter(current-1);
+});
+if('speechSynthesis' in window&&window.speechSynthesis.onvoiceschanged!==undefined){
+ window.speechSynthesis.onvoiceschanged=function(){bnVoice()};
+}
+buildIndex();
 })();
 </script>
 </body>
