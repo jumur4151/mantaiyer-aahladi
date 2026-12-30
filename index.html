@@ -40,14 +40,14 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 @keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 #loader{min-height:100svh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 40%,#4a1e28,#1c0b10 74%);color:#f3e4d3}
 #loader h1{color:#f3d9c8;font-size:clamp(28px,8vw,40px);margin-top:10px}
-.loadheart{font-size:52px;color:#c94f6d;display:inline-block;animation:beat 1s infinite ease-in-out;filter:drop-shadow(0 0 18px rgba(201,79,109,.65))}
+.loadheart{font-size:52px;color:#c94f6d;display:inline-block;animation:beat 1.7s infinite ease-in-out;filter:drop-shadow(0 0 18px rgba(201,79,109,.65))}
 @keyframes beat{0%,100%{transform:scale(1)}25%{transform:scale(1.16)}45%{transform:scale(1.04)}}
 .loadbar{width:min(78%,320px);height:8px;border-radius:99px;background:rgba(243,217,200,.18);margin:34px auto 12px;overflow:hidden}
-.loadbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#b08a4f,#c94f6d,#8e2438);transition:width .18s ease}
+.loadbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#b08a4f,#c94f6d,#8e2438);transition:width .35s linear}
 .loadpct{font-family:"Li Ador Noirrit","Galada",serif;font-size:18px;color:#e9cdb4}
 .loadmsg{margin-top:8px;font-size:14px;color:#c9a68d;min-height:22px}
-#lockSec,#bdaySec{display:none;min-height:100svh;align-items:center;justify-content:center}
-#lockSec h2,#bdaySec h2{font-size:clamp(26px,7.5vw,36px);line-height:1.35;margin-top:8px}
+#lockSec,#kidsSec{display:none;min-height:100svh;align-items:center;justify-content:center}
+#lockSec h2,#kidsSec h2{font-size:clamp(26px,7.5vw,36px);line-height:1.35;margin-top:8px}
 .lockcard{margin:30px auto 0;max-width:420px;background:rgba(255,253,246,.9);border:1px solid #e6d5b8;border-radius:18px;padding:28px 24px;box-shadow:0 18px 38px rgba(90,50,30,.18)}
 .lockcard.shake{animation:shake .45s ease}
 @keyframes shake{0%,100%{transform:none}20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(5px)}}
@@ -59,6 +59,10 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .datefield select{text-align-last:center}
 .datefield input:focus,.datefield select:focus{outline:2px solid var(--rose)}
 .datefield.wide{flex:1.5}
+.namefield{text-align:left;margin:0 auto 16px;max-width:340px}
+.namefield label{display:block;font-size:14px;color:#8a7364;font-weight:600;margin-bottom:6px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif}
+.namefield input{width:100%;min-height:54px;border:1px solid #ddc9a6;border-radius:12px;background:#fffdf6;padding:10px 16px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:19px;font-weight:600;color:var(--wine);text-align:center;box-shadow:inset 0 2px 6px rgba(90,50,30,.1)}
+.namefield input:focus{outline:2px solid var(--rose)}
 .lockmsg{min-height:26px;margin-top:16px;font-family:"Li Ador Noirrit","Galada",serif;font-size:17px;color:var(--rose)}
 .locksub{color:#7a5f4e;margin-top:10px;font-size:15px;line-height:1.7}
 #gate{display:none;min-height:100svh;align-items:center;justify-content:center}
@@ -103,12 +107,11 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .hero{min-height:100svh;display:flex;align-items:center;justify-content:center}
 .hero h2{font-size:clamp(38px,11vw,58px);line-height:1.25}
 .hero .name{font-size:clamp(30px,9vw,44px);color:var(--rose);margin-top:6px}
-.bdayline{margin-top:14px;font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;color:#6b4a3a}
-.bdayline b{color:var(--wine)}
+.sevenline{margin-top:14px;font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;color:#6b4a3a}
+.sevenline b{color:var(--wine)}
 .today{margin:26px auto 0;max-width:420px;background:rgba(255,253,246,.85);border:1px solid #e6d5b8;border-radius:14px;padding:20px 22px;box-shadow:0 14px 30px rgba(90,50,30,.14)}
 .today .date{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.06em}
 .today p.msg{font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;line-height:1.75;margin-top:8px;color:#4a3226}
-.changebday{margin-top:18px;background:transparent;border:1px solid rgba(142,36,56,.45);color:var(--wine);font-family:"Hind Siliguri";font-size:14px;font-weight:600;padding:9px 20px;border-radius:999px;cursor:pointer;min-height:42px}
 .scrolldown{margin-top:30px;color:var(--wine);font-size:14px;animation:bob 1.8s infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
 .letterSec{background:linear-gradient(180deg,#f3e9d5,var(--cream))}
@@ -348,14 +351,14 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .voiceSec h2{font-size:clamp(36px,9.5vw,48px)}
 .kicker{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;font-size:16.5px;letter-spacing:.02em}
 .btn,.playall{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:17.5px;letter-spacing:.01em}
-.changebday,.replay,#songBtn{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700}
+.replay,#songBtn{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700}
 .datefield label{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:14px}
 .datefield input,.datefield select{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:600}
 .env .letter{font-family:"Galada",serif;font-size:26px}
 .hint{font-size:22px}
 .lockmsg{font-family:"Galada",serif;font-size:21px}
 .polaroid figcaption{font-family:"Galada",serif;font-size:20px}
-.bdayline{font-size:21px}
+.sevenline{font-size:21px}
 .today p.msg{font-family:"Galada",serif;font-size:23px;line-height:1.65}
 .paper h2{font-size:36px}
 .paper p.dear{font-family:"Galada",serif;font-size:26px}
@@ -410,46 +413,34 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
       <button class="btn" id="unlockBtn">খুলে দাও ♥</button>
       <p class="lockmsg" id="lockMsg"></p>
     </div>
-    <p class="locksub">ঠিক তারিখটা দিলেই তোমার জন্মদিনের<br>সারপ্রাইজটা খুলবে।</p>
+    <p class="locksub">ঠিক তারিখটা দিলেই পরের<br>প্রশ্নটা আসবে।</p>
   </div>
 </section>
 
-<section id="bdaySec">
+<section id="kidsSec">
   <img class="bgimg" src="assets/a14.webp" alt="">
   <div class="inner">
     <p class="kicker">ঠিক বলেছো, আমার বউ ♥</p>
-    <h2>এবার তোমার জন্মদিনটা<br>তুমিই ঠিক করে দাও</h2>
-    <div class="lockcard" id="bdayCard">
-      <div class="lockicon">🎂</div>
-      <div class="daterow">
-        <div class="datefield"><label for="bDay">দিন</label><input id="bDay" inputmode="numeric" autocomplete="off" placeholder="দিন"></div>
-        <div class="datefield wide"><label for="bMonth">মাস</label>
-          <select id="bMonth">
-            <option value="">মাস বেছে নাও</option>
-            <option value="1">জানুয়ারি</option><option value="2">ফেব্রুয়ারি</option>
-            <option value="3">মার্চ</option><option value="4">এপ্রিল</option>
-            <option value="5">মে</option><option value="6">জুন</option>
-            <option value="7">জুলাই</option><option value="8">আগস্ট</option>
-            <option value="9">সেপ্টেম্বর</option><option value="10">অক্টোবর</option>
-            <option value="11">নভেম্বর</option><option value="12">ডিসেম্বর</option>
-          </select></div>
-        <div class="datefield"><label for="bYear">বছর (ইচ্ছে হলে)</label><input id="bYear" inputmode="numeric" autocomplete="off" placeholder="বছর"></div>
-      </div>
-      <button class="btn" id="bdayBtn">এই দিনটাই আমার জন্মদিন ♥</button>
-      <p class="lockmsg" id="bdayMsg"></p>
+    <h2>এবার আমাদের বাচ্চাদের<br>নাম বলো তো?</h2>
+    <div class="lockcard" id="kidsCard">
+      <div class="lockicon">♥</div>
+      <div class="namefield"><label for="girlName">প্রথমে মেয়ের নাম</label><input id="girlName" autocomplete="off" placeholder="মেয়ের নাম লিখো"></div>
+      <div class="namefield"><label for="boyName">তারপর ছেলের নাম</label><input id="boyName" autocomplete="off" placeholder="ছেলের নাম লিখো"></div>
+      <button class="btn" id="kidsBtn">নাম দুটো লিখেছি, খুলে দাও ♥</button>
+      <p class="lockmsg" id="kidsMsg"></p>
     </div>
-    <p class="locksub">জন্মদিনটা দিলেই পুরো সারপ্রাইজটা আসবে।</p>
+    <p class="locksub">দুটো নামই ঠিক করে লিখলেই<br>সারপ্রাইজটা খুলবে।</p>
   </div>
 </section>
 
 <section id="gate">
   <img class="bgimg" src="assets/a15.webp" alt="">
   <div class="inner">
-    <p class="kicker">জন্মদিনের নিমন্ত্রণ এসেছে</p>
+    <p class="kicker">নতুন বছরের নিমন্ত্রণ এসেছে</p>
     <h1>তাসনিমের জন্য</h1>
     <div class="env" id="env" role="button" tabindex="0" aria-label="খাম খুলো">
       <div class="body"></div>
-      <div class="letter">শুভ জন্মদিন ♥</div>
+      <div class="letter">Happy New Year ♥</div>
       <div class="sideL"></div><div class="sideR"></div>
       <div class="flap"></div>
       <div class="ribbon"></div>
@@ -462,7 +453,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 
 <section id="candleSec">
   <div class="inner">
-    <p class="kicker">তোমার জন্মদিনের কেক</p>
+    <p class="kicker">নতুন বছরের কেক</p>
     <h2>মোমবাতিটা ফুঁ দিয়ে নিভাও</h2>
     <figure class="polaroid">
       <div class="photo">
@@ -472,7 +463,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
           <div class="plate"></div>
         </div>
       </div>
-      <figcaption id="cakeCaption">শুভ জন্মদিন, তাসনিম ♥</figcaption>
+      <figcaption id="cakeCaption">Happy New Year, তাসনিম ♥</figcaption>
     </figure>
     <button class="btn" id="micBtn">🎤 ফুঁ দিতে মাইক চালু করো</button><br>
     <button class="btn ghost" id="tapBlow">মাইক ছাড়া — ট্যাপ করে নিভাও</button>
@@ -485,16 +476,15 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
   <img class="bgimg" src="assets/a16.webp" alt="">
   <div class="inner">
     <p class="kicker">মানতাইয়ের পক্ষ থেকে</p>
-    <h2>শুভ জন্মদিন</h2>
+    <h2>Happy New Year</h2>
     <p class="name serif">তাসনিম</p>
     <p class="serif" style="font-size:20px;color:#8a6420;margin-top:4px">আমার আহ্লাদী ♥</p>
     <div class="divider">♥</div>
-    <p class="bdayline" id="bdayLine"></p>
+    <p class="sevenline">আর আমাদের বিয়ের <b>সাত মাস</b> পূর্ণ হলো ♥</p>
     <div class="today">
       <p class="date" id="todayDate"></p>
       <p class="msg" id="todayMsg"></p>
     </div>
-    <div><button class="changebday" id="changeBday">জন্মদিনের তারিখ বদলাও</button></div>
     <p class="scrolldown">নিচে স্ক্রল করো ↓</p>
   </div>
 </section>
@@ -527,13 +517,13 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 <section class="letterSec">
   <div class="inner">
     <div class="paper" id="letterPaper">
-      <h2>জন্মদিনের চিঠি</h2>
+      <h2>নতুন বছরের চিঠি</h2>
       <p class="orn">✦ ♥ ✦</p>
       <p class="write-p dear">প্রিয় তাসনিম, আমার আহ্লাদী,</p>
-      <p class="write-p">আজ তোমার জন্মদিন। এই দিনটাতেই পৃথিবীতে এসেছিলে তুমি — আর আমার জীবনের সবচেয়ে সুন্দর গল্পটা শুরু হয়েছিল সেদিন থেকেই, যদিও তখন আমি জানতাম না।</p>
+      <p class="write-p">নতুন বছর এসেছে — আর তার সঙ্গেই আমাদের বিয়ের সাত মাস পূর্ণ হলো। এই সাত মাসে তুমি আমার জীবনটাকে যেভাবে বদলে দিয়েছো, তা বলে বোঝানো যাবে না।</p>
       <p class="write-p">তুমি শুধু আমার স্ত্রী নও — তুমি আমার ঘরের শান্তি, আমার প্রতিটা দোয়ার সবচেয়ে সুন্দর উত্তর। তোমার হাসি দেখলেই আমার সব ক্লান্তি দূর হয়ে যায়।</p>
       <p class="write-p">আজকের দিনে আমার একটাই চাওয়া — আল্লাহ যেন তোমাকে দীর্ঘ, সুস্থ আর হাসিখুশি জীবন দেন, আর আমাদের এই বন্ধনটা জান্নাত পর্যন্ত অটুট রাখেন। আমিন।</p>
-      <p class="write-p">শুভ জন্মদিন, আমার প্রিয় মানুষ। প্রতিটা বছর তোমার পাশে থেকেই এভাবে বলতে চাই।</p>
+      <p class="write-p">Happy New Year, আমার প্রিয় মানুষ। নতুন বছরের প্রতিটা দিন তোমার পাশে থেকেই কাটাতে চাই।</p>
       <p class="write-p sign">— তোমার মানতাই</p>
       <div class="waxseal" id="waxSeal">ম</div>
       <div class="pen" id="pen" aria-hidden="true"><svg width="110" height="110" viewBox="0 0 110 110"><defs><linearGradient id="nibG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d492"/><stop offset=".55" stop-color="#c99b4a"/><stop offset="1" stop-color="#8a6420"/></linearGradient><linearGradient id="barG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e2438"/><stop offset=".45" stop-color="#5e1224"/><stop offset="1" stop-color="#3d0b18"/></linearGradient></defs><g transform="rotate(38 20 95)"><path d="M20 95 C16 84 13 76 12 68 L28 68 C27 76 24 84 20 95 Z" fill="url(#nibG)"/><path d="M20 93 L20 74" stroke="#6d4c14" stroke-width="1.4"/><circle cx="20" cy="72" r="2.2" fill="#6d4c14"/><rect x="11" y="60" width="18" height="9" rx="2" fill="#2b1a20"/><rect x="10.5" y="55" width="19" height="5" fill="url(#nibG)"/><path d="M11 55 L11 22 Q11 12 20 12 Q29 12 29 22 L29 55 Z" fill="url(#barG)"/><rect x="26.5" y="18" width="3" height="26" rx="1.5" fill="url(#nibG)"/><path d="M14.5 20 L14.5 50" stroke="rgba(255,220,200,.35)" stroke-width="2.4" stroke-linecap="round"/></g></svg></div>
@@ -1089,7 +1079,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
     <div class="mini">
       <button data-note="মন খারাপ হলে মনে রেখো — আমি আছি, সবসময় তোমার পাশে। একটু হাসো তো, তোমার হাসিটাই আমার সবচেয়ে প্রিয় উপহার।"><span class="mflap"></span><span class="mseal">♥</span><span class="mlabel">খুলো যখন<br>মন খারাপ</span></button>
       <button data-note="আমাকে miss করলে চোখ বন্ধ করে ভাবো, আমি তোমার হাতটা ধরে আছি। দূরে থাকলেও মনটা তোমার কাছেই থাকে, আমার আহ্লাদী।"><span class="mflap"></span><span class="mseal">♥</span><span class="mlabel">খুলো যখন আমাকে<br>miss করো</span></button>
-      <button data-note="পরের জন্মদিনেও এভাবেই তোমার পাশে থেকে বলতে চাই — শুভ জন্মদিন, আমার আহ্লাদী। আল্লাহ আমাদের একসাথে আরও অনেক অনেক বছর রাখুন। আমিন।"><span class="mflap"></span><span class="mseal">♥</span><span class="mlabel">খুলো পরের<br>জন্মদিনে</span></button>
+      <button data-note="পরের নতুন বছরেও এভাবেই তোমার পাশে থেকে বলতে চাই — Happy New Year, আমার আহ্লাদী। আল্লাহ আমাদের একসাথে আরও অনেক অনেক বছর রাখুন। আমিন।"><span class="mflap"></span><span class="mseal">♥</span><span class="mlabel">খুলো পরের<br>নতুন বছরে</span></button>
     </div>
     <div class="note" id="noteBox"></div>
   </div>
@@ -1097,7 +1087,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 
 <section class="letterSec">
   <div class="inner">
-    <p class="kicker">জন্মদিনের উপহার</p>
+    <p class="kicker">নতুন বছরের উপহার</p>
     <h2 style="font-size:34px;margin-top:6px">উপহার</h2>
     <p style="margin-top:8px;color:#7a5f4e">স্টিকারটা টেনে তুলে দেখো</p>
     <div class="coupons">
@@ -1153,7 +1143,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
   <img class="bgimg" src="assets/a44.webp" alt="">
   <div class="inner">
     <p class="kicker">আবারও বলছি</p>
-    <h2>শুভ জন্মদিন,<br>তাসনিম</h2>
+    <h2>Happy New Year,<br>তাসনিম</h2>
     <div class="divider">♥</div>
     <p class="serif" style="font-size:18px;color:#6b4a3a">ভালোবাসি তোমাকে, আমার আহ্লাদী — তোমার মানতাই</p>
     <div style="margin-top:30px"><button class="btn" id="again">আবার শুরু থেকে দেখো</button></div>
@@ -1162,7 +1152,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </div>
 </div>
 
-<audio id="song" src="assets/a45.mp3" preload="auto" loop></audio>
+<audio id="song" src="assets/a45.mp3" preload="auto"></audio>
 <button id="songBtn" type="button" aria-label="গান থামাও" aria-pressed="true">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
@@ -1191,14 +1181,18 @@ function confetti(n){var cols=['#c94f6d','#b08a4f','#8e2438','#e9cdb4','#7a1e35'
 function show(id,flex){var el=$(id);el.style.display=flex?'flex':'block';el.classList.remove('fadein');void el.offsetWidth;el.classList.add('fadein');window.scrollTo(0,0)}
 function hide(id){$(id).style.display='none'}
 (function(){
- var pct=0,msgs=['তোমার জন্য কিছু সাজানো হচ্ছে…','গোলাপগুলো গুছিয়ে রাখছি…','কেকের মোমবাতি জ্বালাচ্ছি…','প্রায় হয়ে গেছে…'];
+ var msgs=['তোমার জন্য কিছু সাজানো হচ্ছে…','গোলাপগুলো গুছিয়ে রাখছি…','কেকের মোমবাতি জ্বালাচ্ছি…','প্রায় হয়ে গেছে…'];
+ var DUR=3800,t0=Date.now();
  var iv=setInterval(function(){
-  pct+=4+Math.random()*9;if(pct>=100){pct=100;clearInterval(iv);
-   setTimeout(function(){hide('loader');show('lockSec',true)},420)}
+  var t=Math.min(1,(Date.now()-t0)/DUR);
+  var eased=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  var pct=eased*100;
   $('loadFill').style.width=pct+'%';
   $('loadPct').textContent=toBn(Math.floor(pct))+'%';
   $('loadMsg').textContent=msgs[Math.min(msgs.length-1,Math.floor(pct/28))];
- },130);
+  if(t>=1){clearInterval(iv);
+   setTimeout(function(){hide('loader');show('lockSec',true)},650)}
+ },50);
 })();
 function parseMonth(s){
  s=String(s||'').trim().toLowerCase()
@@ -1228,7 +1222,7 @@ function tryUnlock(){
  if(y&&y<100)y+=2000;
  if(d===29&&m===5&&y===2026){
   $('lockMsg').textContent='ঠিক বলেছো! ♥';petals(30);confetti(40);
-  setTimeout(function(){hide('lockSec');show('bdaySec',true)},900);
+  setTimeout(function(){hide('lockSec');show('kidsSec',true)},900);
  }else{
   tries++;
   var card=$('lockCard');card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
@@ -1239,42 +1233,38 @@ function tryUnlock(){
 }
 $('unlockBtn').addEventListener('click',tryUnlock);
 ['wedDay','wedMonth','wedYear'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')tryUnlock()})});
-var birthday=null,changingBday=false;
-function daysInMonth(m,y){return new Date(y||2024,m,0).getDate()}
-function renderBirthday(){
- if(!birthday)return;
- var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
- var next=new Date(now.getFullYear(),birthday.m-1,birthday.d);
- if(next<today)next=new Date(now.getFullYear()+1,birthday.m-1,birthday.d);
- var diff=Math.round((next-today)/864e5);
- var dateTxt=toBn(birthday.d)+' '+months[birthday.m-1]+(birthday.y?' '+toBn(birthday.y):'');
- $('bdayLine').innerHTML=diff===0
-  ?'আজ <b>'+dateTxt+'</b> — আজই তোমার দিন, আমার বউ ♥'
-  :'তোমার জন্মদিন <b>'+dateTxt+'</b> — আসতে আর <b>'+toBn(diff)+' দিন</b> ♥';
- $('cakeCaption').textContent='শুভ জন্মদিন, তাসনিম • '+dateTxt+' ♥';
+var kidsTries=0;
+function normName(s){
+ return String(s||'').trim().toLowerCase()
+  .replace(/[\s\u200c\u200d\-_.'’]/g,'');
 }
-function setBirthday(fromChange){
- var d=toEnNum($('bDay').value),m=parseInt($('bMonth').value,10),y=toEnNum($('bYear').value);
- if(!d||!m||d<1||d>daysInMonth(m,y||2024)){
-  var card=$('bdayCard');card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
-  $('bdayMsg').textContent='দিন আর মাসটা ঠিক করে দাও তো ♥';return;
+function isGirlName(s){return ['ওমাইমা','উমাইমা','ওমায়মা','umaima','omaima'].indexOf(normName(s))>=0}
+function isBoyName(s){return ['সাবাহাত','সাবাহাৎ','সাবাহত','sabahat','sabhat'].indexOf(normName(s))>=0}
+function tryKids(){
+ var girl=$('girlName').value,boy=$('boyName').value;
+ var card=$('kidsCard');
+ function shake(msg){
+  card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
+  $('kidsMsg').textContent=msg;
  }
- birthday={d:d,m:m,y:(y&&y>1900&&y<2100)?y:null};
- renderBirthday();
- $('bdayMsg').textContent='মনে রাখলাম — '+toBn(d)+' '+months[m-1]+' ♥';
- petals(26);confetti(36);
- setTimeout(function(){
-  hide('bdaySec');
-  if(fromChange){changingBday=false;show('main');}
-  else{show('gate',true)}
- },950);
+ if(!normName(girl)||!normName(boy)){shake('দুটো নামই লিখো তো, আমার বউ ♥');return}
+ if(isBoyName(girl)&&isGirlName(boy)){shake('উল্টো হয়ে গেছে — প্রথমে মেয়ের নাম, তারপর ছেলের নাম ♥');return}
+ if(isGirlName(girl)&&isBoyName(boy)){
+  $('kidsMsg').textContent='ঠিক বলেছো — ওমাইমা আর সাবাহাত ♥';
+  petals(30);confetti(44);
+  setTimeout(function(){hide('kidsSec');show('gate',true)},1100);
+ }else{
+  kidsTries++;
+  shake(kidsTries<2?'হলো না তো… নাম দুটো আরেকবার ভাবো ♥'
+   :kidsTries<3?'আমাদের বাচ্চাদের নাম — প্রথমে মেয়ে, তারপর ছেলে…'
+   :'আরেকটু ভাবো, আমার বউ ♥');
+ }
 }
-$('bdayBtn').addEventListener('click',function(){setBirthday(changingBday)});
-['bDay','bYear'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')setBirthday(changingBday)})});
-$('changeBday').addEventListener('click',function(){
- changingBday=true;hide('main');show('bdaySec',true);
-});
+$('kidsBtn').addEventListener('click',tryKids);
+['girlName','boyName'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')tryKids()})});
 var song=$('song'),songBtn=$('songBtn'),songStarted=false;
+var SONG_START=4;
+function seekSongStart(){try{if(song.currentTime<SONG_START)song.currentTime=SONG_START}catch(e){}}
 function songUI(){
  var playing=!song.paused;
  songBtn.classList.toggle('playing',playing);
@@ -1287,6 +1277,7 @@ function startSong(){
  songBtn.classList.add('show');
  if(songStarted){songUI();return}
  songStarted=true;
+ seekSongStart();
  song.volume=.55;
  var p=song.play();
  if(p&&p.catch)p.catch(function(){songStarted=false;song.volume=.85;songUI()});
@@ -1300,6 +1291,7 @@ function startSong(){
 songBtn.addEventListener('click',function(){
  if(song.paused){
   songStarted=true;
+  seekSongStart();
   var p=song.play();
   if(p&&p.catch)p.catch(function(){songUI()});
  }else song.pause();
@@ -1307,6 +1299,10 @@ songBtn.addEventListener('click',function(){
 });
 song.addEventListener('play',songUI);
 song.addEventListener('pause',songUI);
+song.addEventListener('ended',function(){
+ try{song.currentTime=SONG_START}catch(e){}
+ var p=song.play();if(p&&p.catch)p.catch(function(){songUI()});
+});
 var env=$('env'),opened=false,startX=null;
 function openEnv(){if(opened)return;opened=true;env.classList.add('open');petals(26);startSong();
  setTimeout(function(){hide('gate');show('candleSec',true)},1900)}
@@ -1316,7 +1312,7 @@ env.addEventListener('pointerup',function(){if(startX!==null){startX=null;openEn
 env.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')openEnv()});
 var blown=false,stream=null;
 function blowOut(){if(blown)return;blown=true;$('flame').classList.add('out');$('smoke').classList.add('go');
- $('blowMsg').textContent='হয়ে গেছে! শুভ জন্মদিন, তাসনিম ♥';petals(40);confetti(70);
+ $('blowMsg').textContent='হয়ে গেছে! Happy New Year, তাসনিম ♥';petals(40);confetti(70);
  if(stream){stream.getTracks().forEach(function(t){t.stop()})}
  setTimeout(function(){hide('candleSec');show('main');petals(30);confetti(40)},1700)}
 $('tapBlow').addEventListener('click',blowOut);
