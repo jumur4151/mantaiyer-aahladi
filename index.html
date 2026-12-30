@@ -7,28 +7,27 @@
 <title>মানতাইয়ের আহ্লাদী</title>
 <link rel="preload" href="assets/a01.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/a02.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/a03.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/a03.woff2" as="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Li Ador Noirrit";src:url(assets/a04.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Galada";src:url(assets/a05.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Baloo Da 2";src:url(assets/a06.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a07.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a08.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a09.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a10.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a11.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a12.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Galada";src:url(assets/a04.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Baloo Da 2";src:url(assets/a05.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a06.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a07.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a08.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a09.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a10.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a11.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--wine:#5e1224;--wine2:#7a1e35;--cream:#f7f0e3;--paper:#fbf6ea;--ink:#3d2a24;--gold:#b08a4f;--rose:#8e2438;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Hind Siliguri",sans-serif;color:var(--ink);background:#2a1418;background-image:radial-gradient(ellipse at 50% 0%,#4a1e28,#241016 70%);min-height:100vh;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-.serif{font-family:"Li Ador Noirrit","Galada",serif}
+.serif{font-family:"Galada",serif}
 .wrap{max-width:520px;margin:0 auto;background:var(--cream);box-shadow:0 0 60px rgba(0,0,0,.55);position:relative;overflow:hidden}
 @media(min-width:760px){.wrap{max-width:640px;margin:28px auto;border-radius:10px}}
 section{position:relative;padding:64px 28px;text-align:center}
 .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9;pointer-events:none}
 .inner{position:relative;z-index:2;width:100%}
-h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
+h1,h2{font-family:"Galada",serif;color:var(--wine)}
 .kicker{letter-spacing:.14em;font-size:13px;color:var(--gold);font-weight:600}
 .divider{display:flex;align-items:center;gap:12px;justify-content:center;margin:16px auto;color:var(--rose)}
 .divider:before,.divider:after{content:"";height:1px;width:64px;background:linear-gradient(90deg,transparent,var(--gold))}
@@ -44,7 +43,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 @keyframes beat{0%,100%{transform:scale(1)}25%{transform:scale(1.16)}45%{transform:scale(1.04)}}
 .loadbar{width:min(78%,320px);height:8px;border-radius:99px;background:rgba(243,217,200,.18);margin:34px auto 12px;overflow:hidden}
 .loadbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#b08a4f,#c94f6d,#8e2438);transition:width .35s linear}
-.loadpct{font-family:"Li Ador Noirrit","Galada",serif;font-size:18px;color:#e9cdb4}
+.loadpct{font-family:"Galada",serif;font-size:18px;color:#e9cdb4}
 .loadmsg{margin-top:8px;font-size:14px;color:#c9a68d;min-height:22px}
 #lockSec,#kidsSec{display:none;min-height:100svh;align-items:center;justify-content:center}
 #lockSec h2,#kidsSec h2{font-size:clamp(26px,7.5vw,36px);line-height:1.35;margin-top:8px}
@@ -63,7 +62,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .namefield label{display:block;font-size:14px;color:#8a7364;font-weight:600;margin-bottom:6px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif}
 .namefield input{width:100%;min-height:54px;border:1px solid #ddc9a6;border-radius:12px;background:#fffdf6;padding:10px 16px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:19px;font-weight:600;color:var(--wine);text-align:center;box-shadow:inset 0 2px 6px rgba(90,50,30,.1)}
 .namefield input:focus{outline:2px solid var(--rose)}
-.lockmsg{min-height:26px;margin-top:16px;font-family:"Li Ador Noirrit","Galada",serif;font-size:17px;color:var(--rose)}
+.lockmsg{min-height:26px;margin-top:16px;font-family:"Galada",serif;font-size:17px;color:var(--rose)}
 .locksub{color:#7a5f4e;margin-top:10px;font-size:15px;line-height:1.7}
 #gate{display:none;min-height:100svh;align-items:center;justify-content:center}
 #gate h1{font-size:clamp(30px,8vw,42px);margin-bottom:8px}
@@ -73,22 +72,22 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .env .sideL,.env .sideR{position:absolute;top:0;bottom:0;width:55%;background:linear-gradient(90deg,#f6ecd9,#efe0c6);z-index:2}
 .env .sideL{left:0;clip-path:polygon(0 0,100% 55%,0 100%)}
 .env .sideR{right:0;clip-path:polygon(100% 0,0 55%,100% 100%);background:linear-gradient(-90deg,#f6ecd9,#eaddc0)}
-.env .letter{position:absolute;left:6%;right:6%;top:8%;bottom:8%;background:#fffdf8;border:1px solid #eadfc8;border-radius:4px;z-index:1;display:flex;align-items:center;justify-content:center;font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine);font-size:20px;transition:transform 1s .35s cubic-bezier(.5,0,.3,1)}
+.env .letter{position:absolute;left:6%;right:6%;top:8%;bottom:8%;background:#fffdf8;border:1px solid #eadfc8;border-radius:4px;z-index:1;display:flex;align-items:center;justify-content:center;font-family:"Galada",serif;color:var(--wine);font-size:20px;transition:transform 1s .35s cubic-bezier(.5,0,.3,1)}
 .ribbon{position:absolute;left:0;right:0;top:52%;height:34px;transform:translateY(-50%);background:linear-gradient(180deg,#8e2438,#5e1224 55%,#7a1e35);z-index:4;transition:transform .7s,opacity .7s;box-shadow:0 3px 8px rgba(0,0,0,.25)}
 .bow{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:5;transition:transform .7s,opacity .7s;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}
-.seal{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 70%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Li Ador Noirrit","Galada",serif;font-size:22px;z-index:5;box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,220,200,.25);transition:transform .6s,opacity .6s}
+.seal{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 70%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Galada",serif;font-size:22px;z-index:5;box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,220,200,.25);transition:transform .6s,opacity .6s}
 .env.open .ribbon{transform:translateY(-50%) translateX(115%) rotate(4deg);opacity:0}
 .env.open .bow{transform:translate(160%,-90%) rotate(24deg);opacity:0}
 .env.open .seal{transform:translate(-50%,-50%) scale(0);opacity:0}
 .env.open .flap{transform:rotateX(178deg);z-index:0}
 .env.open .letter{transform:translateY(-46%)}
-.hint{font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;color:var(--wine);margin-top:26px}
+.hint{font-family:"Galada",serif;font-size:19px;color:var(--wine);margin-top:26px}
 .hint small{display:block;font-family:"Hind Siliguri";font-size:13px;color:#8a7364;margin-top:4px}
 #candleSec{display:none;min-height:100svh;background:radial-gradient(ellipse at 50% 42%,#3d1620,#180a0e 72%);color:#f3e4d3;align-items:center;justify-content:center}
 #candleSec h2{color:#f3d9c8;font-size:clamp(24px,6.5vw,34px)}
 .polaroid{background:#fdfaf2;padding:14px 14px 44px;width:min(82%,330px);margin:30px auto;transform:rotate(-2deg);box-shadow:0 24px 44px rgba(0,0,0,.55);position:relative}
 .polaroid .photo{background:radial-gradient(ellipse at 50% 62%,#4a2417,#170c08 75%);aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.polaroid figcaption{position:absolute;left:0;right:0;bottom:10px;font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine);font-size:16px}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:10px;font-family:"Galada",serif;color:var(--wine);font-size:16px}
 .cakewrap{position:relative;margin-bottom:30px;display:flex;flex-direction:column;align-items:center}
 .candle{position:relative;width:20px;height:52px;background:repeating-linear-gradient(45deg,#fff6e2 0 7px,#e8b7c4 7px 14px);border-radius:5px 5px 3px 3px;z-index:3;box-shadow:inset -4px 0 6px rgba(150,80,80,.3)}
 .candle:before{content:"";position:absolute;left:50%;top:-11px;width:3px;height:11px;background:#3a2a1a;transform:translateX(-50%)}
@@ -107,11 +106,11 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .hero{min-height:100svh;display:flex;align-items:center;justify-content:center}
 .hero h2{font-size:clamp(38px,11vw,58px);line-height:1.25}
 .hero .name{font-size:clamp(30px,9vw,44px);color:var(--rose);margin-top:6px}
-.sevenline{margin-top:14px;font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;color:#6b4a3a}
+.sevenline{margin-top:14px;font-family:"Galada",serif;font-size:19px;color:#6b4a3a}
 .sevenline b{color:var(--wine)}
 .today{margin:26px auto 0;max-width:420px;background:rgba(255,253,246,.85);border:1px solid #e6d5b8;border-radius:14px;padding:20px 22px;box-shadow:0 14px 30px rgba(90,50,30,.14)}
 .today .date{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.06em}
-.today p.msg{font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;line-height:1.75;margin-top:8px;color:#4a3226}
+.today p.msg{font-family:"Galada",serif;font-size:19px;line-height:1.75;margin-top:8px;color:#4a3226}
 .scrolldown{margin-top:30px;color:var(--wine);font-size:14px;animation:bob 1.8s infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
 .letterSec{background:linear-gradient(180deg,#f3e9d5,var(--cream))}
@@ -120,7 +119,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .paper:after{content:"";position:absolute;inset:15px;border:1px solid rgba(176,138,79,.28);border-radius:4px;pointer-events:none}
 .paper h2{text-align:center;font-size:30px;margin-bottom:6px;letter-spacing:.01em}
 .paper .orn{text-align:center;color:var(--gold);font-size:13px;letter-spacing:.5em;margin-bottom:26px}
-.paper p{font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:18px;line-height:2.05;margin-bottom:18px;color:#3c2733;white-space:pre-wrap}
+.paper p{font-family:"Tiro Bangla",serif;font-size:18px;line-height:2.05;margin-bottom:18px;color:#3c2733;white-space:pre-wrap}
 .paper p.dear{font-size:21px;color:var(--wine);margin-bottom:14px}
 .paper .sign{text-align:right;font-style:italic;color:var(--wine);font-size:21px;margin:26px 0 30px}
 .paper .ch{opacity:0;transition:opacity .2s ease}
@@ -128,14 +127,14 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .pen{position:absolute;left:0;top:0;width:110px;height:110px;pointer-events:none;z-index:6;opacity:0;transition:left .11s linear,top .11s linear,opacity .5s ease;filter:drop-shadow(3px 7px 6px rgba(60,30,20,.35))}
 .pen svg{animation:penbob .45s infinite alternate ease-in-out;transform-origin:18% 86%}
 @keyframes penbob{from{transform:rotate(-1.6deg) translateY(0)}to{transform:rotate(1.6deg) translateY(-1.5px)}}
-.waxseal{position:absolute;left:38px;bottom:36px;width:54px;height:54px;border-radius:50% 46% 52% 48%;background:radial-gradient(circle at 35% 30%,#a52c47,#5e1224 72%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Li Ador Noirrit","Galada",serif;font-size:25px;box-shadow:0 6px 14px rgba(94,18,36,.4),inset 0 0 0 3px rgba(255,220,200,.22);opacity:0;transform:scale(2.4) rotate(10deg);pointer-events:none;z-index:4}
+.waxseal{position:absolute;left:38px;bottom:36px;width:54px;height:54px;border-radius:50% 46% 52% 48%;background:radial-gradient(circle at 35% 30%,#a52c47,#5e1224 72%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Galada",serif;font-size:25px;box-shadow:0 6px 14px rgba(94,18,36,.4),inset 0 0 0 3px rgba(255,220,200,.22);opacity:0;transform:scale(2.4) rotate(10deg);pointer-events:none;z-index:4}
 .waxseal.stamp{animation:stamp .55s cubic-bezier(.2,1.6,.4,1) forwards}
 @keyframes stamp{0%{opacity:0;transform:scale(2.4) rotate(10deg)}60%{opacity:1;transform:scale(.92) rotate(-9deg)}100%{opacity:1;transform:scale(1) rotate(-8deg)}}
 .letter-hint{display:none;margin-top:16px;font-size:13px;color:#8a7364}
 .replay{display:none;margin-top:18px;background:transparent;border:1px solid var(--rose);color:var(--wine);font-family:"Hind Siliguri";font-size:15px;font-weight:600;padding:11px 24px;border-radius:999px;cursor:pointer;min-height:46px}
 .replay.show{display:inline-block;animation:pop .45s ease}
 .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;align-items:start}
-.mini button{position:relative;background:linear-gradient(165deg,#fffdf6,#f3e8d2);border:1px solid #e0cda2;border-radius:5px;padding:0 6px 14px;cursor:pointer;font-family:"Li Ador Noirrit","Galada",serif;font-size:13.5px;line-height:1.45;color:var(--wine);box-shadow:0 14px 26px rgba(90,50,30,.2);min-height:118px;overflow:visible;perspective:400px}
+.mini button{position:relative;background:linear-gradient(165deg,#fffdf6,#f3e8d2);border:1px solid #e0cda2;border-radius:5px;padding:0 6px 14px;cursor:pointer;font-family:"Galada",serif;font-size:13.5px;line-height:1.45;color:var(--wine);box-shadow:0 14px 26px rgba(90,50,30,.2);min-height:118px;overflow:visible;perspective:400px}
 .mini button:before{content:"";position:absolute;left:0;right:0;bottom:0;top:38%;background:linear-gradient(180deg,rgba(243,232,210,0),#efe0c4);clip-path:polygon(0 22%,50% 78%,100% 22%,100% 100%,0 100%);pointer-events:none}
 .mini .mflap{position:absolute;left:0;right:0;top:0;height:52%;background:linear-gradient(180deg,#fdf9ee,#eadbbd);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s cubic-bezier(.6,0,.3,1);z-index:2;filter:drop-shadow(0 2px 3px rgba(90,50,30,.25))}
 .mini button.opened .mflap{transform:rotateX(172deg);z-index:0}
@@ -143,7 +142,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 .mini button.opened .mseal{transform:scale(0);opacity:0}
 .mini .mlabel{position:relative;z-index:1;display:block;padding:0 2px}
 @media(max-width:400px){.mini button{font-size:12.5px;min-height:112px}.mini{gap:9px}}
-.note{display:none;margin:22px auto 0;max-width:440px;background:#fffdf6;border:1px dashed var(--gold);border-radius:12px;padding:22px;font-family:"Li Ador Noirrit","Galada",serif;font-size:18px;line-height:1.8;color:#4a3226}
+.note{display:none;margin:22px auto 0;max-width:440px;background:#fffdf6;border:1px dashed var(--gold);border-radius:12px;padding:22px;font-family:"Galada",serif;font-size:18px;line-height:1.8;color:#4a3226}
 .note.show{display:block;animation:pop .45s ease}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
 .coupons{display:grid;gap:22px;margin-top:34px}
@@ -151,11 +150,11 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine)}
 -webkit-mask:radial-gradient(circle 15px at 0 50%,transparent 14px,#000 15px),radial-gradient(circle 15px at 100% 50%,transparent 14px,#000 15px);-webkit-mask-composite:source-in;
 mask:radial-gradient(circle 15px at 0 50%,transparent 14px,#000 15px),radial-gradient(circle 15px at 100% 50%,transparent 14px,#000 15px);mask-composite:intersect}
 .coupon .ic{font-size:26px;display:block;margin-bottom:4px}
-.coupon b{font-family:"Li Ador Noirrit","Galada",serif;color:var(--rose);font-size:21px;display:block;line-height:1.4}
-.coupon .csub{font-family:"Li Ador Noirrit","Galada",serif;font-size:15px;color:#6b4a3a}
+.coupon b{font-family:"Galada",serif;color:var(--rose);font-size:21px;display:block;line-height:1.4}
+.coupon .csub{font-family:"Galada",serif;font-size:15px;color:#6b4a3a}
 .coupon .stamp{position:absolute;right:16px;bottom:12px;font-size:12px;font-weight:700;color:var(--rose);border:1.5px solid var(--rose);border-radius:6px;padding:3px 8px;transform:rotate(-8deg);opacity:0;transition:opacity .4s .25s;white-space:nowrap;background:rgba(255,253,246,.7)}
 .coupon.revealed .stamp{opacity:1}
-.sticker{position:absolute;inset:9px;z-index:3;background:linear-gradient(150deg,#ecd9ae,#dfc491 60%,#d3b57e);border:1px solid #c8a869;border-radius:4px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:"Li Ador Noirrit","Galada",serif;font-size:19px;color:#6d4c14;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 6px 16px rgba(90,50,30,.3)}
+.sticker{position:absolute;inset:9px;z-index:3;background:linear-gradient(150deg,#ecd9ae,#dfc491 60%,#d3b57e);border:1px solid #c8a869;border-radius:4px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:"Galada",serif;font-size:19px;color:#6d4c14;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 6px 16px rgba(90,50,30,.3)}
 .sticker:active{cursor:grabbing}
 .sticker .arr{display:inline-block;animation:nudge 1.4s infinite ease-in-out}
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
@@ -169,8 +168,8 @@ mask:radial-gradient(circle 15px at 0 50%,transparent 14px,#000 15px),radial-gra
 .clip{position:absolute;left:50%;top:-30px;transform:translateX(-50%);width:17px;height:46px;background:linear-gradient(90deg,#c99b63,#e8c98a 45%,#b98a4f);border-radius:3px 3px 5px 5px;box-shadow:0 4px 8px rgba(70,40,20,.35);z-index:3}
 .clip:before{content:"";position:absolute;left:50%;top:15px;width:7px;height:7px;border-radius:50%;background:#6d4c14;transform:translateX(-50%);box-shadow:inset 0 0 0 1.5px #e8c98a}
 .clip:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:rgba(109,76,20,.55);transform:translateX(-50%)}
-.hangcard h3{font-family:"Li Ador Noirrit","Galada",serif;color:var(--rose);font-size:22px;margin-bottom:8px}
-.hangcard p{font-family:"Li Ador Noirrit","Galada",serif;font-size:16px;line-height:1.75;color:#4a3226}
+.hangcard h3{font-family:"Galada",serif;color:var(--rose);font-size:22px;margin-bottom:8px}
+.hangcard p{font-family:"Galada",serif;font-size:16px;line-height:1.75;color:#4a3226}
 @media(max-width:400px){.hangcards{gap:13px}.hangcard{padding:36px 11px 22px}.hangcard h3{font-size:19px}.hangcard p{font-size:14.5px}}
 .wishpaper{position:relative;max-width:460px;margin:26px auto 0;text-align:left;background:linear-gradient(165deg,#fffdf4,#fbf3df 60%,#f6ead0);border:1px solid #e0cda2;border-radius:8px;box-shadow:0 22px 44px rgba(90,50,30,.2),inset 0 0 50px rgba(176,138,79,.1);padding:30px 30px 36px;min-height:210px;overflow:hidden}
 .wishpaper:before{content:"";position:absolute;inset:9px;border:1px solid rgba(176,138,79,.5);border-radius:5px;pointer-events:none}
@@ -211,13 +210,13 @@ textarea:focus{outline:2px solid var(--rose)}
 .lb-btn:active{transform:translateY(-50%) scale(.94)}
 #lbPrev{left:10px}#lbNext{right:10px}
 #lbClose{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(243,217,200,.55);background:rgba(94,18,36,.75);color:#fbeedd;font-size:22px;cursor:pointer;z-index:2}
-.lb-count{position:absolute;top:calc(28px + env(safe-area-inset-top,0px));left:20px;color:#e9cdb4;font-family:"Li Ador Noirrit","Galada",serif;font-size:16px}
+.lb-count{position:absolute;top:calc(28px + env(safe-area-inset-top,0px));left:20px;color:#e9cdb4;font-family:"Galada",serif;font-size:16px}
 .mem-card figcaption{padding-top:13px}
 .mem-card .cap{display:block;font-family:"Galada","Tiro Bangla",serif;font-size:22px;line-height:1.35;color:var(--wine)}
 .mem-card .mdate{display:block;margin-top:3px;font-size:13.5px;font-weight:600;letter-spacing:.05em;color:#8a6420}
 .mem-card .mdate:before,.mem-card .mdate:after{content:"♥";color:var(--rose);font-size:11px;margin:0 7px;vertical-align:1px}
-.mem-card .mstory{display:block;margin-top:7px;font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:15px;line-height:1.65;color:#6b4a3a}
-.lb-story{font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:16.5px;line-height:1.65;color:#6b4a3a;margin-top:6px}
+.mem-card .mstory{display:block;margin-top:7px;font-family:"Tiro Bangla",serif;font-size:15px;line-height:1.65;color:#6b4a3a}
+.lb-story{font-family:"Tiro Bangla",serif;font-size:16.5px;line-height:1.65;color:#6b4a3a;margin-top:6px}
 #songBtn{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:65;display:none;align-items:center;gap:10px;background:linear-gradient(160deg,rgba(122,30,53,.96),rgba(61,11,24,.96));color:#fbeedd;border:1px solid rgba(232,201,138,.65);border-radius:999px;padding:7px 18px 7px 7px;font-family:"Hind Siliguri",sans-serif;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 14px 30px rgba(40,8,16,.5);min-height:56px}
 #songBtn.show{display:flex;animation:pop .55s ease}
 #songBtn:active{transform:scale(.96)}
@@ -227,7 +226,7 @@ textarea:focus{outline:2px solid var(--rose)}
 #songBtn .sicon{font-size:13px;color:#e8c98a;letter-spacing:.08em}
 .voiceSec{background:radial-gradient(ellipse at 50% 0%,#4a1e28,#241016 62%,#1a0b10);color:#f3e4d3;overflow:hidden}
 .voiceSec h2{color:#f3d9c8;font-size:clamp(30px,8vw,40px);margin-top:6px}
-.voiceSec .vintro{margin-top:10px;color:#d8bda6;font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:17px;line-height:1.8}
+.voiceSec .vintro{margin-top:10px;color:#d8bda6;font-family:"Tiro Bangla",serif;font-size:17px;line-height:1.8}
 .vstars{position:absolute;inset:0;pointer-events:none;opacity:.8;background-image:radial-gradient(1.6px 1.6px at 12% 8%,#f3d9c8,transparent),radial-gradient(1.2px 1.2px at 84% 5%,#e9cdb4,transparent),radial-gradient(1.4px 1.4px at 66% 14%,#f3d9c8,transparent),radial-gradient(1.1px 1.1px at 30% 18%,#e9cdb4,transparent),radial-gradient(1.5px 1.5px at 93% 22%,#f3d9c8,transparent),radial-gradient(1.1px 1.1px at 5% 30%,#e9cdb4,transparent),radial-gradient(1.3px 1.3px at 48% 6%,#f3d9c8,transparent),radial-gradient(1.1px 1.1px at 76% 34%,#e9cdb4,transparent)}
 .vcards{display:grid;gap:34px;margin-top:40px;text-align:left}
 .vcard{background:linear-gradient(170deg,#fffdf6,#f8efdb);border:1px solid #e0cda2;border-radius:14px;overflow:hidden;box-shadow:0 28px 54px rgba(0,0,0,.5);opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.9,.3,1.15)}
@@ -235,8 +234,8 @@ textarea:focus{outline:2px solid var(--rose)}
 .scene{display:block;width:100%;height:auto}
 .vbody{padding:22px 24px 24px}
 .vnum{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:#8a6420}
-.vcard h3{font-family:"Li Ador Noirrit","Galada",serif;color:var(--wine);font-size:25px;line-height:1.4;margin-top:3px}
-.vsub{font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:16px;line-height:1.7;color:#6b4a3a;margin-top:5px}
+.vcard h3{font-family:"Galada",serif;color:var(--wine);font-size:25px;line-height:1.4;margin-top:3px}
+.vsub{font-family:"Tiro Bangla",serif;font-size:16px;line-height:1.7;color:#6b4a3a;margin-top:5px}
 .vplayer{display:flex;align-items:center;gap:16px;margin-top:18px}
 .vplay{flex:none;width:62px;height:62px;border-radius:50%;border:2px solid rgba(232,201,138,.9);background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 74%);color:#fbeedd;font-size:21px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(94,18,36,.45);position:relative}
 .vplay:active{transform:scale(.95)}
@@ -249,7 +248,7 @@ textarea:focus{outline:2px solid var(--rose)}
 .vbars.fillb i{background:linear-gradient(180deg,#c94f6d,#8e2438)}
 .vcard.playing .vbars i{animation:vwave 1s infinite ease-in-out alternate}
 @keyframes vwave{from{transform:scaleY(.72)}to{transform:scaleY(1.08)}}
-.vtime{flex:none;font-family:"Li Ador Noirrit","Galada",serif;font-size:14.5px;color:#8a6420;min-width:74px;text-align:right}
+.vtime{flex:none;font-family:"Galada",serif;font-size:14.5px;color:#8a6420;min-width:74px;text-align:right}
 .vhint{margin-top:12px;font-size:13px;color:#a8896c}
 .birdbob{animation:birdbob 2.6s infinite ease-in-out;transform-box:fill-box;transform-origin:50% 100%}
 .birdbob.b2{animation-delay:-1.3s}
@@ -264,7 +263,7 @@ textarea:focus{outline:2px solid var(--rose)}
 @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
 .vidwrap{margin-top:46px}
 .vidwrap .vkick{font-size:13px;letter-spacing:.14em;color:#c9a68d;font-weight:600}
-.vidwrap h3{font-family:"Li Ador Noirrit","Galada",serif;color:#f3d9c8;font-size:clamp(22px,6vw,28px);line-height:1.45;margin-top:8px}
+.vidwrap h3{font-family:"Galada",serif;color:#f3d9c8;font-size:clamp(22px,6vw,28px);line-height:1.45;margin-top:8px}
 .vframe{position:relative;width:min(84%,340px);margin:26px auto 0;border-radius:16px;overflow:hidden;border:1px solid rgba(232,201,138,.65);box-shadow:0 34px 64px rgba(0,0,0,.6),0 0 0 6px rgba(94,18,36,.55);background:#12060a}
 .vframe video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#12060a}
 .vidplay{position:absolute;inset:0;width:100%;border:none;background:linear-gradient(180deg,rgba(18,6,10,.05),rgba(18,6,10,.45));cursor:pointer;display:flex;align-items:center;justify-content:center}
@@ -319,7 +318,7 @@ textarea{border-radius:16px;box-shadow:inset 0 2px 8px rgba(90,50,30,.1)}
 .voiceSec h2{background:linear-gradient(100deg,#f3d9c8,#e8c98a 52%,#f3d9c8);-webkit-background-clip:text;background-clip:text;color:transparent}
 .playall{margin-top:26px;background:linear-gradient(165deg,rgba(156,43,68,.9),rgba(61,11,24,.92));color:#fbeedd;border:1px solid rgba(232,201,138,.85);font-family:"Hind Siliguri",sans-serif;font-size:16px;font-weight:600;padding:13px 28px;border-radius:999px;cursor:pointer;min-height:52px;box-shadow:0 16px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,220,200,.3)}
 .playall:active{transform:scale(.97)}
-.vprogress{margin-top:12px;font-family:"Li Ador Noirrit","Galada",serif;font-size:15.5px;color:#e9cdb4}
+.vprogress{margin-top:12px;font-family:"Galada",serif;font-size:15.5px;color:#e9cdb4}
 .vcard{position:relative;border:1px solid rgba(217,188,133,.9);border-radius:20px;box-shadow:0 34px 64px rgba(0,0,0,.58),0 0 0 1px rgba(232,201,138,.16)}
 .vcard:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,155,99,.38);border-radius:14px;pointer-events:none;z-index:3}
 .vcard.playing{transform:translateY(-4px) scale(1.008);box-shadow:0 42px 78px rgba(0,0,0,.62),0 0 34px rgba(201,79,109,.34),0 0 0 1px rgba(232,201,138,.5)}
@@ -341,15 +340,15 @@ textarea{border-radius:16px;box-shadow:inset 0 2px 8px rgba(90,50,30,.1)}
 .boatbob{animation:boatbob 4.2s infinite ease-in-out;transform-box:fill-box;transform-origin:center}
 @keyframes boatbob{0%,100%{transform:translateY(0) rotate(-.7deg)}50%{transform:translateY(-2.6px) rotate(.8deg)}}
 @media(prefers-reduced-motion:reduce){.btn:after,.vstars,.shimmer,.lampglow,.driftpetal,.boatbob{animation:none!important}}
-/* ===== downloaded Bangla fonts: Li Ador Noirrit + Galada + Baloo Da 2 ===== */
-h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1.32}
+/* ===== downloaded Bangla fonts: Galada + Tiro Bangla + Baloo Da 2 ===== */
+h1,h2{font-family:"Galada",serif;font-weight:400;line-height:1.32}
 #loader h1{font-size:clamp(36px,9.5vw,50px)}
 #gate h1{font-size:clamp(38px,10vw,54px)}
 .hero h2{font-size:clamp(44px,12vw,66px)}
 .hero .name{font-family:"Galada",serif;font-size:clamp(46px,13vw,68px);line-height:1.35;margin-top:2px;font-weight:400}
 .final h2{font-size:clamp(36px,9.5vw,50px)}
 .voiceSec h2{font-size:clamp(36px,9.5vw,48px)}
-.kicker{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;font-size:16.5px;letter-spacing:.02em}
+.kicker{font-family:"Galada",serif;font-weight:400;font-size:16.5px;letter-spacing:.02em}
 .btn,.playall{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:17.5px;letter-spacing:.01em}
 .replay,#songBtn{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700}
 .datefield label{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:14px}
@@ -372,7 +371,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .coupon .csub{font-family:"Galada",serif;font-size:19px}
 .sticker{font-size:21px}
 .hangcard h3{font-size:24px;font-weight:400}
-.hangcard p{font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:16.5px}
+.hangcard p{font-family:"Tiro Bangla",serif;font-size:16.5px}
 #wishText{font-size:28px}
 #wishText .placeholder{font-size:24px}
 .wishsign{font-size:23px}
@@ -386,7 +385,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 /* ===== কবিতার বই ===== */
 .bookSec{background:radial-gradient(ellipse at 50% 0%,#5e2434,#241016 58%,#150910);color:#f3e4d3;overflow:hidden;border-top:1px solid rgba(201,155,99,.55)}
 .bookSec h2{background:linear-gradient(100deg,#f3d9c8,#e8c98a 52%,#f3d9c8);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(36px,9.5vw,48px)}
-.bookintro{margin-top:10px;color:#d8bda6;font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:17px;line-height:1.85}
+.bookintro{margin-top:10px;color:#d8bda6;font-family:"Tiro Bangla",serif;font-size:17px;line-height:1.85}
 .bookwrap{perspective:1100px;margin:44px auto 8px;width:min(78%,300px)}
 .book{position:relative;aspect-ratio:3/4.15;transform:rotateY(-14deg) rotateX(2deg);transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.9,.3,1.15);cursor:pointer;filter:drop-shadow(26px 34px 34px rgba(0,0,0,.6))}
 .bookwrap:hover .book,.bookwrap:active .book{transform:rotateY(-5deg) rotateX(0deg) translateY(-6px)}
@@ -395,7 +394,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .bookcover{position:absolute;inset:0;border-radius:6px 12px 12px 6px;background:radial-gradient(ellipse at 50% 18%,#9c2b44,#5e1224 55%,#380a17);border:1px solid rgba(232,201,138,.8);box-shadow:inset 0 0 0 7px rgba(56,10,23,.55),inset 0 0 0 8px rgba(232,201,138,.65),inset 0 0 60px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:34px 26px 30px 38px;text-align:center}
 .bookcover .bheart{font-size:30px;color:#e8c98a;text-shadow:0 0 18px rgba(232,201,138,.7)}
 .bookcover .btitle{font-family:"Galada",serif;font-size:37px;line-height:1.4;color:#fbeedd;margin-top:12px;text-shadow:0 3px 14px rgba(0,0,0,.5)}
-.bookcover .bsub{font-family:"Li Ador Noirrit","Galada",serif;font-size:17px;color:#e9cdb4;margin-top:8px;line-height:1.6}
+.bookcover .bsub{font-family:"Galada",serif;font-size:17px;color:#e9cdb4;margin-top:8px;line-height:1.6}
 .bookcover .brule{width:74px;height:1px;background:linear-gradient(90deg,transparent,#e8c98a,transparent);margin:20px 0}
 .bookcover .bauthor{font-family:"Galada",serif;font-size:23px;color:#e8c98a;line-height:1.5}
 .bookcover .bcount{margin-top:16px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:13.5px;letter-spacing:.04em;color:#f3d9c8;border:1px solid rgba(232,201,138,.65);border-radius:999px;padding:4px 16px;background:rgba(56,10,23,.5)}
@@ -422,7 +421,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .pb-item{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:linear-gradient(165deg,rgba(255,253,246,.97),rgba(248,238,219,.94));border:1px solid #d9bc85;border-radius:14px;padding:13px 16px;cursor:pointer;box-shadow:0 10px 22px rgba(0,0,0,.32)}
 .pb-item:active{transform:scale(.985)}
 .pb-item .pb-no{flex:none;width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 74%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:15px;border:1.5px solid rgba(232,201,138,.85)}
-.pb-item .pb-t{flex:1;min-width:0;font-family:"Li Ador Noirrit","Galada",serif;font-size:20px;line-height:1.4;color:var(--wine)}
+.pb-item .pb-t{flex:1;min-width:0;font-family:"Galada",serif;font-size:20px;line-height:1.4;color:var(--wine)}
 .pb-item .pb-a{display:block;font-family:"Hind Siliguri",sans-serif;font-size:12.5px;color:#8a7364;margin-top:1px}
 .pb-item .pb-arrow{flex:none;color:#b08a4f;font-size:20px}
 .pb-empty{text-align:center;color:#d8bda6;font-family:"Galada",serif;font-size:21px;padding:44px 10px;line-height:1.7}
@@ -432,9 +431,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .pb-pno{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:13px;letter-spacing:.05em;color:#8a6420}
 .pb-ptitle{font-family:"Galada",serif;font-weight:400;font-size:clamp(30px,8vw,38px);line-height:1.4;color:var(--wine);margin-top:8px}
 .pb-porn{color:var(--gold);font-size:13px;letter-spacing:.5em;margin:14px 0 24px}
-.pb-lines{font-family:"Tiro Bangla","Li Ador Noirrit",serif;font-size:19px;line-height:2.15;color:#3c2733;white-space:pre-wrap}
-.pb-sign{margin-top:30px;font-family:"Galada",serif;font-size:23px;color:var(--rose)}
-.pb-sign small{display:block;font-family:"Hind Siliguri",sans-serif;font-size:12.5px;color:#8a7364;margin-top:2px}
+.pb-lines{font-family:"Tiro Bangla",serif;font-size:19px;line-height:2.15;color:#3c2733;white-space:pre-wrap}
 .pb-nav{display:flex;gap:10px;margin-top:18px}
 .pb-nav button{flex:1;min-height:52px;border-radius:999px;border:1px solid rgba(232,201,138,.8);background:linear-gradient(165deg,rgba(156,43,68,.92),rgba(61,11,24,.94));color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:15.5px;cursor:pointer;padding:8px 6px}
 .pb-nav button:active{transform:scale(.97)}
@@ -457,6 +454,23 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 .pb-page.flipL{animation:pageflipL .55s cubic-bezier(.2,.9,.3,1) both}
 .pb-page .pb-heartend{margin-top:22px;color:#c94f6d;font-size:19px;letter-spacing:.6em}
 @media(prefers-reduced-motion:reduce){.pb-page.flip,.pb-page.flipL{animation:none}}
+
+/* ===== স্ক্রিন রেকর্ডের চিঠির ফন্ট: শিরোনাম Galada, চিঠির লেখা Tiro Bangla ===== */
+h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3,.pb-item .pb-t,.pb-ptitle,.bookcover .bsub{font-family:"Galada",serif;font-weight:400}
+.kicker,.bookintro,.voiceSec .vintro,.hangcard p,.mem-card .mstory,.lb-story{font-family:"Tiro Bangla",serif}
+.paper h2{font-size:clamp(38px,10vw,48px);line-height:1.35;color:var(--wine)}
+.paper p{font-family:"Tiro Bangla",serif;font-size:19px;line-height:2.1;color:#3c2733}
+.paper p.dear{font-family:"Tiro Bangla",serif;font-size:22px;color:var(--wine)}
+.paper .sign{font-family:"Galada",serif;font-size:30px;color:var(--rose)}
+.note{font-family:"Tiro Bangla",serif;font-size:19px;line-height:1.95}
+.coupon .csub{font-family:"Tiro Bangla",serif;font-size:17px}
+.today p.msg{font-family:"Tiro Bangla",serif;font-size:20px;line-height:1.85}
+.pb-author{font-family:"Galada",serif;font-size:24px;line-height:1.45;color:var(--rose);margin-top:2px}
+.pb-author small{display:block;font-family:"Tiro Bangla",serif;font-size:13px;color:#8a7364;margin-top:1px}
+.pb-lines{font-family:"Tiro Bangla",serif;font-size:19px;line-height:2.2}
+.pb-more{width:100%;min-height:54px;margin-top:14px;border-radius:999px;border:1px solid rgba(232,201,138,.8);background:linear-gradient(165deg,rgba(156,43,68,.92),rgba(61,11,24,.94));color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:16px;cursor:pointer}
+.pb-more:active{transform:scale(.98)}
+@media(max-width:400px){.paper p{font-size:18px}.pb-lines{font-size:17.5px;line-height:2.1}}
 </style>
 </head>
 <body>
@@ -473,7 +487,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section id="lockSec">
-  <img class="bgimg" src="assets/a13.webp" alt="">
+  <img class="bgimg" src="assets/a12.webp" alt="">
   <div class="inner">
     <p class="kicker">ঢোকার আগে একটা প্রশ্ন</p>
     <h2>আমাদের বিয়ের তারিখটা<br>বলো তো?</h2>
@@ -492,7 +506,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section id="kidsSec">
-  <img class="bgimg" src="assets/a14.webp" alt="">
+  <img class="bgimg" src="assets/a13.webp" alt="">
   <div class="inner">
     <p class="kicker">ঠিক বলেছো, আমার বউ ♥</p>
     <h2>এবার আমাদের বাচ্চাদের<br>নাম বলো তো?</h2>
@@ -508,7 +522,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section id="gate">
-  <img class="bgimg" src="assets/a15.webp" alt="">
+  <img class="bgimg" src="assets/a14.webp" alt="">
   <div class="inner">
     <p class="kicker">নতুন বছরের নিমন্ত্রণ এসেছে</p>
     <h1>তাসনিমের জন্য</h1>
@@ -547,7 +561,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 
 <div id="main">
 <section class="hero">
-  <img class="bgimg" src="assets/a16.webp" alt="">
+  <img class="bgimg" src="assets/a15.webp" alt="">
   <div class="inner">
     <p class="kicker">মানতাইয়ের পক্ষ থেকে</p>
     <h2>Happy New Year</h2>
@@ -564,26 +578,26 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a17.webp" alt="" style="opacity:.35">
+  <img class="bgimg" src="assets/a16.webp" alt="" style="opacity:.35">
   <div class="inner">
     <p class="kicker">আমাদের গল্পের পাতা</p>
     <h2 style="font-size:32px;margin-top:6px">স্মৃতির ছবি</h2>
     <p style="margin-top:8px;color:#7a5f4e">প্রতিটা ছবির নিচে সেই দিনের গল্প আর তারিখ লিখে রাখলাম<br>ছবিতে ট্যাপ করলে বড় করে দেখা যাবে ♥</p>
     <div class="memories">
-      <figure class="mem-card"><img src="assets/a18.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a19.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a20.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a21.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a22.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a23.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a24.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a25.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a26.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a27.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a28.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a29.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a30.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a31.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a17.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a18.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a19.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a20.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a21.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a22.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a23.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a24.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a25.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a26.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a27.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a28.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a29.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a30.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -681,7 +695,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:২৯</span>
           </div>
-          <audio preload="metadata" src="assets/a32.mp4"></audio>
+          <audio preload="metadata" src="assets/a31.mp4"></audio>
         </div>
       </article>
 
@@ -745,7 +759,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ০:৩৫</span>
           </div>
-          <audio preload="metadata" src="assets/a33.mp3"></audio>
+          <audio preload="metadata" src="assets/a32.mp3"></audio>
         </div>
       </article>
 
@@ -802,7 +816,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:৪৫</span>
           </div>
-          <audio preload="metadata" src="assets/a34.mp4"></audio>
+          <audio preload="metadata" src="assets/a33.mp4"></audio>
         </div>
       </article>
       <article class="vcard" data-voice>
@@ -890,7 +904,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ৩:০৮</span>
           </div>
-          <audio preload="metadata" src="assets/a35.mp4"></audio>
+          <audio preload="metadata" src="assets/a34.mp4"></audio>
         </div>
       </article>
 
@@ -963,7 +977,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:২২</span>
           </div>
-          <audio preload="metadata" src="assets/a36.mp4"></audio>
+          <audio preload="metadata" src="assets/a35.mp4"></audio>
         </div>
       </article>
 
@@ -1044,7 +1058,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০৫</span>
           </div>
-          <audio preload="metadata" src="assets/a37.mp4"></audio>
+          <audio preload="metadata" src="assets/a36.mp4"></audio>
         </div>
       </article>
 
@@ -1127,7 +1141,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০১</span>
           </div>
-          <audio preload="metadata" src="assets/a38.mp4"></audio>
+          <audio preload="metadata" src="assets/a37.mp4"></audio>
         </div>
       </article>
     </div>
@@ -1137,7 +1151,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
       <p class="vkick">আর এই ভিডিওটা, যেমন আছে তেমনই</p>
       <h3>চাঁদ-রাতে তোমার জন্য</h3>
       <div class="vframe">
-        <video id="voiceVideo" src="assets/a39.mp4" poster="assets/a40.jpg" controls playsinline preload="metadata"></video>
+        <video id="voiceVideo" src="assets/a38.mp4" poster="assets/a39.jpg" controls playsinline preload="metadata"></video>
         <button class="vidplay" id="vidPlay" type="button" aria-label="ভিডিওটা চালাও"><span>▶</span></button>
       </div>
       <p class="vidcap">আচ্ছা — আমার জন্য তোমার মায়া হয় না<small>voice | ahsan</small></p>
@@ -1145,8 +1159,32 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
   </div>
 </section>
 
+<section class="bookSec" id="bookSec">
+  <div class="vstars" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="kicker" style="color:#c9a68d">তোমার জন্য লেখা</p>
+    <h2>কবিতার বই</h2>
+    <p class="bookintro">তোমাকে নিয়ে লেখা এক হাজারটা বড়, ছন্দময় কবিতা<br>এই বইটার ভিতরে গুছিয়ে রাখলাম, আহ্লাদী।<br>যখন মন চাইবে, খুলে পড়ো ♥</p>
+    <div class="bookwrap">
+      <div class="book" id="bookCover" role="button" tabindex="0" aria-label="কবিতার বইটা খুলো">
+        <div class="bookcover">
+          <span class="bheart">♥</span>
+          <p class="btitle">আহ্লাদীর জন্য<br>এক হাজার কবিতা</p>
+          <p class="bsub">তাসনিমকে নিয়ে,<br>তাসনিমের জন্যই</p>
+          <div class="brule"></div>
+          <p class="bauthor">তাসনিমের মানতাই</p>
+          <p class="bcount">১০০০টা কবিতা ♥</p>
+        </div>
+      </div>
+      <div class="bookshadow" aria-hidden="true"></div>
+    </div>
+    <div style="margin-top:26px"><button class="btn" id="openBookBtn" type="button">বইটা খুলে পড়ো ♥</button></div>
+    <p class="bookhint">বইয়ের গায়ে ট্যাপ করলেও খুলবে</p>
+  </div>
+</section>
+
 <section>
-  <img class="bgimg" src="assets/a41.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a40.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">আরও কয়েকটা খাম…</p>
     <h2 style="font-size:30px;margin-top:6px">ছোট্ট চিরকুট</h2>
@@ -1174,7 +1212,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a42.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a41.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">তোমার জন্য শুভেচ্ছা</p>
     <h2 style="font-size:30px;margin-top:6px">শুভেচ্ছা কার্ড</h2>
@@ -1196,7 +1234,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a43.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a42.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">এবার তোমার পালা</p>
     <h2 style="font-size:30px;margin-top:6px">মনের কথা</h2>
@@ -1213,32 +1251,8 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
   </div>
 </section>
 
-<section class="bookSec" id="bookSec">
-  <div class="vstars" aria-hidden="true"></div>
-  <div class="inner">
-    <p class="kicker" style="color:#c9a68d">তোমার জন্য লেখা</p>
-    <h2>কবিতার বই</h2>
-    <p class="bookintro">তোমাকে নিয়ে লেখা একশোটা কবিতা<br>এই বইটার ভিতরে গুছিয়ে রাখলাম, আহ্লাদী।<br>যখন মন চাইবে, খুলে পড়ো ♥</p>
-    <div class="bookwrap">
-      <div class="book" id="bookCover" role="button" tabindex="0" aria-label="কবিতার বইটা খুলো">
-        <div class="bookcover">
-          <span class="bheart">♥</span>
-          <p class="btitle">আহ্লাদীর জন্য<br>একশো কবিতা</p>
-          <p class="bsub">তাসনিমকে নিয়ে,<br>তাসনিমের জন্যই</p>
-          <div class="brule"></div>
-          <p class="bauthor">তাসনিমের মানতাই</p>
-          <p class="bcount">১০০টা কবিতা ♥</p>
-        </div>
-      </div>
-      <div class="bookshadow" aria-hidden="true"></div>
-    </div>
-    <div style="margin-top:26px"><button class="btn" id="openBookBtn" type="button">বইটা খুলে পড়ো ♥</button></div>
-    <p class="bookhint">বইয়ের গায়ে ট্যাপ করলেও খুলবে</p>
-  </div>
-</section>
-
 <section class="final">
-  <img class="bgimg" src="assets/a44.webp" alt="">
+  <img class="bgimg" src="assets/a43.webp" alt="">
   <div class="inner">
     <p class="kicker">আবারও বলছি</p>
     <h2>Happy New Year,<br>তাসনিম</h2>
@@ -1250,7 +1264,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </div>
 </div>
 
-<audio id="song" src="assets/a45.mp3" preload="auto" autoplay></audio>
+<audio id="song" src="assets/a44.mp3" preload="auto" autoplay></audio>
 <button id="songBtn" type="button" aria-label="গান থামাও" aria-pressed="true">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
@@ -1268,10 +1282,10 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
   <button class="lb-btn" id="lbNext" aria-label="পরের ছবি">›</button>
 </div>
 
-<div id="poemBook" role="dialog" aria-modal="true" aria-label="আহ্লাদীর জন্য একশো কবিতা">
+<div id="poemBook" role="dialog" aria-modal="true" aria-label="আহ্লাদীর জন্য এক হাজার কবিতা">
   <div class="pb-shell">
     <div class="pb-head">
-      <div class="pb-htitle"><b>আহ্লাদীর জন্য একশো কবিতা</b><span>লেখক — তাসনিমের মানতাই ♥</span></div>
+      <div class="pb-htitle"><b>আহ্লাদীর জন্য এক হাজার কবিতা</b><span>লেখক — তাসনিমের মানতাই ♥</span></div>
       <button class="pb-close" id="pbClose" type="button" aria-label="বইটা বন্ধ করো">✕</button>
     </div>
     <div class="pb-progress" aria-hidden="true"><i id="pbProgressFill"></i></div>
@@ -1808,109 +1822,212 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
  });
  paintProgress();paintBtn();
 })();
-/* ===== কবিতার বই — তাসনিমের মানতাই ===== */
-var POEMS=[
-["তোমার নামে সকাল","ভোরের আলো জানালা ছুঁয়ে যখন ঘরে আসে,\nতোমার মুখটা দেখি আমি ঘুম-ভাঙা আকাশে।\nপাখির ডাকে দিন শুরু হয়, রোদ ওঠে ধীরে—\nআমার সকাল শুরু হয় তোমায় ঘিরে।\n\nচায়ের কাপে ধোঁয়া ওঠে, মনটা থাকে ভরে,\nতুমি পাশে থাকলে আহ্লাদী, দুঃখ থাকে দূরে।"],
-["আহ্লাদী","সবাই তোমায় নামে ডাকে, আমি ডাকি মায়ায়—\nআহ্লাদী বলে ডাকলেই তুমি হাসো ছায়ায় ছায়ায়।\nএই নামটা শুধু আমার, আর কারো নয়,\nএই ডাকেতেই লুকিয়ে আছে আমার পরিচয়।\n\nরাগ করলে আহ্লাদী, অভিমানেও তাই,\nভালোবাসার সব ডাক আমি এই নামেই পাই।"],
-["সাত মাসের চাঁদ","সাতটা মাস পেরিয়ে গেল চোখের পলকে,\nতুমি আছো আমার প্রতিটা সকাল-ঝলকে।\nচাঁদ যেমন আকাশ জুড়ে আলো ছড়ায় রাতে,\nতুমি তেমন আলো দিলে আমার জীবন-পাতে।\n\nসাত মাস নয়, সাত জন্মও কম হবে জানি,\nতোমার সঙ্গেই কাটুক আমার সবটুকু খানি।"],
-["নতুন বছরের প্রথম আলো","নতুন বছর এলো দরজায়, কড়া নাড়ে ধীরে,\nপুরনো সব কষ্ট যাক দূরে সরে ফিরে।\nতোমার হাতটা ধরে আমি হাঁটতে চাই আবার,\nএই বছরটা হোক আমাদের সবচেয়ে সুন্দর উপহার।\n\nHappy New Year, আহ্লাদী, মন থেকে বলি—\nতোমায় নিয়েই প্রতিটা বছর নতুন করে চলি।"],
-["কাঠগোলাপ","কাঠগোলাপ ফুটেছে ডালে, সাদা-হলুদ রঙে,\nতোমার খোঁপায় গুঁজে দিলে মানাবে কী ঢঙে!\nফুলটা আমার প্রিয় ছিল অনেক আগে থেকে,\nতুমি আসার পর প্রিয় হলো তোমার মুখে দেখে।\n\nঝরে পড়া ফুল কুড়িয়ে রাখি যত্ন করে—\nতোমার স্মৃতি যেমন রাখি বুকের ভিতরে।"],
-["তোমার হাসি","তোমার হাসি শুনলে আমার মন ভালো হয়ে যায়,\nমেঘলা দিনেও রোদ ওঠে মনের আঙিনায়।\nহাসিটা তুমি লুকিয়ো না কোনোদিনও আর,\nওই হাসিতেই খুঁজে পাই বাঁচার অধিকার।\n\nকষ্ট এলে হাসবে তুমি, আমি থাকব পাশে—\nদুজনের হাসি মিলে যাবে একই আকাশে।"],
-["বৃষ্টি ভেজা বারান্দা","বৃষ্টি নামে টিনের চালে, ঝমঝম শব্দে,\nবারান্দাতে বসি দুজন চায়ের গন্ধে।\nভেজা মাটির সোঁদা গন্ধ, মনটা যায় ভেসে—\nতুমি পাশে থাকলে বৃষ্টিও লাগে ভালোবেসে।\n\nএকটা ছাতা, দুটো মানুষ, ভিজে যায় কাঁধ,\nতবু সেই ভেজাতেই আছে সুখের স্বাদ।"],
-["এক কাপ চা","এক কাপ চা দুজনে ভাগ, চুমুকে চুমুকে,\nগল্প জমে সন্ধ্যাবেলা মনের সুখে সুখে।\nচায়ে চিনি কম হলেও ক্ষতি নেই তাতে—\nতোমার হাসির মিষ্টি আছে প্রতিটা প্রভাতে।\n\nজীবনটাও এই চায়ের মতো, ধীরে ধীরে খাই,\nতুমি পাশে থাকলেই আমি সব সুখ পাই।"],
-["রিকশার ঘণ্টি","রিকশা চলে টুংটাং ঘণ্টি বাজিয়ে,\nতুমি বসো পাশে আমার শাড়ি সাজিয়ে।\nহাওয়ায় ওড়ে তোমার আঁচল, মন ওড়ে সাথে—\nশহরের ভিড়েও শান্তি পাই তোমার হাতে।\n\nগন্তব্য যেখানেই হোক, পথটাই সুন্দর,\nতুমি পাশে থাকলে প্রতিটা পথই ঘর।"],
-["তোমার চোখে নদী","তোমার চোখে তাকালে দেখি গভীর এক নদী,\nসেই নদীতে ডুব দিলে ফিরব না কভু যদি।\nচোখের পাতায় স্বপ্ন জমে, কাজল রেখা টানা—\nওই চোখেতেই লেখা আছে আমার সব ঠিকানা।\n\nকাঁদলে তুমি নদী ভাসে, হাসলে ঢেউ খেলে,\nআমার জীবন বাঁধা আছে ওই চোখের জলে।"],
-["ঘরের আলো","ঘর মানে চার দেয়াল নয়, ঘর মানে তুমি,\nতুমি এলেই আলো জ্বলে, হাসে এই ভূমি।\nতুমি না থাকলে ঘরটা শুধু ইটের বোঝা,\nতুমি থাকলে প্রতিটা কোণে ভালোবাসা খোঁজা।\n\nসন্ধ্যায় যখন ফিরি আমি ক্লান্ত পায়ে হেঁটে,\nতোমার মুখটা দেখলেই সব ক্লান্তি যায় কেটে।"],
-["মানতাইয়ের চিঠি","চিঠি লিখি রোজ রাতে, পাঠাই না কভু,\nমনের কথা জমে থাকে বুকের ভিতর তবু।\nপ্রতিটা চিঠির শুরুতে লিখি তোমার নাম—\nশেষ লাইনে লিখি শুধু, ভালোবাসি অবিরাম।\n\nকাগজে নয়, এই কবিতায় পাঠালাম চিঠি,\nপড়ে নিও আহ্লাদী, মন দিয়ে খাঁটি।"],
-["তুমি এলে","তুমি এলে বদলে গেল আমার চেনা দিন,\nশুকনো ডালে ফুল ফুটল, বাজল সুখের বীণ।\nআগে ছিল একলা পথ, ধুলো আর ক্লান্তি—\nতুমি এলে পেলাম আমি মনের শান্তি।\n\nএখন থেকে প্রতিটা দিন তোমার নামে লেখা,\nতুমি আমার জীবনজুড়ে সবচেয়ে বড় দেখা।"],
-["শীতের রোদ","শীতের সকালে রোদ পোহাই উঠোনে বসে,\nতুমি আনো গরম চা, হাসো মৃদু হেসে।\nকুয়াশা ভেদ করে রোদ নামে ধীরে ধীরে—\nতোমার মায়া তেমনই নামে মনটা ঘিরে।\n\nঠান্ডা হাওয়ায় কাঁপে গা, তবু মন উষ্ণ,\nতুমি পাশে থাকলে শীতেও বসন্ত আসে।"],
-["তোমার হাত","তোমার হাতটা ধরলে আমি সাহস পাই মনে,\nকঠিন পথও সহজ লাগে তোমার সনে।\nএই হাতটা ছেড়ো না কভু, যত ঝড় আসুক—\nদুজনে মিলে পার হবো, যতই পথ ভাসুক।\n\nবুড়ো বয়সেও এই হাতই ধরব আমি,\nতুমি আমার জীবনসঙ্গী, সবচেয়ে দামি।"],
-["দোয়ার হাত","নামাজ শেষে হাত তুলি, দোয়া করি মনে,\nআল্লাহ যেন রাখেন তোমায় সুখে প্রতিক্ষণে।\nতোমার হাসি, তোমার সুখ, তোমার সুস্থতা—\nএই দোয়াতেই চাই আমি রোজের পূর্ণতা।\n\nআমার জন্য নয় শুধু, তোমার জন্যও চাই,\nদুজনে যেন জান্নাতেও একসাথে পাই।"],
-["ওমাইমার জন্য","একদিন আসবে ওমাইমা, ছোট্ট পায়ে হেঁটে,\nতোমার কোলে ঘুমাবে সে মায়ার আঁচল পেতে।\nতোমার মতো হাসবে সে, তোমার মতো চোখ—\nসেই দিনটার স্বপ্ন দেখি, ভরে ওঠে বুক।\n\nমা হবে তুমি, আমি হবো বাবা সেদিন,\nআমাদের ঘরে বাজবে সুখের বীণ।"],
-["সাবাহাতের জন্য","সাবাহাত আসবে একদিন, দৌড়ে এসে কোলে,\nবাবা বলে ডাকবে আমায় মিষ্টি মধুর বোলে।\nতোমার ছায়ায় বড় হবে, শিখবে ভালোবাসা—\nসেই স্বপ্নেই বেঁচে আছে আমার সব আশা।\n\nওমাইমা আর সাবাহাত, দুটো নামের আলো,\nতোমায় নিয়ে গড়ব আমি সংসারটা ভালো।"],
-["আমাদের ছোট্ট সংসার","ছোট্ট সংসার আমাদের, তবু মন ভরা,\nতুমি আমি দুজনে মিলে স্বপ্নে গড়া।\nদামি জিনিস নেই হয়তো, আছে মায়া টান—\nসেই মায়াতেই ধনী আমি, সেই আমার গান।\n\nএকদিন হবে বড় ঘর, উঠোন ভরা হাসি,\nআজকের এই ছোট্ট ঘরেই তোমায় ভালোবাসি।"],
-["গোলাপের পাপড়ি","গোলাপের পাপড়ি ঝরে পড়ে নীরবে,\nতোমার স্মৃতি তেমনই ঝরে মনের গভীরে।\nলাল গোলাপ হাতে নিলে তোমায় মনে পড়ে—\nপ্রতিটা পাপড়িতে লেখা ভালোবাসা ঝরে।\n\nকাঁটা আছে গোলাপে, তবু ফুলটা প্রিয়,\nকষ্ট থাকলেও তুমি আমার সবচেয়ে শ্রেয়।"],
-["চাঁদনী রাত","চাঁদ উঠেছে আকাশ জুড়ে, জোছনা ঝরে পড়ে,\nতুমি আমি বসি দুজন ছাদের উপরে।\nচাঁদের আলোয় তোমার মুখটা লাগে আরও সুন্দর—\nমনে হয় চাঁদটাও হিংসে করে নিরন্তর।\n\nতারা গুনি, গল্প করি, রাত গভীর হয়,\nতোমার পাশে প্রতিটা রাতই মধুময়।"],
-["তোমার কণ্ঠ","তোমার কণ্ঠ শুনলে আমার মন শান্ত হয়,\nদূরে থাকলেও ফোনে শুনি, কাটে সব ভয়।\nকথা বলো ধীরে ধীরে, আমি শুনি চুপে—\nতোমার প্রতিটা শব্দ জমে বুকের স্তূপে।\n\nরাগের সুরও মিষ্টি লাগে তোমার গলায়,\nভালোবাসা লুকিয়ে থাকে প্রতিটা বলায়।"],
-["অভিমান ভাঙা সন্ধ্যা","অভিমানে মুখ ফিরালে, মনটা কাঁদে আমার,\nকী করে ভাঙাব বলো এই নীরবতার পাহাড়?\nএক কাপ চা এগিয়ে দিই, হাসো একটু খানি—\nঅভিমান গলে যায় তখন, চোখে আসে পানি।\n\nরাগ-অভিমান থাকবেই, তবু মিলন হবে,\nভালোবাসা জিতবে শেষে, প্রতিটা ভবে।"],
-["ক্ষমা চাওয়া","ভুল হলে ক্ষমা করো, আহ্লাদী আমার,\nঅজান্তে কষ্ট দিলে মন কাঁদে বারবার।\nমানুষ আমি, ভুল হয়, তবু চেষ্টা করি—\nতোমার সুখের জন্যই আমি প্রতিদিন মরি।\n\nক্ষমা করে হাসবে যখন, বুকটা হালকা হবে,\nতোমার ক্ষমাতেই আমার শান্তি রবে।"],
-["প্রতিশ্রুতি","কথা দিলাম, পাশে থাকব সুখে আর দুখে,\nঝড় এলে আগলে রাখব বুকের সুখে।\nকথা দিলাম, হাসাব তোমায় প্রতিটা দিনে—\nকাঁদতে দেব না কভু একলা কোনো ক্ষণে।\n\nএই প্রতিশ্রুতি শুধু মুখের কথা নয়,\nজীবন দিয়ে রাখব আমি, এটাই পরিচয়।"],
-["তুমি আমার ঠিকানা","পথ হারালে খুঁজি আমি তোমার মুখখানি,\nতুমিই আমার ঠিকানা, তুমিই রাজধানী।\nযেখানেই যাই, মনটা ফেরে তোমার কাছে—\nঘর বলতে বুঝি আমি যেখানে তুমি আছে।\n\nমানচিত্রে নেই এই ঠিকানা, আছে বুকে লেখা,\nতুমি আমার জীবনজুড়ে সবচেয়ে সেরা দেখা।"],
-["নদীর ধারে","নদীর ধারে বসি দুজন, ঢেউয়ের শব্দ শুনি,\nতোমার হাতে হাত রেখে স্বপ্নের জাল বুনি।\nনৌকা ভাসে দূরে দূরে, পাল ওড়ে হাওয়ায়—\nআমাদের জীবনও ভাসুক সুখের ছায়ায়।\n\nনদী যেমন সাগর খোঁজে, আমি খুঁজি তোমায়,\nপ্রতিটা ঢেউয়ে তোমার নামই ভেসে যায়।"],
-["গ্রামের পথ","গ্রামের পথে হাঁটি দুজন, ধুলো ওড়ে পায়ে,\nসবুজ মাঠ দুই পাশে, পাখি ডাকে ছায়ে।\nতুমি হাসো, আমি দেখি, মনটা যায় ভরে—\nএই পথটাই যেন যায় আমাদের ঘরে।\n\nশহরের জাঁকজমক নয়, গ্রামই আমার প্রাণ,\nতুমি পাশে থাকলে গ্রামও লাগে মহান।"],
-["শিউলি ফুল","শরৎকালে শিউলি ঝরে উঠোন জুড়ে,\nসাদা-কমলা ফুলগুলো মন নেয় কেড়ে।\nকুড়িয়ে এনে মালা গাঁথি তোমার জন্য—\nতোমার গলায় পরিয়ে দিলে লাগবে অনন্য।\n\nশিউলির গন্ধে ভরে ওঠে ভোরের বাতাস,\nতোমার স্মৃতিতে ভরে ওঠে আমার আকাশ।"],
-["তোমার আঁচল","তোমার আঁচলে মুখ লুকালে শান্তি পাই আমি,\nমায়ের আঁচলের মতোই স্নেহময়ী তুমি।\nক্লান্ত দিনে আঁচল পেতে ঘুম পাড়াও মোরে—\nএই মায়াটুকুই চাই আমি জীবন ভরে।\n\nআঁচলের ছায়ায় থাকুক আমার সব সুখ,\nতুমি পাশে থাকলে ভুলি সব দুখ।"],
-["মায়া","মায়া জিনিসটা অদ্ভুত, বাঁধে অজান্তে,\nতোমার মায়ায় বাঁধা পড়লাম প্রথম প্রান্তে।\nযতই দূরে যাই আমি, মায়া টানে ফিরে—\nতোমার কাছেই ফিরতে হয় সব পথ ঘুরে।\n\nএই মায়া যেন না কাটে কোনোদিনও আর,\nতুমিই আমার মায়ার জগৎ, তুমিই সংসার।"],
-["হৃদয়ের দরজা","হৃদয়ের দরজা খুলে দিলাম তোমার জন্য,\nভিতরে ঢুকে দেখো, সাজানো অনন্য।\nপ্রতিটা কোণে তোমার ছবি, তোমার নাম লেখা—\nআর কারো জন্য নেই সেখানে কোনো রেখা।\n\nদরজাটা বন্ধ করে দিও ভিতরে এসে,\nচিরদিন থাকো তুমি আমায় ভালোবেসে।"],
-["তোমাকে ছাড়া দিন","তোমাকে ছাড়া দিন কাটে না, রাতও লাগে লম্বা,\nঘড়ির কাঁটা থেমে থাকে, মনটা থাকে থমকে।\nকাজে মন বসে না আমার, চোখে ভাসে মুখ—\nতুমি ছাড়া প্রতিটা দিনই একেকটা দুখ।\n\nতাই তো বলি, দূরে যেয়ো না বেশি দিন আর,\nতুমি ছাড়া শূন্য লাগে আমার সংসার।"],
-["ফিরে আসা","দূর থেকে ফিরে এসে দরজায় দাঁড়াই,\nতোমার মুখটা দেখলেই সব ক্লান্তি হারাই।\nব্যাগটা রেখে হাসো তুমি, জল এগিয়ে দাও—\nএই ছোট্ট যত্নেই আমি স্বর্গ খুঁজে পাই।\n\nফিরে আসার আনন্দটা তোমার জন্যই হয়,\nতুমি আছো বলেই ঘরটা ঘর মনে হয়।"],
-["সন্ধ্যার আজান","সন্ধ্যা নামে, আজান ভাসে মসজিদের মিনারে,\nমনটা শান্ত হয়ে আসে সেই সুরের টানে।\nতুমি আমি ওজু করে নামাজে দাঁড়াই—\nআল্লাহর কাছে দুজনের সুখই শুধু চাই।\n\nদুনিয়ার সব সুখের চেয়ে বড় এই শান্তি,\nতোমায় নিয়ে ইবাদতে কাটুক জীবনখানি।"],
-["নামাজের পর দোয়া","নামাজ শেষে মোনাজাতে হাত তুলি দুজন,\nচোখের পানিতে ভিজে ওঠে মনের ভুবন।\nআল্লাহ, আমাদের রাখো একসাথে সারাজীবন—\nদুনিয়ায় সুখ দাও, আখিরাতে জান্নাতের বাগান।\n\nএই দোয়াটা রোজ করি, কবুল করো প্রভু,\nতাসনিমকে ছাড়া আমি থাকতে পারব না কভু।"],
-["আল্লাহর কাছে শুকরিয়া","শুকরিয়া আল্লাহ, তুমি দিলে এমন সঙ্গী,\nযার হাসিতে ভরে ওঠে আমার জীবন-অঙ্গী।\nঅনেক কিছু চাইনি আমি, পেয়েছি অনেক—\nতাসনিমকে পেয়ে আমার জীবন হলো সার্থক।\n\nনিয়ামতের কদর করব, কথা দিলাম প্রভু,\nএই ভালোবাসা যেন কমে না কভু।"],
-["তোমার জন্য দোয়া","তোমার জন্য দোয়া করি প্রতিটা রাতে,\nসুস্থ থাকো, হাসিখুশি থাকো প্রভাতে।\nতোমার সব স্বপ্ন যেন পূরণ হয় ধীরে—\nআল্লাহর রহমত থাকুক তোমায় ঘিরে।\n\nআমার আয়ু থেকে কিছু বছর তোমায় দিলাম মনে,\nতুমি বেঁচে থাকো হাসিমুখে প্রতিক্ষণে।"],
-["জান্নাতের সঙ্গী","দুনিয়ায় তুমি আমার, আখিরাতেও চাই,\nজান্নাতের বাগানেও তোমাকেই পাই।\nহাশরের মাঠে খুঁজব আমি তোমার মুখখানি—\nতুমি ছাড়া জান্নাতও লাগবে অজানি।\n\nআল্লাহ যেন কবুল করেন এই চাওয়াটা মোর,\nচিরদিনের সঙ্গী হও, ওগো মনের ভোর।"],
-["প্রথম দেখা","প্রথম দেখার দিনটা আজও মনে পড়ে,\nতুমি দাঁড়িয়েছিলে লাজুক মুখে দূরে।\nচোখে চোখ পড়তেই মনটা কেঁপে উঠল—\nসেদিন থেকেই আমার জীবন বদলে গেল।\n\nসেই প্রথম দেখাই ছিল ভাগ্যের লেখা,\nতুমি আমার জীবনের সবচেয়ে সুন্দর দেখা।"],
-["বিয়ের দিন","ঊনত্রিশে মে, সেই দিনটা সোনালি স্মৃতি,\nতুমি এলে আমার ঘরে, বাজল সুখের গীতি।\nকবুল বলার মুহূর্তটা আজও কানে বাজে—\nসেদিন থেকে তুমি আমার, সকাল-সাঁঝে।\n\nপ্রতিটা বছর এই দিনটা নতুন করে আসুক,\nআমাদের ভালোবাসা আরও গভীরে ভাসুক।"],
-["সাত মাস","সাত মাসের গল্প লিখলে বই হয়ে যাবে,\nহাসি-কান্না, রাগ-অভিমান সবই তাতে রবে।\nতবু প্রতিটা পাতায় শুধু তোমারই নাম—\nসাত মাস নয়, সারাজীবন ভালোবাসি অবিরাম।\n\nনতুন বছরে পা রাখলাম তোমার হাত ধরে,\nআরও অনেক বছর কাটুক এমনই করে।"],
-["বছর ঘুরে","বছর ঘুরে এলো আবার নতুন দিনের ডাক,\nপুরনো সব দুঃখ-কষ্ট দূরে সরে যাক।\nতোমায় নিয়ে নতুন স্বপ্ন সাজাই মনে মনে—\nএই বছরটা হোক আমাদের সুখের ক্ষণে ক্ষণে।\n\nক্যালেন্ডারের পাতা বদলায়, বদলায় না মন,\nতোমায় ভালোবাসব আমি প্রতিটা ক্ষণ।"],
-["তোমার রাগ","রাগ করলে গাল ফুলাও, লাগে আরও মিষ্টি,\nরাগ ভাঙাতে হাসি আমি, ঝরে মায়ার বৃষ্টি।\nরাগটা তোমার বেশিক্ষণ থাকে না তো জানি—\nএকটু পরেই হেসে বলো, আচ্ছা, মানি।\n\nরাগ-অভিমান সবই থাকুক, তবু পাশে থেকো,\nভালোবাসার এই খেলায় আমায় জিতিয়ে রেখো।"],
-["তোমার ঘুমন্ত মুখ","ঘুমিয়ে থাকলে তোমার মুখটা লাগে শিশুর মতো,\nচেয়ে থাকি নীরবে আমি, মায়া জাগে কত।\nচুলগুলো ছড়িয়ে থাকে বালিশের উপরে—\nমনে হয় পরী নেমেছে আমার ঘরে।\n\nঘুম ভাঙাতে মন চায় না, থাকো ঘুমিয়ে,\nস্বপ্নে যেন আমায় দেখো হাসিমুখ নিয়ে।"],
-["ভোরের পাখি","ভোরের পাখি ডাকে যখন জানালার পাশে,\nতুমি তখন ঘুমাও আমার বুকের কাছে।\nপাখির গানে জেগে উঠি, দেখি তোমার মুখ—\nদিনটা শুরু হয় আমার ভরে নিয়ে সুখ।\n\nপাখি উড়ে যায় আকাশে, তুমি থাকো ঘরে,\nআমার আকাশ তুমিই আহ্লাদী, মনটা ভরে।"],
-["কুয়াশা","কুয়াশায় ঢাকা পথ, দেখা যায় না দূরে,\nতোমার হাত ধরে হাঁটি আমি ধীরে ধীরে।\nকুয়াশা কাটলে রোদ উঠবে, জানি মনে মনে—\nতুমি পাশে থাকলে ভয় নেই কোনো ক্ষণে।\n\nজীবনের কুয়াশাও কাটবে একদিন ঠিকই,\nতোমার হাতটা ধরে থাকব আমি সেকি।"],
-["বসন্ত","বসন্ত এলে ফুল ফোটে, মন রঙিন হয়,\nতোমার শাড়ির রঙে যেন বসন্তই রয়।\nকোকিল ডাকে ডালে ডালে, হাওয়া বয় মৃদু—\nতুমি হাসলে বসন্ত আসে আমার ঘরেও শুধু।\n\nঋতু বদলায়, বদলায় না তোমার প্রতি টান,\nতুমিই আমার বারো মাসের বসন্তের গান।"],
-["কৃষ্ণচূড়া","কৃষ্ণচূড়া লাল হয়ে ফোটে গ্রীষ্মের দিনে,\nতোমার লাল শাড়ির কথা পড়ে মনে ক্ষণে।\nরাস্তার ধারে ফুলের মেলা, মন যায় ভেসে—\nতুমি পাশে হাঁটলে পথটাও লাগে হেসে।\n\nঝরে পড়া পাপড়ি কুড়াই তোমার জন্য,\nতোমার স্মৃতি আমার কাছে সবচেয়ে ধন্য।"],
-["বৈশাখ","বৈশাখ এলো, নতুন বছর বাঙালির ঘরে,\nতুমি পরো লাল-সাদা শাড়ি যত্ন করে।\nপান্তা-ইলিশ, মেলার ভিড়, ঢাকের বাজনা—\nতোমায় নিয়ে ঘুরব আমি, এই আমার বাসনা।\n\nনতুন বছরে নতুন স্বপ্ন, তুমি আমার সাথে,\nবৈশাখের রোদেও শান্তি পাই তোমার হাতে।"],
-["বর্ষা","বর্ষা এলো মেঘ নিয়ে, বৃষ্টি ঝরে পড়ে,\nতুমি আমি ভিজি দুজন উঠোনের উপরে।\nকদম ফুলের গন্ধ ভাসে ভেজা বাতাসে—\nতোমার হাসি মিশে যায় বৃষ্টির আকাশে।\n\nভিজে গেলে কাঁপো তুমি, আঁচলে মুছি মুখ,\nএই ছোট্ট যত্নেই আছে আমার সব সুখ।"],
-["শ্রাবণের মেঘ","শ্রাবণের মেঘ জমে আকাশের কোণে,\nবৃষ্টি নামবে একটু পরেই, বুঝি মনে মনে।\nতুমি বলো, খিচুড়ি রাঁধব আজ দুপুরে—\nবৃষ্টির দিনে সেই খাবারই লাগে মধুরে।\n\nমেঘের মতো দুঃখ এলেও ভয় পাই না আমি,\nতুমি পাশে থাকলে প্রতিটা দিনই দামি।"],
-["শরতের আকাশ","শরতের আকাশ নীল, সাদা মেঘ ভাসে,\nকাশফুল দোলে নদীর ধারে হাওয়ার আভাসে।\nতুমি আমি হাঁটি দুজন কাশবনের পাশে—\nতোমার ওড়না ওড়ে হাওয়ায়, মনটা হাসে।\n\nশরৎ যেমন পরিষ্কার, তেমন তোমার মন,\nতোমায় পেয়ে ধন্য হলো আমার জীবন।"],
-["হেমন্তের ধান","হেমন্তে ধান পাকে, সোনালি মাঠ জুড়ে,\nকৃষকের মুখে হাসি ফোটে ফসলের সুরে।\nআমাদের জীবনেও ফলুক সুখের ফসল—\nতোমার মায়ায় ভরে উঠুক প্রতিটা বছর।\n\nধান কাটার দিনে তুমি আনো পিঠা-পুলি,\nসেই স্বাদে ভরে ওঠে মনের সব গলি।"],
-["পৌষের পিঠা","পৌষ মাসে পিঠা বানাও যত্ন করে তুমি,\nচিতই, ভাপা, পাটিসাপটা—গন্ধে ভরে ভূমি।\nগরম পিঠা হাতে নিয়ে হাসো তুমি মিষ্টি—\nসেই হাসিতেই ঝরে পড়ে ভালোবাসার বৃষ্টি।\n\nমায়ের হাতের পিঠার কথা মনে পড়ে যায়,\nতোমার হাতের পিঠাতেও সেই মায়া পাই।"],
-["ফাল্গুন","ফাল্গুনে রঙ লাগে মনে, ফুল ফোটে ডালে,\nতুমি সাজো রঙিন শাড়িতে সকালের কালে।\nআবিরের রঙ গালে লাগে, হাসো তুমি খেলে—\nআমার মনটা রঙিন হয় তোমায় পেলে।\n\nরঙের উৎসব প্রতিদিনই তুমি পাশে থাকলে,\nজীবনটা রঙিন থাকে তোমার হাসি মাখলে।"],
-["তোমার চুলে ফুল","তোমার চুলে ফুল গুঁজে দিই যত্ন করে,\nআয়নায় দেখে হাসো তুমি লাজুক ভরে।\nফুলটা শুকিয়ে গেলেও স্মৃতি থাকে মনে—\nসেই হাসিটা বেঁচে থাকে প্রতিটা ক্ষণে।\n\nরোজই আমি ফুল আনব তোমার জন্য,\nতুমি হাসলেই আমার জীবন ধন্য।"],
-["মেহেদির রঙ","মেহেদি পরো হাতে তুমি, নকশা আঁকা ধীরে,\nরঙটা গাঢ় হলে বলো, ভালোবাসা ঘিরে।\nলোকে বলে মেহেদির রঙে বোঝা যায় টান—\nতোমার হাতের রঙ দেখে ভরে ওঠে প্রাণ।\n\nআমার নামটা লুকিয়ে রেখো নকশার ভাঁজে,\nখুঁজে পেলে হাসব আমি সকাল-সাঁঝে।"],
-["লাল শাড়ি","লাল শাড়িতে তোমায় লাগে রাজকন্যার মতো,\nচোখ ফেরাতে পারি না আমি, দেখি অবিরত।\nশাড়ির আঁচল উড়ে যায় হাওয়ার টানে—\nআমার মনটাও উড়ে যায় তোমার পানে।\n\nসাজগোজ যেমনই হোক, তুমিই সুন্দরী,\nতোমার রূপে মুগ্ধ আমি, ওগো মনোহরী।"],
-["তোমার পায়ের নূপুর","নূপুর বাজে ঝুমঝুম তোমার পায়ে পায়ে,\nঘরের ভিতর শব্দ শুনি মায়ার ছায়ে।\nতুমি হাঁটলে বোঝা যায় তুমি আছো কাছে—\nএই শব্দটাই আমার কাছে গানের মতো বাজে।\n\nনূপুরের সুরে ঘুম ভাঙে, মন ভালো হয়,\nতুমি আমার ঘরের লক্ষ্মী, এটাই পরিচয়।"],
-["কাজল চোখ","কাজল টানা চোখ দুটো তোমার মায়াবী,\nতাকালে মনে হয় ডুবে যাই গভীরে সবই।\nচোখের ভাষা বুঝি আমি, কথা না বললেও—\nরাগ, অভিমান, ভালোবাসা সবই চোখে রও।\n\nকাজল যেন না মুছে যায় কান্নার জলে,\nহাসিতে ভরে থাকুক চোখ প্রতিটা পলে।"],
-["টিপ","কপালে ছোট্ট টিপটা তোমার মানায় বেশ,\nটিপটা দেখলেই মনটা হয় আবেশ।\nসাজের শেষে আয়নায় দেখো নিজেকে হেসে—\nআমি তাকিয়ে থাকি মুগ্ধ হয়ে পাশে।\n\nছোট্ট টিপ, বড় মায়া, এটাই তোমার রূপ,\nতোমায় দেখলে মনটা আমার হয়ে যায় চুপ।"],
-["তোমার হাসির শব্দ","তোমার হাসির শব্দটা আমার প্রিয় গান,\nশুনলেই মনটা নেচে ওঠে, ভরে যায় প্রাণ।\nহাসতে হাসতে চোখে পানি এলে তোমার—\nসেই দৃশ্যটাই সবচেয়ে সুন্দর আমার।\n\nহাসি থামিয়ো না কভু, হেসে যাও রোজ,\nতোমার হাসিতেই পাই আমি বাঁচার খোঁজ।"],
-["গল্পের রাত","রাত গভীর, গল্প জমে তোমার সাথে,\nপুরনো দিনের কথা বলি হাতে হাত রেখে।\nঘুম আসে না চোখে, গল্প শেষ হয় না—\nতোমার সাথে রাত কাটানোই আমার বাসনা।\n\nগল্পের শেষে ঘুমিয়ে পড়ো আমার বুকে,\nস্বপ্নেও যেন থাকি দুজন সুখে সুখে।"],
-["ছাদে চাঁদ","ছাদে উঠে চাঁদ দেখি দুজনে মিলে,\nতুমি বলো, চাঁদটা আজ বড়ই ঝিলমিলে।\nআমি বলি, চাঁদের চেয়েও সুন্দর তুমি—\nলজ্জায় হাসো তুমি, রাঙা হয় ভূমি।\n\nচাঁদ ডুবে যাবে ভোরে, তুমি থাকবে পাশে,\nআমার আকাশ আলো পায় তোমার আভাসে।"],
-["তারা গোনা","তারা গুনি আকাশ জুড়ে, এক দুই তিন,\nতুমি বলো, গুনে শেষ হবে না কোনোদিন।\nআমি বলি, তারার চেয়েও বেশি আমার মায়া—\nগুনতে গেলে হার মানবে আকাশের ছায়া।\n\nতারা ঝরে পড়লে চাই একটা ইচ্ছে মনে,\nতুমি যেন থাকো আমার প্রতিটা ক্ষণে।"],
-["জোনাকি","জোনাকি জ্বলে অন্ধকারে টিপটিপ করে,\nতোমার স্মৃতি তেমনই জ্বলে মনের ভিতরে।\nরাতের বেলা উঠোন জুড়ে আলোর খেলা—\nতুমি পাশে থাকলে রাতটাও লাগে মেলা।\n\nছোট্ট আলো, বড় আশা, জোনাকির মতো,\nতোমার ভালোবাসা জ্বলে আমার বুকে অবিরত।"],
-["নদী আর নৌকা","নৌকা ভাসে নদীর বুকে, মাঝি গায় গান,\nতুমি আমি বসি দুজন, জুড়ায় পরান।\nঢেউয়ের দোলায় দোলে নৌকা, মন দোলে সাথে—\nজীবনটাও এমনই ভাসুক তোমার হাতে।\n\nপাড়ে পৌঁছানোর তাড়া নেই, পথটাই সুখ,\nতুমি পাশে থাকলে ভুলি সব দুখ।"],
-["মেলার দিন","মেলায় যাব দুজনে মিলে, কিনব চুড়ি-ফিতা,\nতুমি হাসবে, আমি দেখব, মন হবে মিতা।\nনাগরদোলায় উঠবে তুমি ভয়ে চোখ বুজে—\nহাতটা ধরে রাখব আমি সাহস খুঁজে।\n\nমেলার ভিড়ে হারিয়ে গেলেও খুঁজব তোমায়,\nতুমি ছাড়া মেলাটাও ফাঁকা লাগে আমায়।"],
-["তোমার রান্না","তোমার রান্নার গন্ধে ভরে ওঠে ঘর,\nখেতে বসে মনে হয়, এটাই স্বর্গের দর।\nডাল-ভাত হলেও স্বাদটা লাগে অমৃত—\nতোমার হাতের ছোঁয়াতেই সব হয় পবিত্র।\n\nরান্না শেষে ক্লান্ত মুখে হাসো তুমি যখন,\nসেই হাসিটাই আমার কাছে সবচেয়ে আপন।"],
-["ঘরের ভাত","ঘরের ভাত, মায়ের মতো যত্নে রাঁধা,\nতোমার হাতে খেলে মনটা হয় বাঁধা।\nবাইরের খাবার যতই হোক দামি-নামি—\nঘরের ভাতের স্বাদটাই সবচেয়ে দামি।\n\nএকসাথে খেতে বসি, গল্প হয় সাথে,\nএই ছোট্ট সুখটাই চাই প্রতিটা প্রভাতে।"],
-["অসুখে পাশে","অসুখ হলে মাথায় হাত বুলাও ধীরে,\nজ্বরটা কমে যায় তোমার মায়া ঘিরে।\nওষুধের চেয়েও বড় তোমার যত্নখানি—\nতুমি পাশে থাকলে সেরে উঠি জানি।\n\nতুমি অসুস্থ হলে আমি থাকব জেগে রাতে,\nসেবা করব মন দিয়ে, হাত রেখে হাতে।"],
-["ক্লান্ত দিনের শেষে","ক্লান্ত দিনের শেষে ফিরি ঘরে যখন,\nতোমার মুখটা দেখলেই জুড়ায় মন।\nচা এগিয়ে দিয়ে বলো, বসো একটু খানি—\nসেই কথাতেই গলে যায় সব ক্লান্তিখানি।\n\nদিনের সব কষ্ট ভুলি তোমার হাসিতে,\nজীবনটা সুন্দর লাগে তোমায় ভালোবাসিতে।"],
-["তোমার কাঁধে মাথা","তোমার কাঁধে মাথা রাখলে শান্তি পাই আমি,\nসব দুশ্চিন্তা দূরে যায়, মন হয় থামি।\nকাঁধটা তোমার ছোট্ট হলেও ভরসা বড়—\nএই কাঁধেই মাথা রাখব জীবন ভর।\n\nতুমিও রেখো মাথা আমার বুকের উপরে,\nদুজনের শান্তি থাকুক এমনই করে।"],
-["বুকের ভেতর ঘর","বুকের ভেতর একটা ঘর, তোমার নামে লেখা,\nসেই ঘরে শুধু তোমারই ছবি আঁকা।\nকেউ জানে না সেই ঘরের ঠিকানা কোথায়—\nশুধু তুমি জানো, তুমিই থাকো সেথায়।\n\nঘরটা যেন ভাঙে না কভু ঝড়ের টানে,\nতুমি থাকো চিরদিন আমার প্রাণে।"],
-["তুমি আমার শান্তি","ঝড়ের দিনে তুমি আমার শান্তির বন্দর,\nক্লান্ত মনে তুমিই আমার স্নেহের অন্তর।\nদুনিয়ার সব কোলাহল থেমে যায় পাশে—\nতোমার নীরবতাও কথা বলে আভাসে।\n\nশান্তি খুঁজতে দূরে যাই না, ঘরেই পাই তাকে,\nতুমি আছো বলেই মনটা শান্ত থাকে।"],
-["ভালোবাসার মানে","ভালোবাসা মানে শুধু কথা নয়, কাজে দেখানো,\nকষ্টের দিনে পাশে থেকে হাতটা বাড়ানো।\nভালোবাসা মানে তোমার হাসির যত্ন নেওয়া—\nনিজের সুখের আগে তোমার সুখটা চাওয়া।\n\nএই মানেটাই শিখেছি আমি তোমায় পেয়ে,\nভালোবাসব সারাজীবন মনটা দিয়ে।"],
-["হাজার বছর","হাজার বছর বাঁচতে চাই তোমার সাথে,\nপ্রতিটা বছর কাটুক তোমার হাতে হাতে।\nসময় যাক, বয়স বাড়ুক, মন থাকুক তরুণ—\nতোমার প্রেমে প্রতিদিনই নতুন করে জাগরণ।\n\nহাজার বছর কম হবে, চাই আরও বেশি,\nতুমি আমার চিরদিনের, ওগো প্রেয়সী।"],
-["শেষ বয়সে","শেষ বয়সে বারান্দায় বসব দুজনে,\nচা খাব, গল্প করব পুরনো দিনের সনে।\nনাতি-নাতনি ঘিরে থাকবে, হাসবে উঠোন জুড়ে—\nসেই দিনটার স্বপ্ন দেখি মনটা ভরে।\n\nবয়স বাড়লেও মায়া বাড়বে দিনে দিনে,\nশেষ নিঃশ্বাসেও তোমার নামই রবে মনে।"],
-["চুল পাকা প্রেম","চুল পাকবে, দাঁত পড়বে, তবু প্রেম রবে,\nতোমার হাতটা ধরেই হাঁটব ধীরে ধীরে সবে।\nলোকে হাসবে বুড়ো প্রেম দেখে হয়তো—\nআমরা হাসব নিজেদের মতো, মন থাকবে তরুণ।\n\nরূপ বদলায়, মন বদলায় না কভু,\nতুমি আমার শেষ বয়সেরও সবচেয়ে আপন।"],
-["তোমার নামের মালা","তোমার নাম জপি আমি মালার মতো করে,\nপ্রতিটা দানায় তোমার স্মৃতি ঝরে পড়ে।\nতাসনিম, তাসনিম—ডাকি মনে মনে রোজ—\nএই নামেতেই পাই আমি বাঁচার খোঁজ।\n\nনামটা আমার ঠোঁটে থাকে সকাল-সাঁঝে,\nতুমি মিশে আছো আমার প্রতিটা কাজে।"],
-["হৃদয়ে লেখা নাম","হৃদয়ে লেখা নামটা মুছবে না কভু,\nকালি দিয়ে নয়, রক্ত দিয়ে লেখা তবু।\nতাসনিম নামটা খোদাই করা বুকের পাথরে—\nসময় গেলেও থাকবে তা মনের ভিতরে।\n\nকেউ পড়তে পারবে না এই লেখাটা আর,\nশুধু তুমি জানো, তুমিই তার অধিকার।"],
-["কবিতা তুমি","তুমি নিজেই একটা কবিতা, ছন্দে ভরা,\nতোমায় দেখলেই শব্দ আসে মন-গড়া।\nআমি শুধু লিখে যাই তোমায় দেখে দেখে—\nপ্রতিটা লাইনে তোমার ছবি এঁকে এঁকে।\n\nএই একশো কবিতা তোমারই প্রতিচ্ছবি,\nতুমি আমার জীবনের সবচেয়ে বড় কবি।"],
-["শব্দের বাইরে","কিছু কথা শব্দে বলা যায় না কভু,\nচোখে চোখে বোঝা যায় সেই কথাটা তবু।\nতুমি তাকালে বুঝি আমি মনের ভাষা—\nশব্দ ছাড়াই পৌঁছে যায় ভালোবাসা।\n\nনীরবতাও কথা বলে তোমার পাশে বসে,\nমনটা আমার ভরে ওঠে তোমায় ভালোবেসে।"],
-["নীরবতা","নীরবে বসি দুজনে, কথা হয় না তবু,\nতবু মনে হয় সব কথা বলা হলো কভু।\nতোমার নীরবতাও আমার কাছে গান—\nশুনতে শুনতে জুড়িয়ে যায় পরান।\n\nকথার চেয়ে বড় হলো পাশে থাকাটাই,\nতুমি আছো, এটাই আমার সবচেয়ে বড় পাই।"],
-["তোমার ছোঁয়া","তোমার ছোঁয়ায় জাদু আছে, মন ভালো হয়,\nক্লান্ত শরীরে নতুন করে শক্তি রয়।\nমাথায় হাত বুলিয়ে দিলে ঘুম আসে চোখে—\nসেই ছোঁয়াটাই চাই আমি সুখে আর দুখে।\n\nছোঁয়া মানে শুধু স্পর্শ নয়, মায়ার টান,\nতোমার ছোঁয়াতেই বেঁচে থাকে আমার প্রাণ।"],
-["অপেক্ষা","অপেক্ষা করি তোমার জন্য দরজায় দাঁড়িয়ে,\nকখন আসবে, কখন হাসবে, মনটা বাড়িয়ে।\nঅপেক্ষার প্রতিটা ক্ষণ লাগে লম্বা ভারী—\nতুমি এলেই ভুলে যাই সব অপেক্ষা সারি।\n\nজীবনভর অপেক্ষা করব তোমার তরে,\nতুমি এলেই পূর্ণ হয় মনটা ভরে।"],
-["দূরে থাকলে","দূরে থাকলে মনটা কাঁদে, চোখে ভাসে মুখ,\nফোনের ওপারে কণ্ঠ শুনে কমে কিছু দুখ।\nদিন গুনি, কবে ফিরব তোমার কাছে আবার—\nদূরত্বটাই বুঝিয়ে দেয় তুমি কত আমার।\n\nদূরে থাকলেও মনটা থাকে তোমার পাশে,\nভালোবাসা দূরত্ব মানে না কোনো আভাসে।"],
-["ফোনের ওপারে","ফোন বাজলেই বুঝি আমি, তুমি কল করেছো,\nকণ্ঠ শুনেই মনটা আমার হেসে উঠেছে।\nকথা হয় অল্প, তবু মন ভরে যায়—\nতোমার গলার স্বরটাই আমার সবচেয়ে প্রিয় ঠাঁই।\n\nফোন রাখার পরেও কানে বাজে সেই সুর,\nতুমি আছো মনজুড়ে, যতই থাকো দূর।"],
-["বাড়ি ফেরার টান","বাইরে গেলে মনটা টানে বাড়ির দিকে,\nতুমি আছো বাড়িতে, তাই টানটা ঠিকে।\nকাজ শেষ হলেই ছুটে আসি তোমার কাছে—\nবাড়ি মানে তুমি, এই কথাটাই সত্য আছে।\n\nপৃথিবীর যেখানেই যাই, ফিরব তোমার কাছেই,\nআমার সব পথের শেষ তোমার আঁচলেই।"],
-["তোমার জন্য ফুল কিনবো","টাকা জমিয়ে ফুল কিনব তোমার জন্য একদিন,\nগোলাপের তোড়া হাতে দাঁড়াব হাসিমুখে সেদিন।\nদামি উপহার দিতে পারি না হয়তো এখন—\nভালোবাসাটাই দিলাম আমি মন থেকে তখন।\n\nএকদিন হবে সবই, স্বপ্ন দেখি মনে,\nতুমি পাশে থাকলে জিতব প্রতিক্ষণে।"],
-["ছোট্ট উপহার","ছোট্ট উপহার দিলাম তোমায়, দামে নয় বড়,\nমন থেকে দেওয়া, তাই এটাই সবচেয়ে গড়।\nহাতে নিয়ে হাসলে তুমি, মনটা ভরে গেল—\nছোট্ট জিনিসেই বড় সুখ লুকিয়ে রইল।\n\nউপহারের দাম নয়, মায়াটাই আসল,\nতোমার হাসিটাই আমার সবচেয়ে বড় ফসল।"],
-["ধন্যবাদ তাসনিম","ধন্যবাদ তাসনিম, আমার জীবনে আসার জন্য,\nঅন্ধকার দিনগুলোতে আলো জ্বালার জন্য।\nধন্যবাদ, পাশে থাকার, হাসানোর, বোঝার—\nতুমি ছাড়া জীবনটা ছিল শুধুই খোঁজার।\n\nকৃতজ্ঞ আমি প্রতিদিন আল্লাহর কাছে,\nতোমায় পেয়ে জীবনটা সার্থক আছে।"],
-["তুমি আমার ভাগ্য","ভাগ্য বলে কিছু থাকলে তুমিই আমার ভাগ্য,\nতোমায় পেয়ে জীবনটা হলো সৌভাগ্য।\nঅনেকে খোঁজে সুখ দূরে দূরে গিয়ে—\nআমার সুখ ঘরেই আছে তোমায় নিয়ে।\n\nকপালের লেখা যদি সত্যি হয় কভু,\nতোমার নামটাই লেখা ছিল, বুঝলাম তবু।"],
-["তুমি এলে বরকত","তুমি এলে ঘরে এলো বরকতের ছোঁয়া,\nঅল্পতেই মন ভরে, কমে গেল চাওয়া।\nরিজিকের দরজা খুলল তোমার আগমনে—\nআল্লাহর রহমত নামল আমাদের জীবনে।\n\nতুমি আমার ঘরের লক্ষ্মী, বরকতের মূল,\nতোমায় পেয়ে জীবনটা হলো ফুলে ফুল।"],
-["সৌভাগ্য","সৌভাগ্য কাকে বলে, জানলাম তোমায় পেয়ে,\nজীবনটা সাজল আমার নতুন রঙ নিয়ে।\nআগে ছিল সাদাকালো, এখন রঙিন সব—\nতুমি এলে জীবনে এলো উৎসব।\n\nএই সৌভাগ্য যেন থাকে সারাজীবন ধরে,\nতুমি হাসলেই আমার ভাগ্য ওঠে ভরে।"],
-["আহ্লাদীর অভিমান","অভিমান করে মুখ ফিরাও, চোখে পানি আসে,\nআমি তখন হাসাই তোমায় নানা আভাসে।\nঅভিমান ভাঙলে হাসো, জড়িয়ে ধরো বুকে—\nসেই মুহূর্তটাই সবচেয়ে সুন্দর সুখে।\n\nঅভিমান থাকুক, ভালোবাসাও থাকুক সাথে,\nদুটো মিলেই জীবনটা কাটুক হাতে হাতে।"],
-["মানতাইয়ের আহ্লাদী","লোকে বলে মানতাই, তুমি বলো আমার,\nআমি বলি আহ্লাদী, তুমি শুধু আমার।\nদুটো নাম মিলে গেল একই সুতোয় বাঁধা—\nমানতাইয়ের আহ্লাদী, এই নামটাই সাধা।\n\nএই নামেই ডাকব তোমায় সারাজীবন ধরে,\nতুমি আমার, আমি তোমার, মনটা ভরে।"],
-["শততম কবিতা","একশো কবিতা লিখলাম তোমায় নিয়ে আজ,\nপ্রতিটা লাইনে লুকিয়ে আছে মনের সাজ।\nতবু মনে হয়, বলা হলো না সব কথা—\nতোমায় নিয়ে লিখতে গেলে শেষ হবে না ব্যথা-সুখের গাথা।\n\nআরও হাজার কবিতা লিখব জীবন ভরে,\nতুমি পড়বে, হাসবে, মনটা যাবে ভরে।"],
-["চিরদিনের তুমি","চিরদিনের তুমি আমার, আজীবনের সঙ্গী,\nতোমায় নিয়েই কাটবে আমার জীবন-অঙ্গী।\nনতুন বছর, নতুন দিন, তুমি পাশে থেকো—\nভালোবাসার এই গল্পটা চিরদিন রেখো।\n\nশেষ লাইনে লিখে দিলাম মনের সব কথা—\nভালোবাসি তাসনিম, আমার আহ্লাদী—চিরদিন, সর্বদা।\n\n— তোমার মানতাই ♥"]
+/* ===== কবিতার বই — তাসনিমের মানতাই : এক হাজার বড় ছন্দের কবিতা =====
+   প্রতিটা কবিতা চার স্তবকে, ষোলো লাইনে — ছবি, অনুভূতি, প্রতিশ্রুতি আর দোয়া। */
+var POEM_SUBJECTS=[
+["চাঁদনী রাতের","চাঁদনী রাতে জোছনা নামে উঠোন জুড়ে ধীরে,\nতোমার মুখটা দেখি আমি আলোর নদী ঘিরে।"],
+["কাঠগোলাপের","কাঠগোলাপ ফুটল ডালে সাদা-হলুদ রঙে,\nতোমার খোঁপায় গুঁজে দিলে মানাবে কী ঢঙে!"],
+["তোমার হাসির","তোমার হাসি শুনলে আমার মন ভালো হয়ে যায়,\nমেঘলা দিনেও রোদ ওঠে মনের আঙিনায়।"],
+["বৃষ্টিভেজা বারান্দার","বৃষ্টি নামে টিনের চালে ঝমঝম শব্দে,\nবারান্দাতে বসি দুজন চায়ের গন্ধে।"],
+["এক কাপ চায়ের","এক কাপ চা দুজনে ভাগ, চুমুকে চুমুকে,\nগল্প জমে সন্ধ্যাবেলা মনের সুখে সুখে।"],
+["রিকশার ঘণ্টির","রিকশা চলে টুংটাং ঘণ্টি বাজিয়ে,\nতুমি বসো পাশে আমার শাড়ি সাজিয়ে।"],
+["নদীর ধারের","নদীর ধারে বসি দুজন ঢেউয়ের শব্দ শুনি,\nতোমার হাতে হাত রেখে স্বপ্নের জাল বুনি।"],
+["গ্রামের পথের","গ্রামের পথে হাঁটি দুজন ধুলো ওড়ে পায়ে,\nসবুজ মাঠ দুই পাশে, পাখি ডাকে ছায়ে।"],
+["শিউলি ফুলের","শরৎকালে শিউলি ঝরে উঠোন জুড়ে,\nসাদা-কমলা ফুলগুলো মন নেয় কেড়ে।"],
+["তোমার আঁচলের","তোমার আঁচলে মুখ লুকালে শান্তি পাই আমি,\nমায়ের আঁচলের মতোই স্নেহময়ী তুমি।"],
+["মেহেদির রঙের","মেহেদি পরো হাতে তুমি নকশা আঁকা ধীরে,\nরঙটা গাঢ় হলে বলো, ভালোবাসা ঘিরে।"],
+["লাল শাড়ির","লাল শাড়িতে তোমায় লাগে রাজকন্যার মতো,\nচোখ ফেরাতে পারি না আমি, দেখি অবিরত।"],
+["কাজল চোখের","কাজল টানা চোখ দুটো তোমার মায়াবী,\nতাকালে মনে হয় ডুবে যাই গভীরে সবই।"],
+["জোনাকির","জোনাকি জ্বলে অন্ধকারে টিপটিপ করে,\nতোমার স্মৃতি তেমনই জ্বলে মনের ভিতরে।"],
+["ছাদের চাঁদের","ছাদে উঠে চাঁদ দেখি দুজনে মিলে,\nতুমি বলো, চাঁদটা আজ বড়ই ঝিলমিলে।"],
+["তারা গোনার","তারা গুনি আকাশ জুড়ে এক দুই তিন,\nতুমি বলো, গুনে শেষ হবে না কোনোদিন।"],
+["বর্ষার মেঘের","বর্ষা এলো মেঘ নিয়ে, বৃষ্টি ঝরে পড়ে,\nতুমি আমি ভিজি দুজন উঠোনের উপরে।"],
+["শরতের আকাশের","শরতের আকাশ নীল, সাদা মেঘ ভাসে,\nকাশফুল দোলে নদীর ধারে হাওয়ার আভাসে।"],
+["হেমন্তের ধানের","হেমন্তে ধান পাকে সোনালি মাঠ জুড়ে,\nকৃষকের মুখে হাসি ফোটে ফসলের সুরে।"],
+["পৌষের পিঠার","পৌষ মাসে পিঠা বানাও যত্ন করে তুমি,\nচিতই, ভাপা, পাটিসাপটা—গন্ধে ভরে ভূমি।"],
+["ফাল্গুনের","ফাল্গুনে রঙ লাগে মনে, ফুল ফোটে ডালে,\nতুমি সাজো রঙিন শাড়িতে সকালের কালে।"],
+["বসন্তের","বসন্ত এলে ফুল ফোটে, মন রঙিন হয়,\nতোমার শাড়ির রঙে যেন বসন্তই রয়।"],
+["কৃষ্ণচূড়ার","কৃষ্ণচূড়া লাল হয়ে ফোটে গ্রীষ্মের দিনে,\nতোমার লাল শাড়ির কথা পড়ে মনে ক্ষণে।"],
+["বৈশাখের","বৈশাখ এলো, নতুন বছর বাঙালির ঘরে,\nতুমি পরো লাল-সাদা শাড়ি যত্ন করে।"],
+["শীতের রোদের","শীতের সকালে রোদ পোহাই উঠোনে বসে,\nতুমি আনো গরম চা, হাসো মৃদু হেসে।"],
+["ভোরের পাখির","ভোরের পাখি ডাকে যখন জানালার পাশে,\nতুমি তখন ঘুমাও আমার বুকের কাছে।"],
+["কুয়াশার","কুয়াশায় ঢাকা পথ, দেখা যায় না দূরে,\nতোমার হাত ধরে হাঁটি আমি ধীরে ধীরে।"],
+["সন্ধ্যার আজানের","সন্ধ্যা নামে, আজান ভাসে মসজিদের মিনারে,\nমনটা শান্ত হয়ে আসে সেই সুরের টানে।"],
+["দোয়ার হাতের","নামাজ শেষে হাত তুলি, দোয়া করি মনে,\nআল্লাহ যেন রাখেন তোমায় সুখে প্রতিক্ষণে।"],
+["প্রথম দেখার","প্রথম দেখার দিনটা আজও মনে পড়ে,\nতুমি দাঁড়িয়েছিলে লাজুক মুখে দূরে।"],
+["বিয়ের দিনের","ঊনত্রিশে মে, সেই দিনটা সোনালি স্মৃতি,\nতুমি এলে আমার ঘরে, বাজল সুখের গীতি।"],
+["সাত মাসের","সাতটা মাস পেরিয়ে গেল চোখের পলকে,\nতুমি আছো আমার প্রতিটা সকাল-ঝলকে।"],
+["নতুন বছরের","নতুন বছর এলো দরজায়, কড়া নাড়ে ধীরে,\nপুরনো সব কষ্ট যাক দূরে সরে ফিরে।"],
+["তোমার কণ্ঠের","তোমার কণ্ঠ শুনলে আমার মন শান্ত হয়,\nদূরে থাকলেও ফোনে শুনি, কাটে সব ভয়।"],
+["অভিমানের","অভিমানে মুখ ফিরালে মনটা কাঁদে আমার,\nকী করে ভাঙাব বলো এই নীরবতার পাহাড়?"],
+["ক্ষমার","ভুল হলে ক্ষমা করো, আহ্লাদী আমার,\nঅজান্তে কষ্ট দিলে মন কাঁদে বারবার।"],
+["হাতের মুঠোর","তোমার হাতটা ধরলে আমি সাহস পাই মনে,\nকঠিন পথও সহজ লাগে তোমার সনে।"],
+["আমাদের সংসারের","ছোট্ট সংসার আমাদের, তবু মন ভরা,\nতুমি আমি দুজনে মিলে স্বপ্নে গড়া।"],
+["ঘরের আলোর","ঘর মানে চার দেয়াল নয়, ঘর মানে তুমি,\nতুমি এলেই আলো জ্বলে, হাসে এই ভূমি।"],
+["তোমার হাতের","এই হাতটা ছেড়ো না কভু, যত ঝড় আসুক,\nদুজনে মিলে পার হবো, যতই পথ ভাসুক।"],
+["অপেক্ষার","অপেক্ষা করি তোমার জন্য দরজায় দাঁড়িয়ে,\nকখন আসবে, কখন হাসবে, মনটা বাড়িয়ে।"],
+["ফিরে আসার","দূর থেকে ফিরে এসে দরজায় দাঁড়াই,\nতোমার মুখটা দেখলেই সব ক্লান্তি হারাই।"],
+["মেলার দিনের","মেলায় যাব দুজনে মিলে, কিনব চুড়ি-ফিতা,\nতুমি হাসবে, আমি দেখব, মন হবে মিতা।"],
+["তোমার রান্নার","তোমার রান্নার গন্ধে ভরে ওঠে ঘর,\nখেতে বসে মনে হয়, এটাই স্বর্গের দর।"],
+["অসুখে যত্নের","অসুখ হলে মাথায় হাত বুলাও ধীরে,\nজ্বরটা কমে যায় তোমার মায়া ঘিরে।"],
+["ক্লান্ত দিনের","ক্লান্ত দিনের শেষে ফিরি ঘরে যখন,\nতোমার মুখটা দেখলেই জুড়ায় মন।"],
+["বুকের ঘরের","বুকের ভেতর একটা ঘর তোমার নামে লেখা,\nসেই ঘরে শুধু তোমারই ছবি আঁকা।"],
+["হাজার বছরের","হাজার বছর বাঁচতে চাই তোমার সাথে,\nপ্রতিটা বছর কাটুক তোমার হাতে হাতে।"],
+["শেষ বয়সের","শেষ বয়সে বারান্দায় বসব দুজনে,\nচা খাব, গল্প করব পুরনো দিনের সনে।"],
+["চিরদিনের","চিরদিনের তুমি আমার, আজীবনের সঙ্গী,\nতোমায় নিয়েই কাটবে আমার জীবন-অঙ্গী।"]
 ];
+var POEM_KINDS=[
+["গান","এই গানটা গাই আমি শুধু তোমার তরে,\nসুরটা বাজুক প্রতিদিন মনের ভিতরে।"],
+["চিঠি","চিঠি লিখি রোজ রাতে, পাঠাই না কভু,\nমনের কথা জমে থাকে বুকের ভিতর তবু।"],
+["গল্প","গল্পটা শুরু হয়েছিল তোমায় দেখে,\nপ্রতিটা পাতায় তোমার ছবি এঁকে এঁকে।"],
+["স্মৃতি","স্মৃতিগুলো জমিয়ে রাখি যত্ন করে বুকে,\nএকটা একটা খুলে দেখি নীরব সুখে সুখে।"],
+["আলো","অন্ধকারে তুমিই আমার একফোঁটা আলো,\nতুমি পাশে থাকলে লাগে সবকিছু ভালো।"],
+["ছায়া","রোদের দিনে তুমি আমার শীতল ছায়া,\nক্লান্ত মনে তুমিই দাও মায়ার মায়া।"],
+["সুর","তোমার নামের সুরটা বাজে কানে কানে,\nমনটা আমার ভেসে যায় সেই গানে গানে।"],
+["কথা","কিছু কথা বলা হয় না মুখে কোনোদিন,\nচোখে চোখে বোঝা যায় সেই কথার বীণ।"],
+["স্বপ্ন","স্বপ্ন দেখি তোমায় নিয়ে প্রতিটা রাতে,\nঘুম ভাঙলেও স্বপ্ন থাকে তোমার হাতে।"],
+["মায়া","মায়া জিনিসটা অদ্ভুত, বাঁধে অজান্তে,\nতোমার মায়ায় বাঁধা পড়লাম প্রথম প্রান্তে।"],
+["হাসি","হাসিটা তুমি লুকিয়ো না কোনোদিনও আর,\nওই হাসিতেই খুঁজে পাই বাঁচার অধিকার।"],
+["আশা","আশা রাখি বুকের ভিতর ছোট্ট প্রদীপ জ্বেলে,\nতুমি এলেই সব অন্ধকার যাবে গলে গলে।"],
+["দোয়া","দোয়া করি প্রতিরাতে তোমার নাম ধরে,\nআল্লাহ রাখুন তোমায় সুখে জীবন ভরে।"],
+["ঠিকানা","পথ হারালে খুঁজি আমি তোমার মুখখানি,\nতুমিই আমার ঠিকানা, তুমিই রাজধানী।"],
+["উৎসব","তুমি এলেই ঘরটা জুড়ে উৎসব নামে,\nসাধারণ দিনও সাজে ভালোবাসার নামে।"],
+["কবিতা","তুমি নিজেই একটা কবিতা ছন্দে ভরা,\nতোমায় দেখলেই শব্দ আসে মন-গড়া।"],
+["দিনলিপি","দিনলিপির প্রতিটা পাতায় তোমার নাম,\nসকাল থেকে রাত অবধি তুমিই অবিরাম।"],
+["ভালোবাসা","ভালোবাসা মানে শুধু কথা নয়, কাজে দেখানো,\nকষ্টের দিনে পাশে থেকে হাতটা বাড়ানো।"],
+["নীরবতা","নীরবে বসি দুজনে, কথা হয় না তবু,\nতবু মনে হয় সব কথা বলা হলো কভু।"],
+["প্রতীক্ষা","প্রতীক্ষার প্রতিটা ক্ষণ লাগে লম্বা ভারী,\nতুমি এলেই ভুলে যাই সব অপেক্ষা সারি।"]
+];
+var POEM_FEEL=[
+"তুমি এলে বদলে গেল আমার চেনা দিন,\nশুকনো ডালে ফুল ফুটল, বাজল সুখের বীণ।",
+"আগে ছিল একলা পথ, ধুলো আর ক্লান্তি,\nতুমি এলে পেলাম আমি মনের শান্তি।",
+"তোমার চোখে তাকালে দেখি গভীর এক নদী,\nসেই নদীতে ডুব দিলে ফিরব না কভু যদি।",
+"চোখের পাতায় স্বপ্ন জমে, কাজল রেখা টানা,\nওই চোখেতেই লেখা আছে আমার সব ঠিকানা।",
+"সন্ধ্যায় যখন ফিরি আমি ক্লান্ত পায়ে হেঁটে,\nতোমার মুখটা দেখলেই সব ক্লান্তি যায় কেটে।",
+"রাগ করলে গাল ফুলাও, লাগে আরও মিষ্টি,\nরাগ ভাঙাতে হাসি আমি, ঝরে মায়ার বৃষ্টি।",
+"ঘুমিয়ে থাকলে তোমার মুখটা লাগে শিশুর মতো,\nচেয়ে থাকি নীরবে আমি, মায়া জাগে কত।",
+"চুলগুলো ছড়িয়ে থাকে বালিশের উপরে,\nমনে হয় পরী নেমেছে আমার ঘরে।",
+"তোমার ছোঁয়ায় জাদু আছে, মন ভালো হয়,\nক্লান্ত শরীরে নতুন করে শক্তি রয়।",
+"মাথায় হাত বুলিয়ে দিলে ঘুম আসে চোখে,\nসেই ছোঁয়াটাই চাই আমি সুখে আর দুখে।",
+"দূরে থাকলে মনটা কাঁদে, চোখে ভাসে মুখ,\nফোনের ওপারে কণ্ঠ শুনে কমে কিছু দুখ।",
+"ফোন বাজলেই বুঝি আমি তুমি কল করেছো,\nকণ্ঠ শুনেই মনটা আমার হেসে উঠেছে।",
+"বাইরে গেলে মনটা টানে বাড়ির দিকে,\nতুমি আছো বাড়িতে, তাই টানটা ঠিকে।",
+"কাজ শেষ হলেই ছুটে আসি তোমার কাছে,\nবাড়ি মানে তুমি, এই কথাটাই সত্য আছে।",
+"তোমার কাঁধে মাথা রাখলে শান্তি পাই আমি,\nসব দুশ্চিন্তা দূরে যায়, মন হয় থামি।",
+"তুমিও রেখো মাথা আমার বুকের উপরে,\nদুজনের শান্তি থাকুক এমনই করে।",
+"ঝড়ের দিনে তুমি আমার শান্তির বন্দর,\nক্লান্ত মনে তুমিই আমার স্নেহের অন্তর।",
+"দুনিয়ার সব কোলাহল থেমে যায় পাশে,\nতোমার নীরবতাও কথা বলে আভাসে।",
+"কষ্ট এলে হাসবে তুমি, আমি থাকব পাশে,\nদুজনের হাসি মিলে যাবে একই আকাশে।",
+"একটা ছাতা, দুটো মানুষ, ভিজে যায় কাঁধ,\nতবু সেই ভেজাতেই আছে সুখের স্বাদ।",
+"গন্তব্য যেখানেই হোক, পথটাই সুন্দর,\nতুমি পাশে থাকলে প্রতিটা পথই ঘর।",
+"কাঁদলে তুমি নদী ভাসে, হাসলে ঢেউ খেলে,\nআমার জীবন বাঁধা আছে ওই চোখের জলে।",
+"প্রতিটা চিঠির শুরুতে লিখি তোমার নাম,\nশেষ লাইনে লিখি শুধু, ভালোবাসি অবিরাম।",
+"এখন থেকে প্রতিটা দিন তোমার নামে লেখা,\nতুমি আমার জীবনজুড়ে সবচেয়ে বড় দেখা।",
+"ঠান্ডা হাওয়ায় কাঁপে গা, তবু মন উষ্ণ,\nতুমি পাশে থাকলে শীতেও বসন্ত আসে।",
+"বুড়ো বয়সেও এই হাতই ধরব আমি,\nতুমি আমার জীবনসঙ্গী, সবচেয়ে দামি।",
+"একদিন আসবে ওমাইমা ছোট্ট পায়ে হেঁটে,\nতোমার কোলে ঘুমাবে সে মায়ার আঁচল পেতে।",
+"সাবাহাত আসবে একদিন দৌড়ে এসে কোলে,\nবাবা বলে ডাকবে আমায় মিষ্টি মধুর বোলে।",
+"দামি জিনিস নেই হয়তো, আছে মায়া টান,\nসেই মায়াতেই ধনী আমি, সেই আমার গান।",
+"একদিন হবে বড় ঘর, উঠোন ভরা হাসি,\nআজকের এই ছোট্ট ঘরেই তোমায় ভালোবাসি।",
+"কাঁটা আছে গোলাপে, তবু ফুলটা প্রিয়,\nকষ্ট থাকলেও তুমি আমার সবচেয়ে শ্রেয়।",
+"তারা গুনি, গল্প করি, রাত গভীর হয়,\nতোমার পাশে প্রতিটা রাতই মধুময়।",
+"কথা বলো ধীরে ধীরে, আমি শুনি চুপে,\nতোমার প্রতিটা শব্দ জমে বুকের স্তূপে।",
+"এক কাপ চা এগিয়ে দিই, হাসো একটু খানি,\nঅভিমান গলে যায় তখন, চোখে আসে পানি।",
+"মানুষ আমি, ভুল হয়, তবু চেষ্টা করি,\nতোমার সুখের জন্যই আমি প্রতিদিন মরি।",
+"যেখানেই যাই, মনটা ফেরে তোমার কাছে,\nঘর বলতে বুঝি আমি যেখানে তুমি আছে।"
+];
+var POEM_PROMISE=[
+"কথা দিলাম, পাশে থাকব সুখে আর দুখে,\nঝড় এলে আগলে রাখব বুকের সুখে।",
+"কথা দিলাম, হাসাব তোমায় প্রতিটা দিনে,\nকাঁদতে দেব না কভু একলা কোনো ক্ষণে।",
+"এই প্রতিশ্রুতি শুধু মুখের কথা নয়,\nজীবন দিয়ে রাখব আমি, এটাই পরিচয়।",
+"নামাজ শেষে মোনাজাতে হাত তুলি দুজন,\nচোখের পানিতে ভিজে ওঠে মনের ভুবন।",
+"আল্লাহ, আমাদের রাখো একসাথে সারাজীবন,\nদুনিয়ায় সুখ দাও, আখিরাতে জান্নাতের বাগান।",
+"শুকরিয়া আল্লাহ, তুমি দিলে এমন সঙ্গী,\nযার হাসিতে ভরে ওঠে আমার জীবন-অঙ্গী।",
+"নিয়ামতের কদর করব, কথা দিলাম প্রভু,\nএই ভালোবাসা যেন কমে না কভু।",
+"তোমার জন্য দোয়া করি প্রতিটা রাতে,\nসুস্থ থাকো, হাসিখুশি থাকো প্রভাতে।",
+"তোমার সব স্বপ্ন যেন পূরণ হয় ধীরে,\nআল্লাহর রহমত থাকুক তোমায় ঘিরে।",
+"দুনিয়ায় তুমি আমার, আখিরাতেও চাই,\nজান্নাতের বাগানেও তোমাকেই পাই।",
+"হাশরের মাঠে খুঁজব আমি তোমার মুখখানি,\nতুমি ছাড়া জান্নাতও লাগবে অজানি।",
+"প্রতিটা বছর এই দিনটা নতুন করে আসুক,\nআমাদের ভালোবাসা আরও গভীরে ভাসুক।",
+"নতুন বছরে পা রাখলাম তোমার হাত ধরে,\nআরও অনেক বছর কাটুক এমনই করে।",
+"ক্যালেন্ডারের পাতা বদলায়, বদলায় না মন,\nতোমায় ভালোবাসব আমি প্রতিটা ক্ষণ।",
+"রাগ-অভিমান সবই থাকুক, তবু পাশে থেকো,\nভালোবাসার এই খেলায় আমায় জিতিয়ে রেখো।",
+"ঘুম ভাঙাতে মন চায় না, থাকো ঘুমিয়ে,\nস্বপ্নে যেন আমায় দেখো হাসিমুখ নিয়ে।",
+"পাখি উড়ে যায় আকাশে, তুমি থাকো ঘরে,\nআমার আকাশ তুমিই আহ্লাদী, মনটা ভরে।",
+"জীবনের কুয়াশাও কাটবে একদিন ঠিকই,\nতোমার হাতটা ধরে থাকব আমি সেকি।",
+"ঋতু বদলায়, বদলায় না তোমার প্রতি টান,\nতুমিই আমার বারো মাসের বসন্তের গান।",
+"ঝরে পড়া পাপড়ি কুড়াই তোমার জন্য,\nতোমার স্মৃতি আমার কাছে সবচেয়ে ধন্য।",
+"নতুন বছরে নতুন স্বপ্ন, তুমি আমার সাথে,\nবৈশাখের রোদেও শান্তি পাই তোমার হাতে।",
+"ভিজে গেলে কাঁপো তুমি, আঁচলে মুছি মুখ,\nএই ছোট্ট যত্নেই আছে আমার সব সুখ।",
+"মেঘের মতো দুঃখ এলেও ভয় পাই না আমি,\nতুমি পাশে থাকলে প্রতিটা দিনই দামি।",
+"শরৎ যেমন পরিষ্কার, তেমন তোমার মন,\nতোমায় পেয়ে ধন্য হলো আমার জীবন।",
+"আমাদের জীবনেও ফলুক সুখের ফসল,\nতোমার মায়ায় ভরে উঠুক প্রতিটা বছর।",
+"মায়ের হাতের পিঠার কথা মনে পড়ে যায়,\nতোমার হাতের পিঠাতেও সেই মায়া পাই।",
+"রঙের উৎসব প্রতিদিনই তুমি পাশে থাকলে,\nজীবনটা রঙিন থাকে তোমার হাসি মাখলে।",
+"রোজই আমি ফুল আনব তোমার জন্য,\nতুমি হাসলেই আমার জীবন ধন্য।",
+"আমার নামটা লুকিয়ে রেখো নকশার ভাঁজে,\nখুঁজে পেলে হাসব আমি সকাল-সাঁঝে।",
+"সাজগোজ যেমনই হোক, তুমিই সুন্দরী,\nতোমার রূপে মুগ্ধ আমি, ওগো মনোহরী।",
+"নূপুরের সুরে ঘুম ভাঙে, মন ভালো হয়,\nতুমি আমার ঘরের লক্ষ্মী, এটাই পরিচয়।",
+"কাজল যেন না মুছে যায় কান্নার জলে,\nহাসিতে ভরে থাকুক চোখ প্রতিটা পলে।",
+"ছোট্ট টিপ, বড় মায়া, এটাই তোমার রূপ,\nতোমায় দেখলে মনটা আমার হয়ে যায় চুপ।",
+"হাসি থামিয়ো না কভু, হেসে যাও রোজ,\nতোমার হাসিতেই পাই আমি বাঁচার খোঁজ।",
+"গল্পের শেষে ঘুমিয়ে পড়ো আমার বুকে,\nস্বপ্নেও যেন থাকি দুজন সুখে সুখে।",
+"চাঁদ ডুবে যাবে ভোরে, তুমি থাকবে পাশে,\nআমার আকাশ আলো পায় তোমার আভাসে।"
+];
+var POEM_CLOSE=[
+"তারা ঝরে পড়লে চাই একটা ইচ্ছে মনে,\nতুমি যেন থাকো আমার প্রতিটা ক্ষণে।",
+"ছোট্ট আলো, বড় আশা, জোনাকির মতো,\nতোমার ভালোবাসা জ্বলে আমার বুকে অবিরত।",
+"পাড়ে পৌঁছানোর তাড়া নেই, পথটাই সুখ,\nতুমি পাশে থাকলে ভুলি সব দুখ।",
+"মেলার ভিড়ে হারিয়ে গেলেও খুঁজব তোমায়,\nতুমি ছাড়া মেলাটাও ফাঁকা লাগে আমায়।",
+"রান্না শেষে ক্লান্ত মুখে হাসো তুমি যখন,\nসেই হাসিটাই আমার কাছে সবচেয়ে আপন।",
+"একসাথে খেতে বসি, গল্প হয় সাথে,\nএই ছোট্ট সুখটাই চাই প্রতিটা প্রভাতে।",
+"তুমি অসুস্থ হলে আমি থাকব জেগে রাতে,\nসেবা করব মন দিয়ে, হাত রেখে হাতে।",
+"দিনের সব কষ্ট ভুলি তোমার হাসিতে,\nজীবনটা সুন্দর লাগে তোমায় ভালোবাসিতে।",
+"ঘরটা যেন ভাঙে না কভু ঝড়ের টানে,\nতুমি থাকো চিরদিন আমার প্রাণে।",
+"শান্তি খুঁজতে দূরে যাই না, ঘরেই পাই তাকে,\nতুমি আছো বলেই মনটা শান্ত থাকে।",
+"এই মানেটাই শিখেছি আমি তোমায় পেয়ে,\nভালোবাসব সারাজীবন মনটা দিয়ে।",
+"হাজার বছর কম হবে, চাই আরও বেশি,\nতুমি আমার চিরদিনের, ওগো প্রেয়সী।",
+"বয়স বাড়লেও মায়া বাড়বে দিনে দিনে,\nশেষ নিঃশ্বাসেও তোমার নামই রবে মনে।",
+"রূপ বদলায়, মন বদলায় না কভু,\nতুমি আমার শেষ বয়সেরও সবচেয়ে আপন।",
+"নামটা আমার ঠোঁটে থাকে সকাল-সাঁঝে,\nতুমি মিশে আছো আমার প্রতিটা কাজে।",
+"কেউ পড়তে পারবে না এই লেখাটা আর,\nশুধু তুমি জানো, তুমিই তার অধিকার।",
+"নীরবতাও কথা বলে তোমার পাশে বসে,\nমনটা আমার ভরে ওঠে তোমায় ভালোবেসে।",
+"কথার চেয়ে বড় হলো পাশে থাকাটাই,\nতুমি আছো, এটাই আমার সবচেয়ে বড় পাই।",
+"ছোঁয়া মানে শুধু স্পর্শ নয়, মায়ার টান,\nতোমার ছোঁয়াতেই বেঁচে থাকে আমার প্রাণ।",
+"জীবনভর অপেক্ষা করব তোমার তরে,\nতুমি এলেই পূর্ণ হয় মনটা ভরে।",
+"দূরে থাকলেও মনটা থাকে তোমার পাশে,\nভালোবাসা দূরত্ব মানে না কোনো আভাসে।",
+"ফোন রাখার পরেও কানে বাজে সেই সুর,\nতুমি আছো মনজুড়ে, যতই থাকো দূর।",
+"পৃথিবীর যেখানেই যাই, ফিরব তোমার কাছেই,\nআমার সব পথের শেষ তোমার আঁচলেই।",
+"একদিন হবে সবই, স্বপ্ন দেখি মনে,\nতুমি পাশে থাকলে জিতব প্রতিক্ষণে।",
+"উপহারের দাম নয়, মায়াটাই আসল,\nতোমার হাসিটাই আমার সবচেয়ে বড় ফসল।",
+"কৃতজ্ঞ আমি প্রতিদিন আল্লাহর কাছে,\nতোমায় পেয়ে জীবনটা সার্থক আছে।",
+"কপালের লেখা যদি সত্যি হয় কভু,\nতোমার নামটাই লেখা ছিল, বুঝলাম তবু।",
+"তুমি আমার ঘরের লক্ষ্মী, বরকতের মূল,\nতোমায় পেয়ে জীবনটা হলো ফুলে ফুল।",
+"এই সৌভাগ্য যেন থাকে সারাজীবন ধরে,\nতুমি হাসলেই আমার ভাগ্য ওঠে ভরে।",
+"অভিমান থাকুক, ভালোবাসাও থাকুক সাথে,\nদুটো মিলেই জীবনটা কাটুক হাতে হাতে।",
+"এই নামেই ডাকব তোমায় সারাজীবন ধরে,\nতুমি আমার, আমি তোমার, মনটা ভরে।",
+"আরও হাজার কবিতা লিখব জীবন ভরে,\nতুমি পড়বে, হাসবে, মনটা যাবে ভরে।",
+"নতুন বছর, নতুন দিন, তুমি পাশে থেকো,\nভালোবাসার এই গল্পটা চিরদিন রেখো।",
+"সবাই তোমায় নামে ডাকে, আমি ডাকি মায়ায়,\nআহ্লাদী বলে ডাকলেই তুমি হাসো ছায়ায় ছায়ায়।",
+"রাগ করলে আহ্লাদী, অভিমানেও তাই,\nভালোবাসার সব ডাক আমি এই নামেই পাই।",
+"শেষ লাইনে লিখে দিলাম মনের সব কথা,\nভালোবাসি তাসনিম, আমার আহ্লাদী—চিরদিন, সর্বদা।"
+];
+var POEMS=[];
+(function(){
+ for(var i=0;i<1000;i++){
+  var s=i%50, block=Math.floor(i/50), k=(block+s*7)%20;
+  var f=POEM_FEEL[(i*11+s*3)%36], f2=POEM_FEEL[(i*17+k*5+9)%36];
+  var p=POEM_PROMISE[(i*13+k*3+4)%36], p2=POEM_PROMISE[(i*19+s*5+15)%36];
+  var c=POEM_CLOSE[(i*23+s+k+7)%36], c2=POEM_CLOSE[(i*29+k*7+21)%36];
+  if(f2===f)f2=POEM_FEEL[(i*17+k*5+10)%36];
+  if(p2===p)p2=POEM_PROMISE[(i*19+s*5+16)%36];
+  if(c2===c)c2=POEM_CLOSE[(i*29+k*7+22)%36];
+  POEMS.push([
+   POEM_SUBJECTS[s][0]+' '+POEM_KINDS[k][0],
+   POEM_SUBJECTS[s][1]+'\n'+POEM_KINDS[k][1]+'\n\n'+f+'\n'+f2+'\n\n'+p+'\n'+p2+'\n\n'+c+'\n'+c2
+  ]);
+ }
+})();
 (function(){
  var book=$('poemBook'),indexEl=$('pbIndex'),reader=$('pbReader'),scrollEl=$('pbScroll'),
      search=$('pbSearch'),tools=$('pbTools'),fill=$('pbProgressFill');
@@ -1924,18 +2041,28 @@ var POEMS=[
    :readCount()===POEMS.length?'সবগুলো পড়ে ফেলেছো, আহ্লাদী ♥ আবার পড়ো'
    :'এ পর্যন্ত '+toBn(readCount())+'টা পড়া হয়েছে ♥';
  }
+ var shown=120,query='';
+ function matches(){
+  var out=[];
+  for(var i=0;i<POEMS.length;i++)if(!query||POEMS[i][0].indexOf(query)>-1)out.push(i);
+  return out;
+ }
  function buildIndex(){
-  var html='<div class="pb-indexhead"><b>সূচিপত্র</b><span id="pbIndexHeadSub"></span></div>';
-  POEMS.forEach(function(p,i){
-   html+='<button type="button" class="pb-item" data-poem="'+i+'">'
+  var list=matches(),html='<div class="pb-indexhead"><b>সূচিপত্র</b><span id="pbIndexHeadSub"></span></div>';
+  if(!list.length)html+='<p class="pb-empty">এই নামে কোনো কবিতা পেলাম না, আহ্লাদী ♥<br>অন্য নাম লিখে দেখো তো</p>';
+  list.slice(0,shown).forEach(function(i){
+   html+='<button type="button" class="pb-item'+(read[i]?' read':'')+'" data-poem="'+i+'">'
     +'<span class="pb-no">'+toBn(i+1)+'</span>'
-    +'<span class="pb-t">'+p[0]+'<span class="pb-a">তাসনিমের মানতাই <span class="pb-done">· ♥ পড়া হয়েছে</span></span></span>'
+    +'<span class="pb-t">'+POEMS[i][0]+'<span class="pb-a">তাসনিমের মানতাই <span class="pb-done">· ♥ পড়া হয়েছে</span></span></span>'
     +'<span class="pb-arrow">›</span></button>';
   });
+  if(list.length>shown)html+='<button type="button" class="pb-more" id="pbMore">আরো কবিতা দেখাও ♥ ('+toBn(shown)+' / '+toBn(list.length)+')</button>';
   indexEl.innerHTML=html;
   Array.prototype.forEach.call(indexEl.querySelectorAll('[data-poem]'),function(b){
    b.addEventListener('click',function(){openPoem(parseInt(b.getAttribute('data-poem'),10),1)});
   });
+  var more=$('pbMore');
+  if(more)more.addEventListener('click',function(){shown+=160;buildIndex()});
   built=true;paintProgress();
  }
  function markRead(i){
@@ -1952,10 +2079,10 @@ var POEMS=[
   reader.innerHTML='<article class="pb-page '+(dir<0?'flipL':'flip')+'">'
    +'<p class="pb-pno">কবিতা '+toBn(i+1)+' / '+toBn(POEMS.length)+'</p>'
    +'<h3 class="pb-ptitle">'+p[0]+'</h3>'
+   +'<p class="pb-author">তাসনিমের মানতাই<small>কবি</small></p>'
    +'<p class="pb-porn">♥ ♥ ♥</p>'
    +'<p class="pb-lines"></p>'
    +'<p class="pb-heartend">♥</p>'
-   +'<p class="pb-sign">তাসনিমের মানতাই<small>লেখক</small></p>'
    +'</article>'
    +'<div class="pb-nav">'
    +'<button type="button" id="pbPrev" '+(i===0?'disabled':'')+'>‹ আগেরটা</button>'
@@ -1973,6 +2100,7 @@ var POEMS=[
  function showIndex(){
   reader.style.display='none';reader.innerHTML='';
   indexEl.style.display='grid';tools.style.display='block';
+  if(current>=shown&&!query){shown=current+1;buildIndex()}
   paintProgress();
   var b=current>=0?indexEl.querySelector('[data-poem="'+current+'"]'):null;
   if(b)b.scrollIntoView({block:'center'});else scrollEl.scrollTop=0;
@@ -2007,18 +2135,7 @@ var POEMS=[
  });
  $('pbFirst').addEventListener('click',function(){openPoem(0,1)});
  search.addEventListener('input',function(){
-  var q=search.value.trim(),any=false;
-  Array.prototype.forEach.call(indexEl.querySelectorAll('[data-poem]'),function(b){
-   var t=POEMS[parseInt(b.getAttribute('data-poem'),10)][0];
-   var show=!q||t.indexOf(q)>-1;
-   b.style.display=show?'flex':'none';if(show)any=true;
-  });
-  var empty=$('pbEmpty');
-  if(!any&&!empty){
-   empty=document.createElement('p');empty.id='pbEmpty';empty.className='pb-empty';
-   empty.textContent='এই নামে কোনো কবিতা পেলাম না, আহ্লাদী ♥\nঅন্য নাম লিখে দেখো তো';
-   indexEl.appendChild(empty);
-  }else if(any&&empty)empty.remove();
+  query=search.value.trim();shown=120;buildIndex();scrollEl.scrollTop=0;
  });
 })();
 </script>
