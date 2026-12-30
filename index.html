@@ -1152,7 +1152,7 @@ h1,h2{font-family:"Li Ador Noirrit","Galada",serif;font-weight:400;line-height:1
 </div>
 </div>
 
-<audio id="song" src="assets/a45.mp3" preload="auto"></audio>
+<audio id="song" src="assets/a45.mp3" preload="auto" autoplay></audio>
 <button id="songBtn" type="button" aria-label="গান থামাও" aria-pressed="true">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
@@ -1262,7 +1262,7 @@ function tryKids(){
 }
 $('kidsBtn').addEventListener('click',tryKids);
 ['girlName','boyName'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')tryKids()})});
-var song=$('song'),songBtn=$('songBtn'),songStarted=false;
+var song=$('song'),songBtn=$('songBtn'),songStarted=false,userPausedSong=false,songFade=null;
 var SONG_START=4;
 function seekSongStart(){try{if(song.currentTime<SONG_START)song.currentTime=SONG_START}catch(e){}}
 function songUI(){
@@ -1275,28 +1275,48 @@ function songUI(){
 }
 function startSong(){
  songBtn.classList.add('show');
- if(songStarted){songUI();return}
+ if(songStarted||userPausedSong){songUI();return}
  songStarted=true;
  seekSongStart();
  song.volume=.55;
  var p=song.play();
- if(p&&p.catch)p.catch(function(){songStarted=false;song.volume=.85;songUI()});
- var v=.55,fade=setInterval(function(){
+ if(p&&p.catch)p.catch(function(){
+  songStarted=false;
+  if(songFade){clearInterval(songFade);songFade=null}
+  song.volume=.85;songUI();
+ });
+ if(songFade)clearInterval(songFade);
+ var v=.55;
+ songFade=setInterval(function(){
   v+=.075;
-  if(v>=.85){v=.85;clearInterval(fade)}
+  if(v>=.85){v=.85;clearInterval(songFade);songFade=null}
   song.volume=v;
  },90);
  songUI();
 }
 songBtn.addEventListener('click',function(){
  if(song.paused){
+  userPausedSong=false;
   songStarted=true;
   seekSongStart();
   var p=song.play();
-  if(p&&p.catch)p.catch(function(){songUI()});
- }else song.pause();
+  if(p&&p.catch)p.catch(function(){songStarted=false;songUI()});
+ }else{userPausedSong=true;song.pause()}
  songUI();
 });
+/* গান অ্যাপে ঢোকার মুহূর্ত থেকেই শুরু হবে (voice থেকে, ৪ সেকেন্ড থেকে)।
+   কোনো ব্রাউজার শব্দসহ autoplay আটকালে প্রথম ছোঁয়া/টাইপেই সঙ্গে সঙ্গে শুরু হবে। */
+song.addEventListener('loadedmetadata',function(){seekSongStart();startSong()});
+startSong();
+function songFirstTouch(e){
+ if(songStarted||userPausedSong)return;
+ var t=e.target;
+ if(t&&t.closest&&t.closest('#songBtn,.vplay,.vidplay,.playall'))return;
+ startSong();
+}
+document.addEventListener('pointerdown',songFirstTouch,true);
+document.addEventListener('touchstart',songFirstTouch,true);
+document.addEventListener('keydown',songFirstTouch,true);
 song.addEventListener('play',songUI);
 song.addEventListener('pause',songUI);
 song.addEventListener('ended',function(){
