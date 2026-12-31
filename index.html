@@ -305,7 +305,9 @@ h1,h2{text-shadow:0 1px 0 rgba(255,253,246,.7),0 10px 26px rgba(94,18,36,.14)}
 .loadheart{width:98px;height:98px;line-height:94px;border:1px solid rgba(232,201,138,.65);border-radius:50%;background:radial-gradient(circle at 50% 38%,rgba(156,43,68,.55),rgba(61,11,24,.25) 72%);box-shadow:0 0 44px rgba(201,79,109,.4),inset 0 0 0 6px rgba(232,201,138,.1);margin-bottom:20px}
 .loadbar{border:1px solid rgba(232,201,138,.35)}
 .lockcard{background:linear-gradient(170deg,rgba(255,253,246,.96),rgba(248,238,219,.94));border:1px solid #d9bc85;border-radius:22px;box-shadow:0 30px 56px rgba(70,30,20,.3),inset 0 0 0 5px rgba(255,253,246,.65),inset 0 0 0 6px rgba(176,138,79,.35)}
-.lockicon{border:2px solid rgba(232,201,138,.9)}
+.lockicon{border:2px solid rgba(232,201,138,.9);width:96px;height:96px;overflow:hidden;padding:0;background:#5e1224}
+.lockicon img,.loadheart img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.loadheart{width:118px;height:118px;overflow:hidden;padding:0}
 .datefield input,.datefield select{box-shadow:inset 0 2px 6px rgba(90,50,30,.1)}
 .env{filter:drop-shadow(0 26px 34px rgba(70,30,20,.42)) drop-shadow(0 0 22px rgba(201,155,99,.25))}
 .polaroid{border-radius:6px;box-shadow:0 34px 60px rgba(0,0,0,.62),0 0 0 1px rgba(232,201,138,.4)}
@@ -636,13 +638,27 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 .is-warn b{color:var(--rose)}
 .is-done{margin-top:20px;width:100%}
 @media(prefers-reduced-motion:reduce){.is-card{animation:none}}
+/* ===== আমাদের দিন গণনা ===== */
+.countSec{background:radial-gradient(ellipse at 50% 0%,#5e2434,#241016 58%,#150910);color:#f3e4d3;overflow:hidden;border-top:1px solid rgba(201,155,99,.55);border-bottom:1px solid rgba(201,155,99,.55)}
+.countSec h2{background:linear-gradient(100deg,#f3d9c8,#e8c98a 52%,#f3d9c8);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(36px,9.5vw,48px)}
+.count-from{margin-top:10px;color:#d8bda6;font-family:"Tiro Bangla",serif;font-size:17px;line-height:1.8}
+.count-from b{color:#e8c98a;font-weight:400}
+.countgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px auto 0;max-width:470px}
+.countbox{background:linear-gradient(170deg,rgba(255,253,246,.97),rgba(248,238,219,.94));border:1px solid #d9bc85;border-radius:16px;padding:18px 4px 14px;box-shadow:0 20px 40px rgba(0,0,0,.45),inset 0 0 0 4px rgba(255,253,246,.6),inset 0 0 0 5px rgba(176,138,79,.3)}
+.countbox .cnum{display:block;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:800;font-size:clamp(26px,7.5vw,38px);line-height:1.15;color:var(--wine);font-variant-numeric:tabular-nums}
+.countbox .clab{display:block;margin-top:2px;font-family:"Galada",serif;font-size:16px;color:#8a6420}
+.countbox.tick .cnum{animation:ctick .45s ease}
+@keyframes ctick{0%{transform:translateY(-3px);color:#c94f6d}100%{transform:none}}
+.count-next{margin:22px auto 0;max-width:440px;background:rgba(255,253,246,.08);border:1px solid rgba(232,201,138,.55);border-radius:999px;padding:11px 20px;font-family:"Galada",serif;font-size:18.5px;line-height:1.6;color:#f3d9c8}
+.count-next b{color:#e8c98a;font-weight:400}
+@media(prefers-reduced-motion:reduce){.countbox.tick .cnum{animation:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <section id="loader">
   <div class="inner">
-    <span class="loadheart">♥</span>
+    <span class="loadheart"><img src="assets/a17.jpg" alt="মানতাই আর আহ্লাদীর Ghibli style ছবি"></span>
     <p class="kicker" style="color:#c9a68d">মানতাইয়ের পক্ষ থেকে</p>
     <h1>তাসনিমের জন্য</h1>
     <div class="loadbar"><i id="loadFill"></i></div>
@@ -652,12 +668,12 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section id="lockSec">
-  <img class="bgimg" src="assets/a17.webp" alt="">
+  <img class="bgimg" src="assets/a18.webp" alt="">
   <div class="inner">
     <p class="kicker">ঢোকার আগে একটা প্রশ্ন</p>
     <h2>আমাদের বিয়ের তারিখটা<br>বলো তো?</h2>
     <div class="lockcard" id="lockCard">
-      <div class="lockicon">♥</div>
+      <div class="lockicon"><img src="assets/a19.jpg" alt="মানতাই আর আহ্লাদীর Ghibli style ছবি"></div>
       <div class="daterow">
         <div class="datefield"><label for="wedDay">দিন</label><input id="wedDay" autocomplete="off" placeholder="দিন"></div>
         <div class="datefield wide"><label for="wedMonth">মাস</label><input id="wedMonth" autocomplete="off" placeholder="মাস"></div>
@@ -671,12 +687,12 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section id="kidsSec">
-  <img class="bgimg" src="assets/a18.webp" alt="">
+  <img class="bgimg" src="assets/a20.webp" alt="">
   <div class="inner">
     <p class="kicker">ঠিক বলেছো, আমার বউ ♥</p>
     <h2>এবার আমাদের বাচ্চাদের<br>নাম বলো তো?</h2>
     <div class="lockcard" id="kidsCard">
-      <div class="lockicon">♥</div>
+      <div class="lockicon"><img src="assets/a21.jpg" alt="মানতাই আর আহ্লাদীর Ghibli style ছবি"></div>
       <div class="namefield"><label for="girlName">প্রথমে মেয়ের নাম</label><input id="girlName" autocomplete="off" placeholder="মেয়ের নাম লিখো"></div>
       <div class="namefield"><label for="boyName">তারপর ছেলের নাম</label><input id="boyName" autocomplete="off" placeholder="ছেলের নাম লিখো"></div>
       <button class="btn" id="kidsBtn">নাম দুটো লিখেছি, খুলে দাও ♥</button>
@@ -687,7 +703,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section id="gate">
-  <img class="bgimg" src="assets/a19.webp" alt="">
+  <img class="bgimg" src="assets/a22.webp" alt="">
   <div class="inner">
     <p class="kicker">নতুন বছরের নিমন্ত্রণ এসেছে</p>
     <h1>তাসনিমের জন্য</h1>
@@ -726,7 +742,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 
 <div id="main">
 <section class="hero">
-  <img class="bgimg" src="assets/a20.webp" alt="">
+  <img class="bgimg" src="assets/a23.webp" alt="">
   <div class="inner">
     <p class="kicker">মানতাইয়ের পক্ষ থেকে</p>
     <h2>Happy New Year</h2>
@@ -742,27 +758,44 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
   </div>
 </section>
 
+<section class="countSec" id="countSec">
+  <div class="vstars" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="kicker" style="color:#c9a68d">প্রতিটা সেকেন্ড তোমার সঙ্গে</p>
+    <h2>আমাদের দিন গণনা</h2>
+    <div class="divider">♥</div>
+    <p class="count-from">আমাদের বিয়ের দিন, <b>২৯ মে ২০২৬</b> থেকে<br>এই মুহূর্ত পর্যন্ত আমরা একসাথে আছি —</p>
+    <div class="countgrid" role="timer" aria-label="বিয়ের পর থেকে কেটে যাওয়া সময়">
+      <div class="countbox"><span class="cnum" id="cntDays">০</span><span class="clab">দিন</span></div>
+      <div class="countbox"><span class="cnum" id="cntHours">০০</span><span class="clab">ঘণ্টা</span></div>
+      <div class="countbox"><span class="cnum" id="cntMins">০০</span><span class="clab">মিনিট</span></div>
+      <div class="countbox" id="cntSecBox"><span class="cnum" id="cntSecs">০০</span><span class="clab">সেকেন্ড</span></div>
+    </div>
+    <p class="count-next" id="cntNext"></p>
+  </div>
+</section>
+
 <section>
-  <img class="bgimg" src="assets/a21.webp" alt="" style="opacity:.35">
+  <img class="bgimg" src="assets/a24.webp" alt="" style="opacity:.35">
   <div class="inner">
     <p class="kicker">আমাদের গল্পের পাতা</p>
     <h2 style="font-size:32px;margin-top:6px">স্মৃতির ছবি</h2>
     <p style="margin-top:8px;color:#7a5f4e">প্রতিটা ছবির নিচে সেই দিনের গল্প আর তারিখ লিখে রাখলাম<br>ছবিতে ট্যাপ করলে বড় করে দেখা যাবে ♥</p>
     <div class="memories">
-      <figure class="mem-card"><img src="assets/a22.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a23.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a24.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a25.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a26.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a27.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a28.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a29.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a30.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a31.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a32.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a33.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a34.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a35.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a25.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a26.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a27.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a28.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a29.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a30.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a31.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a32.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a33.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a34.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a35.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a36.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a37.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a38.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -860,7 +893,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:২৯</span>
           </div>
-          <audio preload="metadata" src="assets/a36.mp4"></audio>
+          <audio preload="metadata" src="assets/a39.mp4"></audio>
         </div>
       </article>
 
@@ -924,7 +957,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ০:৩৫</span>
           </div>
-          <audio preload="metadata" src="assets/a37.mp3"></audio>
+          <audio preload="metadata" src="assets/a40.mp3"></audio>
         </div>
       </article>
 
@@ -981,7 +1014,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:৪৫</span>
           </div>
-          <audio preload="metadata" src="assets/a38.mp4"></audio>
+          <audio preload="metadata" src="assets/a41.mp4"></audio>
         </div>
       </article>
       <article class="vcard" data-voice>
@@ -1069,7 +1102,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ৩:০৮</span>
           </div>
-          <audio preload="metadata" src="assets/a39.mp4"></audio>
+          <audio preload="metadata" src="assets/a42.mp4"></audio>
         </div>
       </article>
 
@@ -1142,7 +1175,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:২২</span>
           </div>
-          <audio preload="metadata" src="assets/a40.mp4"></audio>
+          <audio preload="metadata" src="assets/a43.mp4"></audio>
         </div>
       </article>
 
@@ -1223,7 +1256,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০৫</span>
           </div>
-          <audio preload="metadata" src="assets/a41.mp4"></audio>
+          <audio preload="metadata" src="assets/a44.mp4"></audio>
         </div>
       </article>
 
@@ -1306,7 +1339,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০১</span>
           </div>
-          <audio preload="metadata" src="assets/a42.mp4"></audio>
+          <audio preload="metadata" src="assets/a45.mp4"></audio>
         </div>
       </article>
     </div>
@@ -1316,7 +1349,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
       <p class="vkick">আর এই ভিডিওটা, যেমন আছে তেমনই</p>
       <h3>চাঁদ-রাতে তোমার জন্য</h3>
       <div class="vframe">
-        <video id="voiceVideo" src="assets/a43.mp4" poster="assets/a44.jpg" controls playsinline preload="metadata"></video>
+        <video id="voiceVideo" src="assets/a46.mp4" poster="assets/a47.jpg" controls playsinline preload="metadata"></video>
         <button class="vidplay" id="vidPlay" type="button" aria-label="ভিডিওটা চালাও"><span>▶</span></button>
       </div>
       <p class="vidcap">আচ্ছা — আমার জন্য তোমার মায়া হয় না<small>voice | ahsan</small></p>
@@ -1397,7 +1430,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 
 
 <section>
-  <img class="bgimg" src="assets/a45.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a48.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">আরও কয়েকটা খাম…</p>
     <h2 style="font-size:30px;margin-top:6px">ছোট্ট চিরকুট</h2>
@@ -1425,7 +1458,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a46.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a49.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">তোমার জন্য শুভেচ্ছা</p>
     <h2 style="font-size:30px;margin-top:6px">শুভেচ্ছা কার্ড</h2>
@@ -1447,7 +1480,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a47.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a50.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">এবার তোমার পালা</p>
     <h2 style="font-size:30px;margin-top:6px">মনের কথা</h2>
@@ -1465,7 +1498,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </section>
 
 <section class="final">
-  <img class="bgimg" src="assets/a48.webp" alt="">
+  <img class="bgimg" src="assets/a51.webp" alt="">
   <div class="inner">
     <p class="kicker">আবারও বলছি</p>
     <h2>Happy New Year,<br>তাসনিম</h2>
@@ -1478,7 +1511,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 </div>
 
 <!-- এই একটাই গান: অ্যাপে থাকা পর্যন্ত বাজবে, শেষ হলেই আবার শুরু (loop) -->
-<audio id="song" src="assets/a49.mp3" preload="auto" autoplay></audio>
+<audio id="song" src="assets/a52.mp3" preload="auto" autoplay></audio>
 <button id="songBtn" type="button" aria-label="আমাদের গান বাজছে">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
@@ -1766,6 +1799,45 @@ var msgs=[
 var now=new Date(),dayNum=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/864e5);
 $('todayMsg').textContent=msgs[((dayNum%msgs.length)+msgs.length)%msgs.length];
 $('todayDate').textContent='আজকের কথা • '+toBn(now.getDate())+' '+months[now.getMonth()]+' '+toBn(now.getFullYear());
+
+/* ===== আমাদের দিন গণনা: ২৯ মে ২০২৬ (বাংলাদেশ সময় মধ্যরাত) থেকে live ===== */
+(function(){
+ var WED=Date.UTC(2026,4,28,18,0,0); /* 29 May 2026 00:00 Asia/Dhaka */
+ function pad(n){return toBn(n<10?'0'+n:n)}
+ var lastSec=-1;
+ function tick(){
+  var diff=Math.max(0,Date.now()-WED);
+  var totalSec=Math.floor(diff/1000);
+  var days=Math.floor(totalSec/86400);
+  var hours=Math.floor(totalSec%86400/3600);
+  var mins=Math.floor(totalSec%3600/60);
+  var secs=totalSec%60;
+  $('cntDays').textContent=toBn(days);
+  $('cntHours').textContent=pad(hours);
+  $('cntMins').textContent=pad(mins);
+  $('cntSecs').textContent=pad(secs);
+  if(secs!==lastSec){
+   lastSec=secs;
+   var box=$('cntSecBox');
+   box.classList.remove('tick');void box.offsetWidth;box.classList.add('tick');
+  }
+ }
+ tick();
+ setInterval(tick,250);
+ /* পরের ২৯ তারিখ — আমাদের মাসপূর্তি মনে করিয়ে দেওয়া */
+ var t=new Date();
+ function date29(y,m){var d=new Date(y,m,29);return d.getMonth()===((m%12)+12)%12?d:new Date(y,m+1,29)}
+ var next29;
+ if(t.getDate()===29){
+  $('cntNext').innerHTML='আজ <b>২৯ তারিখ</b> — আমাদের মাসপূর্তি, আমার আহ্লাদী ♥';
+ }else{
+  next29=t.getDate()<29?date29(t.getFullYear(),t.getMonth()):date29(t.getFullYear(),t.getMonth()+1);
+  var today0=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+  var left=Math.round((next29-today0)/864e5);
+  $('cntNext').innerHTML='পরের <b>২৯ '+months[next29.getMonth()]+'</b> আমাদের মাসপূর্তি — আর মাত্র <b>'+toBn(left)+' দিন</b> ♥';
+ }
+})();
+
 document.querySelectorAll('.mini button').forEach(function(b){b.addEventListener('click',function(){
  document.querySelectorAll('.mini button').forEach(function(x){x.classList.remove('opened')});
  b.classList.add('opened');var n=$('noteBox');n.textContent=b.getAttribute('data-note');
@@ -2992,7 +3064,7 @@ buildFilters();buildIndex();initGame();
 <!-- ফোনে app হিসেবে বসানোর বাটন -->
 <div id="installBar" role="group" aria-label="ফোনে app হিসেবে বসাও">
   <button type="button" id="installBtn">
-    <img src="assets/a50.png" alt="">
+    <img src="assets/a53.png" alt="">
     <span>ফোনে app হিসেবে বসাও<small>হোম স্ক্রিনে আইকন আসবে, app-এর মতো খুলবে</small></span>
   </button>
   <button type="button" id="installClose" aria-label="এই বাটনটা লুকাও">✕</button>
@@ -3001,7 +3073,7 @@ buildFilters();buildIndex();initGame();
 <div id="installSheet" role="dialog" aria-modal="true" aria-labelledby="isTitle">
   <div class="is-card">
     <div class="is-head">
-      <img src="assets/a51.png" alt="">
+      <img src="assets/a54.png" alt="">
       <div>
         <h3 id="isTitle">আহ্লাদীকে ফোনে বসাও ♥</h3>
         <p>একবার বসালে হোম স্ক্রিনের আইকন থেকে সরাসরি app-এর মতো খুলবে।</p>
@@ -3039,10 +3111,10 @@ function showBar(){if(!standalone&&!dismissed&&!embedded)bar.classList.add('show
 function hideBar(){bar.classList.remove('show')}
 
 /* service worker: সাইটের গোড়ায় sw.js থাকলে সেটাই (পুরো পেজ app হবে),
-   না থাকলে assets/a52.js — কোনোটাতেই পেজ ভাঙবে না */
+   না থাকলে assets/a55.js — কোনোটাতেই পেজ ভাঙবে না */
 if('serviceWorker' in navigator&&!embedded&&window.isSecureContext){
   navigator.serviceWorker.register('sw.js').catch(function(){
-    return navigator.serviceWorker.register('assets/a53.js');
+    return navigator.serviceWorker.register('assets/a56.js');
   }).catch(function(){});
 }
 
