@@ -9,6 +9,7 @@
 <!-- ফোনে app হিসেবে বসানোর ব্যবস্থা (Add to Home Screen / Install) -->
 <link rel="manifest" href="assets/a02.bin">
 <meta name="theme-color" content="#5e1224">
+<meta name="app-version" content="6">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -623,6 +624,18 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
 #installBtn small{display:block;font-family:"Hind Siliguri",sans-serif;font-size:12px;font-weight:600;color:#e9cdb4;line-height:1.35}
 #installClose{flex:none;width:40px;background:transparent;border:none;border-left:1px solid rgba(232,201,138,.35);color:#e9cdb4;font-size:16px;cursor:pointer}
 #installClose:active{background:rgba(255,238,210,.14)}
+/* ===== নতুন update-এর notification ===== */
+#updateBar{position:fixed;left:16px;right:16px;top:calc(14px + env(safe-area-inset-top,0px));z-index:96;display:none;align-items:center;gap:12px;max-width:520px;margin:0 auto;background:linear-gradient(160deg,rgba(122,30,53,.98),rgba(61,11,24,.98));border:1px solid rgba(232,201,138,.85);border-radius:20px;box-shadow:0 18px 38px rgba(40,8,16,.6);padding:13px 13px 13px 17px;color:#fbeedd}
+#updateBar.show{display:flex;animation:pop .55s ease}
+#updateBar .utext{flex:1;min-width:0;text-align:left}
+#updateBar .utext b{display:block;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:16.5px;font-weight:800;line-height:1.35}
+#updateBar .utext small{display:block;margin-top:2px;font-family:"Hind Siliguri",sans-serif;font-size:12.5px;font-weight:600;color:#e9cdb4;line-height:1.45}
+#updateBtn{flex:none;min-height:48px;border-radius:999px;border:1px solid rgba(232,201,138,.95);background:linear-gradient(165deg,#e8c98a,#c99b63);color:#4a0e1e;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:800;font-size:15.5px;padding:10px 20px;cursor:pointer;box-shadow:0 10px 22px rgba(0,0,0,.35)}
+#updateBtn:active{transform:scale(.96)}
+#updateBtn[disabled]{opacity:.65;cursor:default}
+#updateClose{flex:none;width:38px;height:48px;background:transparent;border:none;border-left:1px solid rgba(232,201,138,.35);color:#e9cdb4;font-size:16px;cursor:pointer}
+#updateClose:active{background:rgba(255,238,210,.14)}
+@media(prefers-reduced-motion:reduce){#updateBar.show{animation:none}}
 #installSheet{position:fixed;inset:0;z-index:95;display:none;align-items:flex-end;justify-content:center;background:rgba(24,8,13,.72);backdrop-filter:blur(5px)}
 #installSheet.open{display:flex;animation:fadein .3s ease both}
 .is-card{width:min(100%,520px);max-height:88svh;overflow-y:auto;background:linear-gradient(170deg,#fffdf6,#f8efdb);border:1px solid #d9bc85;border-bottom:none;border-radius:24px 24px 0 0;padding:26px 26px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:0 -24px 60px rgba(0,0,0,.55);animation:sheetup .45s cubic-bezier(.2,.9,.3,1.1) both}
@@ -1344,7 +1357,7 @@ body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-b
         </div>
       </article>
     </div>
-    <p class="vhint" style="color:#c9a68d;margin-top:20px">প্লে বাটনে ট্যাপ করলেই শুনতে পাবে — গানটা তখন আস্তে হয়ে পেছনে বাজতেই থাকবে ♥</p>
+    <p class="vhint" style="color:#c9a68d;margin-top:20px">প্লে বাটনে ট্যাপ করলেই শুনতে পাবে — তখন গানটা পুরো বন্ধ হয়ে যাবে, ভয়েস শেষ হলেই আবার বাজবে ♥</p>
 
     <div class="vidwrap">
       <p class="vkick">আর এই ভিডিওটা, যেমন আছে তেমনই</p>
@@ -1683,10 +1696,9 @@ function tryKids(){
 }
 $('kidsBtn').addEventListener('click',tryKids);
 ['girlName','boyName'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')tryKids()})});
-var song=$('song'),songBtn=$('songBtn'),songStarted=false,songEverPlayed=false,songInteracted=false,songDucked=false,songFade=null;
-var SONG_START=4,SONG_VOLUME=.85,SONG_DUCK_VOLUME=.07;
+var song=$('song'),songBtn=$('songBtn'),songStarted=false,songEverPlayed=false,songInteracted=false,songHeldForVoice=false,voiceSequenceActive=false,songFade=null;
+var SONG_START=4,SONG_VOLUME=.85;
 function seekSongStart(){try{if(song.ended||song.currentTime<SONG_START)song.currentTime=SONG_START}catch(e){}}
-function songTargetVolume(){return songDucked?SONG_DUCK_VOLUME:SONG_VOLUME}
 function fadeSongTo(target){
  if(songFade){clearInterval(songFade);songFade=null}
  songFade=setInterval(function(){
@@ -1695,32 +1707,39 @@ function fadeSongTo(target){
   song.volume=v+(diff>0?.06:-.06);
  },60);
 }
-function setSongDucked(ducked){
- /* ভয়েস/ভিডিও চললে গান থামবে না — শুধু আস্তে হয়ে পেছনে বাজতে থাকবে,
-    শেষ হলে আবার আগের আওয়াজে ফিরবে। */
- songDucked=!!ducked;
- if(!song.paused)fadeSongTo(songTargetVolume());
+function setSongHeldForVoice(held){
+ /* ভয়েস/ভিডিও/পড়ে-শোনানো চললে গান পুরো বন্ধ থাকবে — একটুও বাজবে না।
+    শেষ হলে বা থামালে গান যেখানে থেমেছিল সেখান থেকেই আবার চলবে। */
+ songHeldForVoice=!!held;
+ if(songHeldForVoice){
+  if(songFade){clearInterval(songFade);songFade=null}
+  if(!song.paused)song.pause();
+  songUI();
+ }else{
+  startSong();
+ }
 }
 function songUI(){
  var playing=!song.paused&&!song.ended;
  songBtn.classList.toggle('playing',playing);
  $('songIcon').textContent=playing?'\u21bb':'\u25b6';
  $('songLabel').textContent='আমাদের গান';
- songBtn.setAttribute('aria-label',playing?'আমাদের গান বাজছে':'গান বাজাও');
+ songBtn.setAttribute('aria-label',playing?'আমাদের গান বাজছে':songHeldForVoice?'ভয়েস চলছে — শেষ হলেই গান আবার বাজবে':'গান বাজাও');
 }
 function startSong(){
  songBtn.classList.add('show');
+ if(songHeldForVoice){songUI();return}
  if(!song.paused&&!song.ended){songUI();return}
  songStarted=true;
  seekSongStart();
- if(!songEverPlayed&&!songDucked)song.volume=.55;
- else song.volume=songTargetVolume();
+ if(!songEverPlayed)song.volume=.55;
+ else song.volume=SONG_VOLUME;
  var p=song.play();
  if(p&&p.catch)p.catch(function(){
   /* ব্রাউজার autoplay আটকালে প্রথম ছোঁয়া/টাইপেই আবার চেষ্টা হবে */
   songStarted=false;songUI();
  });
- if(!songEverPlayed&&!songDucked)fadeSongTo(SONG_VOLUME);
+ if(!songEverPlayed)fadeSongTo(SONG_VOLUME);
  songUI();
 }
 /* গানের বাটনে চাপ দিলেও গান থামবে না — অ্যাপে থাকা পর্যন্ত এই গানটাই বাজবে */
@@ -1731,7 +1750,8 @@ song.addEventListener('loadedmetadata',function(){seekSongStart();startSong()});
 startSong();
 function songFirstTouch(){
  songInteracted=true;
- if(song.paused||song.ended)startSong();
+ /* ভয়েস চলার সময় ছোঁয়া লাগলেও গান চালু হবে না */
+ if(!songHeldForVoice&&(song.paused||song.ended))startSong();
 }
 document.addEventListener('pointerdown',songFirstTouch,true);
 document.addEventListener('touchstart',songFirstTouch,true);
@@ -1739,10 +1759,12 @@ document.addEventListener('keydown',songFirstTouch,true);
 song.addEventListener('play',function(){songEverPlayed=true;songStarted=true;songUI()});
 song.addEventListener('pause',function(){
  songUI();
- /* কোনো কারণে থেমে গেলে (কল/নোটিফিকেশন/ব্রাউজার) নিজে নিজেই আবার বাজবে */
- if(songStarted&&!document.hidden)setTimeout(function(){if(song.paused&&!document.hidden)startSong()},350);
+ /* কোনো কারণে থেমে গেলে (কল/নোটিফিকেশন/ব্রাউজার) নিজে নিজেই আবার বাজবে —
+    তবে ভয়েস চলার জন্য বন্ধ থাকলে নয় */
+ if(songStarted&&!songHeldForVoice&&!document.hidden)setTimeout(function(){if(song.paused&&!songHeldForVoice&&!document.hidden)startSong()},350);
 });
 song.addEventListener('ended',function(){
+ if(songHeldForVoice)return;
  /* একবার শেষ হবে, তারপর আবার বাজবে — loop */
  try{song.currentTime=SONG_START}catch(e){}
  songStarted=true;
@@ -2025,10 +2047,14 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
   var m=Math.floor(s/60),ss=Math.floor(s%60);
   return toBn(m)+':'+toBn(ss<10?'0'+ss:ss);
  }
- function duckSong(){setSongDucked(true);startSong()}
- function unduckSong(){
+ function duckSong(){setSongHeldForVoice(true)}
+ function unduckSong(fromEnded){
   var anyPlaying=cards.some(function(c){return !c.querySelector('audio').paused})||(video&&!video.paused);
-  if(!anyPlaying)setSongDucked(false);
+  if(anyPlaying)return;
+  /* পরপর শোনার মাঝখানে গান এক ঝলক বেজে উঠবে না —
+     সাতটা শেষ হলেই গান ফিরবে */
+  if(fromEnded&&voiceSequenceActive)return;
+  setSongHeldForVoice(false);
  }
  cards.forEach(function(card,ci){
   var audio=card.querySelector('audio'),btn=card.querySelector('.vplay'),
@@ -2084,8 +2110,12 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
   audio.addEventListener('loadedmetadata',paint);
   audio.addEventListener('timeupdate',paint);
   audio.addEventListener('play',function(){ui();duckSong()});
-  audio.addEventListener('pause',function(){ui();unduckSong()});
-  audio.addEventListener('ended',function(){ui();paint();unduckSong();petals(12)});
+  audio.addEventListener('pause',function(){
+   ui();
+   if(!audio.ended)voiceSequenceActive=false;
+   unduckSong(audio.ended);
+  });
+  audio.addEventListener('ended',function(){ui();paint();unduckSong(true);petals(12)});
   paint();
  });
  if(video&&vidPlay){
@@ -2095,8 +2125,8 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
    var p=video.play();if(p&&p.catch)p.catch(function(){});
   });
   video.addEventListener('play',function(){vidPlay.classList.add('hide');duckSong();petals(9)});
-  video.addEventListener('pause',function(){unduckSong()});
-  video.addEventListener('ended',function(){vidPlay.classList.remove('hide');unduckSong()});
+  video.addEventListener('pause',function(){unduckSong(video.ended)});
+  video.addEventListener('ended',function(){vidPlay.classList.remove('hide');unduckSong(true)});
  }
  var reveal=document.querySelectorAll('.vcard');
  if('IntersectionObserver' in window){
@@ -2127,13 +2157,14 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
   btn.textContent=(sequential&&anyPlaying())?'❚❚ পরপর শোনা থামাও':'▶ সাতটা ভয়েস পরপর শোনো';
  }
  function playCard(i){
-  if(i>=cards.length){sequential=false;paintBtn();petals(26);confetti(30);return}
+  if(i>=cards.length){sequential=false;voiceSequenceActive=false;setSongHeldForVoice(false);paintBtn();petals(26);confetti(30);return}
+  voiceSequenceActive=true;
   cards[i].scrollIntoView({behavior:'smooth',block:'center'});
   setTimeout(function(){cards[i].querySelector('.vplay').click()},450);
  }
  btn.addEventListener('click',function(){
   if(sequential&&anyPlaying()){
-   sequential=false;
+   sequential=false;voiceSequenceActive=false;
    cards.forEach(function(c){var a=c.querySelector('audio');if(!a.paused)a.pause()});
    paintBtn();return;
   }
@@ -2145,7 +2176,7 @@ $('again').addEventListener('click',function(){window.scrollTo({top:0,behavior:'
  });
  cards.forEach(function(card,i){
   var audio=card.querySelector('audio');
-  audio.addEventListener('play',paintBtn);
+  audio.addEventListener('play',function(){if(sequential)voiceSequenceActive=true;paintBtn()});
   audio.addEventListener('pause',function(){setTimeout(paintBtn,60)});
   audio.addEventListener('ended',function(){
    heard[i]=true;card.classList.add('listened');paintProgress();
@@ -2975,7 +3006,7 @@ function bnVoice(){
 function setPlayerUI(){
  $('lrPlayBtn').textContent=tts.on&&!tts.paused?'❚❚':'▶';
  $('lrPlayBtn').setAttribute('aria-label',tts.on&&!tts.paused?'শোনা থামাও':'এই ভাগটা শুনো');
- $('lrPlayerState').textContent=tts.on?(tts.paused?'থেমে আছে — আবার চাপ দিলে চলবে':'শোনানো হচ্ছে… গানটা আস্তে বাজছে পেছনে'):'চাপ দিলে এই ভাগটা পড়ে শোনাবো';
+ $('lrPlayerState').textContent=tts.on?(tts.paused?'থেমে আছে — আবার চাপ দিলে চলবে':'শোনানো হচ্ছে… গানটা এখন বন্ধ, শেষ হলেই আবার বাজবে'):'চাপ দিলে এই ভাগটা পড়ে শোনাবো';
  var total=tts.texts.length||1;
  $('lrPlayerFill').style.width=(tts.on?Math.min(100,(tts.idx)/total*100):0)+'%';
 }
@@ -2987,7 +3018,7 @@ function speakFrom(idx){
  tts.blocks=Array.prototype.slice.call(reader.querySelectorAll('.lr-blk'));
  tts.texts=tts.blocks.map(function(b){return b.getAttribute('data-say')});
  tts.idx=idx;tts.on=true;tts.paused=false;
- setSongDucked(true);startSong();
+ setSongHeldForVoice(true);
  speakNext();
 }
 function speakNext(){
@@ -3009,20 +3040,20 @@ function stopTTS(){
  tts.on=false;tts.paused=false;tts.idx=0;
  if('speechSynthesis' in window)window.speechSynthesis.cancel();
  if(reader)Array.prototype.forEach.call(reader.querySelectorAll('.lr-blk.speaking'),function(b){b.classList.remove('speaking')});
- if(was)setSongDucked(false);
+ if(was)setSongHeldForVoice(false);
  setPlayerUI();
 }
 $('lrPlayBtn').addEventListener('click',function(){
  if(!tts.on){speakFrom(0);return}
  if(tts.paused){
   tts.paused=false;
-  setSongDucked(true);startSong();
+  setSongHeldForVoice(true);
   window.speechSynthesis.resume();
   setPlayerUI();
  }else{
   tts.paused=true;
   window.speechSynthesis.pause();
-  setSongDucked(false);
+  setSongHeldForVoice(false);
   setPlayerUI();
  }
 });
@@ -3061,6 +3092,16 @@ if('speechSynthesis' in window&&window.speechSynthesis.onvoiceschanged!==undefin
 buildFilters();buildIndex();initGame();
 })();
 </script>
+
+<!-- নতুন update এলে এই notification আসবে; Update চাপলেই নতুন version, reinstall লাগবে না -->
+<div id="updateBar" role="alertdialog" aria-labelledby="updateTitle" aria-describedby="updateDesc">
+  <div class="utext">
+    <b id="updateTitle">নতুন update এসেছে ♥</b>
+    <small id="updateDesc">Update চাপলেই নতুন version হয়ে যাবে — app মুছে আবার বসাতে হবে না।</small>
+  </div>
+  <button type="button" id="updateBtn">Update</button>
+  <button type="button" id="updateClose" aria-label="পরে করবো">✕</button>
+</div>
 
 <!-- ফোনে app হিসেবে বসানোর বাটন -->
 <div id="installBar" role="group" aria-label="ফোনে app হিসেবে বসাও">
@@ -3113,11 +3154,110 @@ function hideBar(){bar.classList.remove('show')}
 
 /* service worker: সাইটের গোড়ায় sw.js থাকলে সেটাই (পুরো পেজ app হবে),
    না থাকলে assets/a55.js — কোনোটাতেই পেজ ভাঙবে না */
-if('serviceWorker' in navigator&&!embedded&&window.isSecureContext){
-  navigator.serviceWorker.register('sw.js').catch(function(){
-    return navigator.serviceWorker.register('assets/a56.js');
-  }).catch(function(){});
+var updateBar=document.getElementById('updateBar'),
+    updateBtn=document.getElementById('updateBtn'),
+    updateClose=document.getElementById('updateClose'),
+    swReg=null,updateDismissed=false,updateApplying=false,lastUpdateCheck=0;
+var APP_VERSION=6;
+function showUpdateBar(){
+  if(updateDismissed||updateApplying||embedded||!updateBar)return;
+  updateBar.classList.add('show');
 }
+function hideUpdateBar(){if(updateBar)updateBar.classList.remove('show')}
+if(updateClose)updateClose.addEventListener('click',function(){
+  /* পরে করবো — এইবারের মতো লুকালো, পরেরবার app-এ ঢুকলে আবার জানাবে */
+  updateDismissed=true;hideUpdateBar();
+});
+function watchForUpdate(reg){
+  if(!reg)return;
+  swReg=reg;
+  /* আগেরবার নামানো update অপেক্ষা করলে সঙ্গে সঙ্গে জানাও */
+  if(reg.waiting&&navigator.serviceWorker.controller)showUpdateBar();
+  reg.addEventListener('updatefound',function(){
+    var worker=reg.installing;
+    if(!worker)return;
+    worker.addEventListener('statechange',function(){
+      /* নতুন version নামা শেষ, পুরনোটা চলছে — notification দাও।
+         প্রথমবার বসানোর সময় (controller নেই) এটা update নয়। */
+      if(worker.state==='installed'&&navigator.serviceWorker.controller)showUpdateBar();
+    });
+  });
+}
+function checkForUpdate(){
+  if(embedded||!window.isSecureContext)return;
+  var now=Date.now();
+  if(now-lastUpdateCheck<60000)return;
+  lastUpdateCheck=now;
+  if(swReg&&swReg.update)swReg.update().catch(function(){});
+  /* sw.js না বদলালেও যেন ধরা পড়ে: ছোট্ট version ফাইলটা দেখে নাও */
+  if(window.fetch){
+    fetch('assets/a56.json',{cache:'no-store'}).then(function(r){
+      return r&&r.ok?r.json():null;
+    }).then(function(data){
+      if(data&&typeof data.version==='number'&&data.version>APP_VERSION)showUpdateBar();
+    }).catch(function(){});
+  }
+}
+if('serviceWorker' in navigator&&!embedded&&window.isSecureContext){
+  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(watchForUpdate).catch(function(){
+    return navigator.serviceWorker.register('assets/a57.js',{updateViaCache:'none'}).then(watchForUpdate);
+  }).catch(function(){}).then(checkForUpdate);
+  /* Update চাপার পর নতুন service worker দায়িত্ব নিলেই পেজটা নতুন version-এ যাবে */
+  navigator.serviceWorker.addEventListener('controllerchange',function(){
+    if(updateApplying)window.location.reload();
+  });
+  /* app-এ ফিরে এলেই আবার update আছে কিনা দেখো */
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden)checkForUpdate();
+  });
+  window.addEventListener('focus',checkForUpdate);
+}else{
+  checkForUpdate();
+}
+if(updateBtn)updateBtn.addEventListener('click',function(){
+  if(updateApplying)return;
+  updateApplying=true;
+  updateBtn.disabled=true;
+  updateBtn.textContent='Update হচ্ছে…';
+  function reloadSoon(){setTimeout(function(){window.location.reload()},4000)}
+  function applyWaiting(){
+    if(swReg&&swReg.waiting){
+      /* অপেক্ষা করা নতুন version-টাকে চালু করো; controllerchange-এ reload হবে */
+      swReg.waiting.postMessage({type:'SKIP_WAITING'});
+      reloadSoon();
+      return true;
+    }
+    return false;
+  }
+  if(applyWaiting())return;
+  var finish=function(){
+    if(applyWaiting())return;
+    if(swReg&&swReg.installing){
+      /* নতুন version এখনো নামছে — নামা শেষ হলেই চালু করো */
+      var worker=swReg.installing;
+      worker.addEventListener('statechange',function(){
+        if(worker.state==='installed'&&!applyWaiting())window.location.reload();
+        else if(worker.state==='redundant')window.location.reload();
+      });
+      reloadSoon();
+      return;
+    }
+    /* service worker-এর অপেক্ষা করা version নেই (শুধু পেজ বদলেছে) —
+       জমানো পুরনো কপি ফেলে নতুনটা নামিয়ে নাও; reinstall লাগবে না */
+    if(window.caches&&caches.keys){
+      caches.keys().then(function(keys){
+        return Promise.all(keys.map(function(k){return caches.delete(k)}));
+      }).then(function(){window.location.reload()}).catch(function(){window.location.reload()});
+    }else{
+      window.location.reload();
+    }
+  };
+  if(swReg&&swReg.update){
+    swReg.update().then(function(){setTimeout(finish,600)}).catch(finish);
+  }else{
+    finish();
+  }
+});
 
 window.addEventListener('beforeinstallprompt',function(e){
   e.preventDefault();
