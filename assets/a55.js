@@ -2,7 +2,7 @@
    এই ফাইলটা দুই জায়গাতেই চলবে:
    - সাইটের গোড়ায় sw.js হিসেবে থাকলে পুরো পেজটাই app হিসেবে বসে (আসল ব্যবস্থা)
    - assets/sw.js হিসেবে থাকলেও ক্ষতি নেই, শুধু scope ছোট থাকে */
-var CACHE = 'aahladi-v4';
+var CACHE = 'aahladi-v5';
 var IN_ASSETS = /\/assets\/sw\.js$/.test(self.location.pathname);
 var BASE = IN_ASSETS ? '../' : './';
 var CORE = [
