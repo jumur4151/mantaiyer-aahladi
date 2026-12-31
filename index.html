@@ -3,22 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/a01.png">
 <title>মানতাইয়ের আহ্লাদী</title>
-<link rel="preload" href="assets/a01.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/a02.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/a03.woff2" as="font/woff2" crossorigin>
+<meta name="description" content="তাসনিমের জন্য মানতাইয়ের সারপ্রাইজ ♥">
+<!-- ফোনে app হিসেবে বসানোর ব্যবস্থা (Add to Home Screen / Install) -->
+<link rel="manifest" href="assets/a02.bin">
+<meta name="theme-color" content="#5e1224">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="আহ্লাদী">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/a03.png">
+<link rel="preload" href="assets/a04.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/a05.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/a06.woff2" as="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Galada";src:url(assets/a04.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Li Chayana Teesta";src:url(assets/a05.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Li Chayana Teesta";src:url(assets/a06.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Baloo Da 2";src:url(assets/a07.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a08.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a09.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a10.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Hind Siliguri";src:url(assets/a11.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a12.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Tiro Bangla";src:url(assets/a13.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Galada";src:url(assets/a07.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Li Chayana Teesta";src:url(assets/a08.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Li Chayana Teesta";src:url(assets/a09.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Baloo Da 2";src:url(assets/a10.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a11.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a12.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a13.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Hind Siliguri";src:url(assets/a14.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a15.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Tiro Bangla";src:url(assets/a16.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--wine:#5e1224;--wine2:#7a1e35;--cream:#f7f0e3;--paper:#fbf6ea;--ink:#3d2a24;--gold:#b08a4f;--rose:#8e2438;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -601,6 +610,32 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 .lr-draw:active{transform:scale(.96)}
 .lr-gbadge{display:inline-block;margin-top:10px;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:13px;color:#7a4a14;background:linear-gradient(90deg,rgba(142,36,56,.12),rgba(176,138,79,.22));border:1px solid rgba(176,138,79,.65);border-radius:999px;padding:4px 16px}
 @media(prefers-reduced-motion:reduce){.lr-card.flip{animation:none}}
+/* ===== ফোনে app হিসেবে বসানোর বাটন ও নির্দেশনা ===== */
+#installBar{position:fixed;left:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:66;display:none;align-items:stretch;max-width:calc(100vw - 32px);background:linear-gradient(160deg,rgba(122,30,53,.97),rgba(61,11,24,.97));border:1px solid rgba(232,201,138,.75);border-radius:999px;box-shadow:0 14px 30px rgba(40,8,16,.55);overflow:hidden}
+#installBar.show{display:flex;animation:pop .55s ease}
+body:has(#songBtn.show) #installBar{bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#installBtn{display:flex;align-items:center;gap:10px;background:transparent;border:none;color:#fbeedd;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:15.5px;font-weight:700;cursor:pointer;padding:7px 6px 7px 7px;min-height:56px;text-align:left}
+#installBtn:active{transform:scale(.97)}
+#installBtn img{width:42px;height:42px;flex:none;border-radius:11px;border:1px solid rgba(232,201,138,.7)}
+#installBtn small{display:block;font-family:"Hind Siliguri",sans-serif;font-size:12px;font-weight:600;color:#e9cdb4;line-height:1.35}
+#installClose{flex:none;width:40px;background:transparent;border:none;border-left:1px solid rgba(232,201,138,.35);color:#e9cdb4;font-size:16px;cursor:pointer}
+#installClose:active{background:rgba(255,238,210,.14)}
+#installSheet{position:fixed;inset:0;z-index:95;display:none;align-items:flex-end;justify-content:center;background:rgba(24,8,13,.72);backdrop-filter:blur(5px)}
+#installSheet.open{display:flex;animation:fadein .3s ease both}
+.is-card{width:min(100%,520px);max-height:88svh;overflow-y:auto;background:linear-gradient(170deg,#fffdf6,#f8efdb);border:1px solid #d9bc85;border-bottom:none;border-radius:24px 24px 0 0;padding:26px 26px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:0 -24px 60px rgba(0,0,0,.55);animation:sheetup .45s cubic-bezier(.2,.9,.3,1.1) both}
+@keyframes sheetup{from{transform:translateY(46px);opacity:0}to{transform:none;opacity:1}}
+.is-head{display:flex;align-items:center;gap:14px;text-align:left}
+.is-head img{width:56px;height:56px;border-radius:14px;border:1px solid #d9bc85;flex:none}
+.is-head h3{font-family:"Galada",serif;font-weight:400;font-size:25px;line-height:1.35;color:var(--wine)}
+.is-head p{font-size:13.5px;color:#8a7364;line-height:1.55}
+.is-steps{margin:20px 0 0;padding:0;list-style:none;text-align:left;display:grid;gap:12px}
+.is-steps li{display:flex;gap:13px;align-items:flex-start;background:rgba(255,253,246,.85);border:1px solid #e6d5b8;border-radius:14px;padding:14px 16px;font-size:15.5px;line-height:1.7;color:#4a3226}
+.is-steps .n{flex:none;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9c2b44,#5e1224 74%);color:#f3d9c8;display:flex;align-items:center;justify-content:center;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:15px;border:1.5px solid rgba(232,201,138,.85)}
+.is-steps b{color:var(--wine)}
+.is-warn{margin-top:16px;background:linear-gradient(165deg,rgba(156,43,68,.1),rgba(176,138,79,.14));border:1px solid rgba(176,138,79,.65);border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.75;color:#5e2a1e;text-align:left}
+.is-warn b{color:var(--rose)}
+.is-done{margin-top:20px;width:100%}
+@media(prefers-reduced-motion:reduce){.is-card{animation:none}}
 </style>
 </head>
 <body>
@@ -617,7 +652,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="lockSec">
-  <img class="bgimg" src="assets/a14.webp" alt="">
+  <img class="bgimg" src="assets/a17.webp" alt="">
   <div class="inner">
     <p class="kicker">ঢোকার আগে একটা প্রশ্ন</p>
     <h2>আমাদের বিয়ের তারিখটা<br>বলো তো?</h2>
@@ -636,7 +671,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="kidsSec">
-  <img class="bgimg" src="assets/a15.webp" alt="">
+  <img class="bgimg" src="assets/a18.webp" alt="">
   <div class="inner">
     <p class="kicker">ঠিক বলেছো, আমার বউ ♥</p>
     <h2>এবার আমাদের বাচ্চাদের<br>নাম বলো তো?</h2>
@@ -652,7 +687,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section id="gate">
-  <img class="bgimg" src="assets/a16.webp" alt="">
+  <img class="bgimg" src="assets/a19.webp" alt="">
   <div class="inner">
     <p class="kicker">নতুন বছরের নিমন্ত্রণ এসেছে</p>
     <h1>তাসনিমের জন্য</h1>
@@ -691,7 +726,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 
 <div id="main">
 <section class="hero">
-  <img class="bgimg" src="assets/a17.webp" alt="">
+  <img class="bgimg" src="assets/a20.webp" alt="">
   <div class="inner">
     <p class="kicker">মানতাইয়ের পক্ষ থেকে</p>
     <h2>Happy New Year</h2>
@@ -708,26 +743,26 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a18.webp" alt="" style="opacity:.35">
+  <img class="bgimg" src="assets/a21.webp" alt="" style="opacity:.35">
   <div class="inner">
     <p class="kicker">আমাদের গল্পের পাতা</p>
     <h2 style="font-size:32px;margin-top:6px">স্মৃতির ছবি</h2>
     <p style="margin-top:8px;color:#7a5f4e">প্রতিটা ছবির নিচে সেই দিনের গল্প আর তারিখ লিখে রাখলাম<br>ছবিতে ট্যাপ করলে বড় করে দেখা যাবে ♥</p>
     <div class="memories">
-      <figure class="mem-card"><img src="assets/a19.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a20.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a21.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a22.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a23.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a24.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a25.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a26.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a27.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a28.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a29.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a30.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a31.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
-      <figure class="mem-card"><img src="assets/a32.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a22.jpg" alt="সবুজ মাঠে গোলাপি ওড়না পরা তাসনিম আর সাদা পাঞ্জাবি-মেরুন কোটিতে মানতাই, মুখোমুখি দাঁড়িয়ে" loading="lazy"><figcaption><span class="cap">সবুজ মাঠে দুজনে</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a23.jpg" alt="মাঠের ধারে গোলাপি ওড়নায় ঢাকা তাসনিমের দিকে তাকিয়ে মানতাই" loading="lazy"><figcaption><span class="cap">গোলাপি ওড়নায় তুমি</span><span class="mdate">২৮ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a24.jpg" alt="বিছানায় বসে একসাথে পরোটা খাচ্ছে তাসনিম, মানতাই আর ছোট্ট সঙ্গী" loading="lazy"><figcaption><span class="cap">তোমার জন্য আমার রান্না</span><span class="mstory">তুমি কলেজে পরীক্ষা দিতে গিয়েছিলে — আমি নিজে রান্না করে তোমার জন্য সাজিয়ে রেখেছিলাম, তারপর একসাথে বসে খেয়েছিলাম।</span><span class="mdate">৯ ডিসেম্বর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a25.jpg" alt="ঘরে বসে হাসি চেপে মুখে হাত দেওয়া তাসনিম আর পাশে মানতাই" loading="lazy"><figcaption><span class="cap">হাসি চাপা সেই মুহূর্ত</span><span class="mdate">১৩ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a26.jpg" alt="মানতাইয়ের হাতে রাখা তাসনিমের মেহেদি-রাঙা হাত, তাতে লেখা T+H" loading="lazy"><figcaption><span class="cap">আমার হাতে রাঙা তোমার হাত</span><span class="mstory">সেদিন তোমার হাতে মেহেদি আমি নিজে দিয়ে দিয়েছিলাম — তাতে লিখেছিলাম আমাদের নাম, T+H।</span><span class="mdate">৮ অক্টোবর ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a27.jpg" alt="নীল শাড়ি পরা তাসনিমের কপালে কপাল রেখে মানতাই" loading="lazy"><figcaption><span class="cap">কপালে কপাল রেখে</span><span class="mdate">২৩ আগস্ট ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a28.jpg" alt="মানতাইয়ের পাঞ্জাবির বুকে রাখা তাসনিমের চুড়ি-পরা হাত" loading="lazy"><figcaption><span class="cap">পাঞ্জাবি ধরে তুমি</span><span class="mstory">চুড়ি-পরা হাতটা আমার পাঞ্জাবি আঁকড়ে ধরে ছিল — যেন ছেড়ে দিলেই হারিয়ে যাবো।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a29.jpg" alt="নীল শাড়ি পরা তাসনিমের পাশে বসে সেলফি তুলছে মানতাই" loading="lazy"><figcaption><span class="cap">প্রথম শাড়িতে তুমি</span><span class="mstory">প্রথমবার শাড়ি পরে নীল সাজে আমার পাশে বসেছিলে — চোখ সরানোই যাচ্ছিল না।</span><span class="mdate">২৯ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a30.jpg" alt="ফুলের মালা আর আংটি পরা তাসনিমের কালো হাতমোজা-পরা হাত ধরে আছে মানতাই" loading="lazy"><figcaption><span class="cap">সর্বপ্রথম আংটি</span><span class="mstory">তোমাকে দেওয়া আমার সর্বপ্রথম আংটির উপহার — ফুলের মতো ছোট্ট, কিন্তু মনটা ছিল পুরোটাই।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a31.jpg" alt="বাইরে ইটের রাস্তার পাশে তাসনিমের হাতমোজা-পরা হাত নিজের হাতে ধরে মানতাই" loading="lazy"><figcaption><span class="cap">আংটি পরা হাত আমার হাতে</span><span class="mstory">সেই প্রথম আংটি পরা হাতটা নিজের হাতে শক্ত করে ধরে ছিলাম।</span><span class="mdate">১৩ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a32.jpg" alt="গোলাপি শাড়িতে তাসনিম মাথা ঠেকিয়ে বসে আছে মানতাইয়ের পাশে" loading="lazy"><figcaption><span class="cap">গোলাপি শাড়িতে দুজনে</span><span class="mstory">গোলাপি শাড়িতে মাথা ঠেকিয়ে আমার পাশে বসেছিলে — একসাথে তোলা আমাদের ছবি।</span><span class="mdate">৭ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a33.jpg" alt="বিছানায় পাশাপাশি শুয়ে মাথায় মাথা রেখে তাসনিম আর মানতাই" loading="lazy"><figcaption><span class="cap">পাশাপাশি, মাথায় মাথা</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a34.jpg" alt="ঘরে একসাথে সেলফি — পেছনে তাসনিম, সামনে মানতাই" loading="lazy"><figcaption><span class="cap">একসাথে সেলফি</span><span class="mdate">৫ জুন ২০২৬</span></figcaption></figure>
+      <figure class="mem-card"><img src="assets/a35.jpg" alt="বিছানায় লাল গোলাপের পাপড়ি দিয়ে বানানো হৃদয়, মাঝখানে সাদা ফুলে লেখা TASNIM" loading="lazy"><figcaption><span class="cap">ফুলের হৃদয়ে তোমার নাম</span><span class="mstory">যেদিন তোমার জন্য নিজে রান্না করেছিলাম, বিছানায় গোলাপের পাপড়ি দিয়ে সাজিয়েছিলাম হৃদয় — মাঝখানে তোমার নাম।</span><span class="mdate">২৯ মে ২০২৬</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -825,7 +860,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:২৯</span>
           </div>
-          <audio preload="metadata" src="assets/a33.mp4"></audio>
+          <audio preload="metadata" src="assets/a36.mp4"></audio>
         </div>
       </article>
 
@@ -889,7 +924,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ০:৩৫</span>
           </div>
-          <audio preload="metadata" src="assets/a34.mp3"></audio>
+          <audio preload="metadata" src="assets/a37.mp3"></audio>
         </div>
       </article>
 
@@ -946,7 +981,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ১:৪৫</span>
           </div>
-          <audio preload="metadata" src="assets/a35.mp4"></audio>
+          <audio preload="metadata" src="assets/a38.mp4"></audio>
         </div>
       </article>
       <article class="vcard" data-voice>
@@ -1034,7 +1069,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ৩:০৮</span>
           </div>
-          <audio preload="metadata" src="assets/a36.mp4"></audio>
+          <audio preload="metadata" src="assets/a39.mp4"></audio>
         </div>
       </article>
 
@@ -1107,7 +1142,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:২২</span>
           </div>
-          <audio preload="metadata" src="assets/a37.mp4"></audio>
+          <audio preload="metadata" src="assets/a40.mp4"></audio>
         </div>
       </article>
 
@@ -1188,7 +1223,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০৫</span>
           </div>
-          <audio preload="metadata" src="assets/a38.mp4"></audio>
+          <audio preload="metadata" src="assets/a41.mp4"></audio>
         </div>
       </article>
 
@@ -1271,7 +1306,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
             <div class="vwave" role="slider" aria-label="ভয়েসের অগ্রগতি" tabindex="0"><div class="vbars baseb"></div><div class="vbars fillb"></div></div>
             <span class="vtime">০:০০ / ২:০১</span>
           </div>
-          <audio preload="metadata" src="assets/a39.mp4"></audio>
+          <audio preload="metadata" src="assets/a42.mp4"></audio>
         </div>
       </article>
     </div>
@@ -1281,7 +1316,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
       <p class="vkick">আর এই ভিডিওটা, যেমন আছে তেমনই</p>
       <h3>চাঁদ-রাতে তোমার জন্য</h3>
       <div class="vframe">
-        <video id="voiceVideo" src="assets/a40.mp4" poster="assets/a41.jpg" controls playsinline preload="metadata"></video>
+        <video id="voiceVideo" src="assets/a43.mp4" poster="assets/a44.jpg" controls playsinline preload="metadata"></video>
         <button class="vidplay" id="vidPlay" type="button" aria-label="ভিডিওটা চালাও"><span>▶</span></button>
       </div>
       <p class="vidcap">আচ্ছা — আমার জন্য তোমার মায়া হয় না<small>voice | ahsan</small></p>
@@ -1362,7 +1397,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 
 
 <section>
-  <img class="bgimg" src="assets/a42.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a45.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">আরও কয়েকটা খাম…</p>
     <h2 style="font-size:30px;margin-top:6px">ছোট্ট চিরকুট</h2>
@@ -1390,7 +1425,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a43.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a46.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">তোমার জন্য শুভেচ্ছা</p>
     <h2 style="font-size:30px;margin-top:6px">শুভেচ্ছা কার্ড</h2>
@@ -1412,7 +1447,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section>
-  <img class="bgimg" src="assets/a44.webp" alt="" style="opacity:.4">
+  <img class="bgimg" src="assets/a47.webp" alt="" style="opacity:.4">
   <div class="inner">
     <p class="kicker">এবার তোমার পালা</p>
     <h2 style="font-size:30px;margin-top:6px">মনের কথা</h2>
@@ -1430,7 +1465,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </section>
 
 <section class="final">
-  <img class="bgimg" src="assets/a45.webp" alt="">
+  <img class="bgimg" src="assets/a48.webp" alt="">
   <div class="inner">
     <p class="kicker">আবারও বলছি</p>
     <h2>Happy New Year,<br>তাসনিম</h2>
@@ -1443,7 +1478,7 @@ h1,h2,.serif,.paper h2,.mini button,.coupon b,.hangcard h3,.vcard h3,.vidwrap h3
 </div>
 
 <!-- এই একটাই গান: অ্যাপে থাকা পর্যন্ত বাজবে, শেষ হলেই আবার শুরু (loop) -->
-<audio id="song" src="assets/a46.mp3" preload="auto" autoplay></audio>
+<audio id="song" src="assets/a49.mp3" preload="auto" autoplay></audio>
 <button id="songBtn" type="button" aria-label="আমাদের গান বাজছে">
   <span class="disc" aria-hidden="true">♪</span>
   <span id="songLabel">আমাদের গান</span>
@@ -2951,6 +2986,130 @@ if('speechSynthesis' in window&&window.speechSynthesis.onvoiceschanged!==undefin
  window.speechSynthesis.onvoiceschanged=function(){bnVoice()};
 }
 buildFilters();buildIndex();initGame();
+})();
+</script>
+
+<!-- ফোনে app হিসেবে বসানোর বাটন -->
+<div id="installBar" role="group" aria-label="ফোনে app হিসেবে বসাও">
+  <button type="button" id="installBtn">
+    <img src="assets/a50.png" alt="">
+    <span>ফোনে app হিসেবে বসাও<small>হোম স্ক্রিনে আইকন আসবে, app-এর মতো খুলবে</small></span>
+  </button>
+  <button type="button" id="installClose" aria-label="এই বাটনটা লুকাও">✕</button>
+</div>
+
+<div id="installSheet" role="dialog" aria-modal="true" aria-labelledby="isTitle">
+  <div class="is-card">
+    <div class="is-head">
+      <img src="assets/a51.png" alt="">
+      <div>
+        <h3 id="isTitle">আহ্লাদীকে ফোনে বসাও ♥</h3>
+        <p>একবার বসালে হোম স্ক্রিনের আইকন থেকে সরাসরি app-এর মতো খুলবে।</p>
+      </div>
+    </div>
+    <div class="is-warn" id="isWarn" hidden></div>
+    <ol class="is-steps" id="isSteps"></ol>
+    <button type="button" class="btn is-done" id="isDone">বুঝেছি ♥</button>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+/* app হিসেবে বসানোর ব্যবস্থা — manifest + service worker + install বাটন */
+var bar=document.getElementById('installBar'),
+    btn=document.getElementById('installBtn'),
+    closeBtn=document.getElementById('installClose'),
+    sheet=document.getElementById('installSheet'),
+    stepsEl=document.getElementById('isSteps'),
+    warnEl=document.getElementById('isWarn'),
+    doneBtn=document.getElementById('isDone');
+if(!bar||!btn||!sheet)return;
+
+var ua=navigator.userAgent||'';
+var isIOS=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1);
+var isAndroid=/Android/i.test(ua);
+var inApp=/FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\/|MicroMessenger/i.test(ua);
+var standalone=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+var embedded=true;
+try{embedded=window.top!==window.self}catch(e){embedded=true}
+var deferred=null,dismissed=false;
+
+function showBar(){if(!standalone&&!dismissed&&!embedded)bar.classList.add('show')}
+function hideBar(){bar.classList.remove('show')}
+
+/* service worker: সাইটের গোড়ায় sw.js থাকলে সেটাই (পুরো পেজ app হবে),
+   না থাকলে assets/a52.js — কোনোটাতেই পেজ ভাঙবে না */
+if('serviceWorker' in navigator&&!embedded&&window.isSecureContext){
+  navigator.serviceWorker.register('sw.js').catch(function(){
+    return navigator.serviceWorker.register('assets/a53.js');
+  }).catch(function(){});
+}
+
+window.addEventListener('beforeinstallprompt',function(e){
+  e.preventDefault();
+  deferred=e;
+  showBar();
+});
+window.addEventListener('appinstalled',function(){
+  deferred=null;standalone=true;hideBar();sheet.classList.remove('open');
+});
+
+/* Chrome নিজে থেকে বাটন না দেখালেও যেন হাতে করে বসানো যায়,
+   তাই ফোনে একটু পরে নিজের বাটনটা দেখাই */
+if((isAndroid||isIOS)&&!standalone&&!embedded){
+  setTimeout(showBar,2600);
+}
+
+function fillSheet(){
+  var steps=[],warn='';
+  if(inApp){
+    warn='<b>তুমি এখন Facebook/Messenger-এর ভেতরের ব্রাউজারে আছো</b> — এখান থেকে app বসানো যায় না, এজন্যই হচ্ছিল না। আগে লিংকটা <b>Chrome</b>-এ খোলো: উপরের <b>⋮</b> মেনু → <b>Open in Chrome</b> (বা “ব্রাউজারে খোলো”)। তারপর নিচের ধাপগুলো করো।';
+  }
+  if(isIOS){
+    steps=[
+      'নিচের <b>Share</b> বাটনে চাপ দাও (বাক্স থেকে তীর ওঠা চিহ্নটা)।',
+      'তালিকা থেকে <b>Add to Home Screen</b> বেছে নাও।',
+      'উপরে ডানদিকে <b>Add</b> চাপ দিলেই হোম স্ক্রিনে <b>আহ্লাদী</b> আইকন এসে যাবে ♥'
+    ];
+  }else{
+    steps=[
+      'Chrome-এর উপরে ডানদিকের <b>⋮</b> মেনুতে চাপ দাও।',
+      '<b>Install app</b> লেখাটা থাকলে সেটাতে চাপ দাও; না থাকলে <b>Add to Home screen</b> চাপ দাও।',
+      'তারপর <b>Install</b> / <b>Add</b> চাপ দিলেই হোম স্ক্রিনে <b>আহ্লাদী</b> আইকন এসে যাবে, app-এর মতো খুলবে ♥'
+    ];
+  }
+  warnEl.innerHTML=warn;
+  warnEl.hidden=!warn;
+  stepsEl.innerHTML=steps.map(function(s,i){
+    return '<li><span class="n">'+(i+1)+'</span><span>'+s+'</span></li>';
+  }).join('');
+}
+function openSheet(){fillSheet();sheet.classList.add('open');doneBtn.focus()}
+function closeSheet(){sheet.classList.remove('open');btn.focus()}
+
+btn.addEventListener('click',function(){
+  if(deferred){
+    var promptEvent=deferred;
+    deferred=null;
+    /* এটা window-এর dialog নয়, Chrome-এর নিজের install বাক্সটা খোলে */
+    promptEvent['prompt']();
+    if(promptEvent.userChoice){
+      promptEvent.userChoice.then(function(choice){
+        if(choice&&choice.outcome==='accepted'){hideBar()}
+        else{openSheet()}
+      }).catch(openSheet);
+    }
+  }else{
+    openSheet();
+  }
+});
+closeBtn.addEventListener('click',function(){dismissed=true;hideBar()});
+doneBtn.addEventListener('click',closeSheet);
+sheet.addEventListener('click',function(e){if(e.target===sheet)closeSheet()});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&sheet.classList.contains('open'))closeSheet();
+});
 })();
 </script>
 </body>
